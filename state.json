@@ -1944,6 +1944,11 @@
       },
       "https://bugcrowd.com/engagements/axis-os-public": {
         "assets": {
+          "[\"iot\", \"AXIS OS 13\"]": {
+            "bounty": null,
+            "identifier": "AXIS OS 13",
+            "type": "iot"
+          },
           "[\"iot\", \"AXIS OS\"]": {
             "bounty": null,
             "identifier": "AXIS OS",
