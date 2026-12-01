@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-11-30",
+  "last_checked_date": "2026-12-01",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -27770,6 +27770,11 @@
             "identifier": "Fable 5.1",
             "type": "ai_model"
           },
+          "[\"ai_model\", \"Fable 5.2\"]": {
+            "bounty": false,
+            "identifier": "Fable 5.2",
+            "type": "ai_model"
+          },
           "[\"ai_model\", \"Haiku Class Models\"]": {
             "bounty": false,
             "identifier": "Haiku Class Models",
@@ -27778,6 +27783,11 @@
           "[\"ai_model\", \"Opus 5.5\"]": {
             "bounty": false,
             "identifier": "Opus 5.5",
+            "type": "ai_model"
+          },
+          "[\"ai_model\", \"Other Fable Class Models\"]": {
+            "bounty": false,
+            "identifier": "Other Fable Class Models",
             "type": "ai_model"
           },
           "[\"ai_model\", \"Other Opus Class Models\"]": {
@@ -223907,6 +223917,16 @@
             "bounty": false,
             "identifier": "sabal.com",
             "type": "url"
+          },
+          "[\"wildcard\", \"*.regions.com\"]": {
+            "bounty": false,
+            "identifier": "*.regions.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.sabal.com\"]": {
+            "bounty": false,
+            "identifier": "*.sabal.com",
+            "type": "wildcard"
           }
         },
         "name": "Regions Financial",
@@ -225919,7 +225939,7 @@
             "type": "wildcard"
           },
           "[\"wildcard\", \"*.prowly.com\"]": {
-            "bounty": false,
+            "bounty": true,
             "identifier": "*.prowly.com",
             "type": "wildcard"
           },
