@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-01",
+  "last_checked_date": "2026-12-02",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -27803,6 +27803,42 @@
         },
         "name": "Anthropic Cyber Jailbreak",
         "url": "https://hackerone.com/anthropic-cyber-jailbreak"
+      },
+      "https://hackerone.com/anthropic-model-safety": {
+        "assets": {
+          "[\"ai_model\", \"Fable 5.2\"]": {
+            "bounty": false,
+            "identifier": "Fable 5.2",
+            "type": "ai_model"
+          },
+          "[\"ai_model\", \"Haiku Class Models\"]": {
+            "bounty": false,
+            "identifier": "Haiku Class Models",
+            "type": "ai_model"
+          },
+          "[\"ai_model\", \"Opus 5.5\"]": {
+            "bounty": false,
+            "identifier": "Opus 5.5",
+            "type": "ai_model"
+          },
+          "[\"ai_model\", \"Other Fable Class Models\"]": {
+            "bounty": false,
+            "identifier": "Other Fable Class Models",
+            "type": "ai_model"
+          },
+          "[\"ai_model\", \"Other Opus Class Models\"]": {
+            "bounty": false,
+            "identifier": "Other Opus Class Models",
+            "type": "ai_model"
+          },
+          "[\"ai_model\", \"Sonnet Class Models\"]": {
+            "bounty": false,
+            "identifier": "Sonnet Class Models",
+            "type": "ai_model"
+          }
+        },
+        "name": "Anthropic Model Safety",
+        "url": "https://hackerone.com/anthropic-model-safety"
       },
       "https://hackerone.com/anywhererealestate": {
         "assets": {
@@ -104375,6 +104411,26 @@
       },
       "https://hackerone.com/common_codes": {
         "assets": {
+          "[\"api\", \"https://pid-provider.bundesdruckerei.de/\"]": {
+            "bounty": true,
+            "identifier": "https://pid-provider.bundesdruckerei.de/",
+            "type": "api"
+          },
+          "[\"api\", \"https://pidp-tsl.pid-provider.bundesdruckerei.de/\"]": {
+            "bounty": true,
+            "identifier": "https://pidp-tsl.pid-provider.bundesdruckerei.de/",
+            "type": "api"
+          },
+          "[\"api\", \"https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/\"]": {
+            "bounty": true,
+            "identifier": "https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/",
+            "type": "api"
+          },
+          "[\"api\", \"https://preprod.pid-provider.bundesdruckerei.de/\"]": {
+            "bounty": true,
+            "identifier": "https://preprod.pid-provider.bundesdruckerei.de/",
+            "type": "api"
+          },
           "[\"api\", \"https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/status-lists\"]": {
             "bounty": true,
             "identifier": "https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/status-lists",
@@ -235218,14 +235274,44 @@
             "identifier": "ai.x.GrokApp",
             "type": "apple_store_app_id"
           },
+          "[\"apple_store_app_id\", \"co.anysphere.cursor\"]": {
+            "bounty": true,
+            "identifier": "co.anysphere.cursor",
+            "type": "apple_store_app_id"
+          },
+          "[\"apple_store_app_id\", \"co.anysphere.sand\"]": {
+            "bounty": true,
+            "identifier": "co.anysphere.sand",
+            "type": "apple_store_app_id"
+          },
           "[\"apple_store_app_id\", \"com.atebits.Tweetie2\"]": {
             "bounty": true,
             "identifier": "com.atebits.Tweetie2",
             "type": "apple_store_app_id"
           },
+          "[\"downloadable_executables\", \"Grok Bot Desktop\"]": {
+            "bounty": true,
+            "identifier": "Grok Bot Desktop",
+            "type": "downloadable_executables"
+          },
+          "[\"downloadable_executables\", \"Grok Build Desktop\"]": {
+            "bounty": true,
+            "identifier": "Grok Build Desktop",
+            "type": "downloadable_executables"
+          },
+          "[\"downloadable_executables\", \"grok-build-cli\"]": {
+            "bounty": true,
+            "identifier": "grok-build-cli",
+            "type": "downloadable_executables"
+          },
           "[\"google_play_app_id\", \"ai.x.grok\"]": {
             "bounty": true,
             "identifier": "ai.x.grok",
+            "type": "google_play_app_id"
+          },
+          "[\"google_play_app_id\", \"ai.x.grok.bot\"]": {
+            "bounty": true,
+            "identifier": "ai.x.grok.bot",
             "type": "google_play_app_id"
           },
           "[\"google_play_app_id\", \"com.twitter.android\"]": {
@@ -235286,6 +235372,11 @@
           "[\"url\", \"pscp.tv\"]": {
             "bounty": true,
             "identifier": "pscp.tv",
+            "type": "url"
+          },
+          "[\"url\", \"spacexsi.com\"]": {
+            "bounty": true,
+            "identifier": "spacexsi.com",
             "type": "url"
           },
           "[\"url\", \"t.co\"]": {
