@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-02",
+  "last_checked_date": "2026-12-03",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -181741,6 +181741,11 @@
             "identifier": "docs.gocardless.com",
             "type": "url"
           },
+          "[\"url\", \"gc4x-api-sandbox.gocardless.com\"]": {
+            "bounty": true,
+            "identifier": "gc4x-api-sandbox.gocardless.com",
+            "type": "url"
+          },
           "[\"url\", \"http://sso-demo.gocardless-staging.io\"]": {
             "bounty": false,
             "identifier": "http://sso-demo.gocardless-staging.io",
@@ -181774,6 +181779,11 @@
           "[\"url\", \"www.gocardless.com\"]": {
             "bounty": true,
             "identifier": "www.gocardless.com",
+            "type": "url"
+          },
+          "[\"url\", \"xero-sandbox.gocardless.com\"]": {
+            "bounty": true,
+            "identifier": "xero-sandbox.gocardless.com",
             "type": "url"
           },
           "[\"wildcard\", \"*.gocardless-cicd.io\"]": {
@@ -198180,6 +198190,11 @@
           "[\"url\", \"dmz01.fw01.interfaces.news.kleemann.info\"]": {
             "bounty": false,
             "identifier": "dmz01.fw01.interfaces.news.kleemann.info",
+            "type": "url"
+          },
+          "[\"url\", \"dncmdev.deere.com\"]": {
+            "bounty": false,
+            "identifier": "dncmdev.deere.com",
             "type": "url"
           },
           "[\"url\", \"dns1.kleemann.info\"]": {
@@ -224490,9 +224505,24 @@
             "identifier": "sabal.com",
             "type": "url"
           },
+          "[\"wildcard\", \"*.enerbank.com\"]": {
+            "bounty": false,
+            "identifier": "*.enerbank.com",
+            "type": "wildcard"
+          },
           "[\"wildcard\", \"*.regions.com\"]": {
             "bounty": false,
             "identifier": "*.regions.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.regionsapps.com\"]": {
+            "bounty": false,
+            "identifier": "*.regionsapps.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.rgbk.com\"]": {
+            "bounty": false,
+            "identifier": "*.rgbk.com",
             "type": "wildcard"
           },
           "[\"wildcard\", \"*.sabal.com\"]": {
@@ -225627,6 +225657,11 @@
           "[\"url\", \"https://kyc.ripio.com/\"]": {
             "bounty": true,
             "identifier": "https://kyc.ripio.com/",
+            "type": "url"
+          },
+          "[\"url\", \"https://platform.ripio.com/\"]": {
+            "bounty": true,
+            "identifier": "https://platform.ripio.com/",
             "type": "url"
           },
           "[\"url\", \"sandbox-b2b.ripio.com\"]": {
