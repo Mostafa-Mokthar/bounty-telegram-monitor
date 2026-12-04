@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-03",
+  "last_checked_date": "2026-12-04",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -2011,6 +2011,11 @@
       },
       "https://bugcrowd.com/engagements/balsamiq": {
         "assets": {
+          "[\"other\", \"https://marketplace.atlassian.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud&tab=overview",
+            "type": "other"
+          },
           "[\"other\", \"https://marketplace.atlassian.com/apps/1212796/balsamiq-wireframes-for-jira-cloud?hosting=cloud&tab=overview\"]": {
             "bounty": null,
             "identifier": "https://marketplace.atlassian.com/apps/1212796/balsamiq-wireframes-for-jira-cloud?hosting=cloud&tab=overview",
@@ -2024,6 +2029,11 @@
           "[\"other\", \"https://marketplace.atlassian.com/apps/256/balsamiq-wireframes-for-confluence?hosting=datacenter&tab=overview\"]": {
             "bounty": null,
             "identifier": "https://marketplace.atlassian.com/apps/256/balsamiq-wireframes-for-confluence?hosting=datacenter&tab=overview",
+            "type": "other"
+          },
+          "[\"other\", \"https://marketplace.atlassian.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud&tab=overview",
             "type": "other"
           },
           "[\"other\", \"https://marketplace.atlassian.com/apps/5161/balsamiq-wireframes-for-jira?hosting=datacenter&tab=overview\"]": {
@@ -9128,6 +9138,16 @@
           "[\"other\", \"https://cloud.nordlocker.com/\"]": {
             "bounty": null,
             "identifier": "https://cloud.nordlocker.com/",
+            "type": "other"
+          },
+          "[\"other\", \"https://downloads.nordlayer.com/ext/latest.xpi\"]": {
+            "bounty": null,
+            "identifier": "https://downloads.nordlayer.com/ext/latest.xpi",
+            "type": "other"
+          },
+          "[\"other\", \"https://microsoftedge.microsoft.com/addons/detail/nordlayer-browser-extensi/gilhijpofjplcglofihdifngpfkllphh\"]": {
+            "bounty": null,
+            "identifier": "https://microsoftedge.microsoft.com/addons/detail/nordlayer-browser-extensi/gilhijpofjplcglofihdifngpfkllphh",
             "type": "other"
           },
           "[\"other\", \"https://nordlayer.com/browser/download/\"]": {
