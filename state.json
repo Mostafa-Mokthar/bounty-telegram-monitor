@@ -9180,6 +9180,16 @@
             "identifier": "https://nordpass.com/download/chrome/",
             "type": "other"
           },
+          "[\"other\", \"https://nordpass.com/download/edge/\"]": {
+            "bounty": null,
+            "identifier": "https://nordpass.com/download/edge/",
+            "type": "other"
+          },
+          "[\"other\", \"https://nordpass.com/download/firefox/\"]": {
+            "bounty": null,
+            "identifier": "https://nordpass.com/download/firefox/",
+            "type": "other"
+          },
           "[\"other\", \"https://nordpass.com/download/linux/\"]": {
             "bounty": null,
             "identifier": "https://nordpass.com/download/linux/",
@@ -228019,6 +228029,172 @@
         },
         "name": "Sorare",
         "url": "https://hackerone.com/sorare"
+      },
+      "https://hackerone.com/spacexsi": {
+        "assets": {
+          "[\"apple_store_app_id\", \"ai.x.GrokApp\"]": {
+            "bounty": true,
+            "identifier": "ai.x.GrokApp",
+            "type": "apple_store_app_id"
+          },
+          "[\"apple_store_app_id\", \"co.anysphere.cursor\"]": {
+            "bounty": true,
+            "identifier": "co.anysphere.cursor",
+            "type": "apple_store_app_id"
+          },
+          "[\"apple_store_app_id\", \"co.anysphere.sand\"]": {
+            "bounty": true,
+            "identifier": "co.anysphere.sand",
+            "type": "apple_store_app_id"
+          },
+          "[\"apple_store_app_id\", \"com.atebits.Tweetie2\"]": {
+            "bounty": true,
+            "identifier": "com.atebits.Tweetie2",
+            "type": "apple_store_app_id"
+          },
+          "[\"downloadable_executables\", \"Grok Bot Desktop\"]": {
+            "bounty": true,
+            "identifier": "Grok Bot Desktop",
+            "type": "downloadable_executables"
+          },
+          "[\"downloadable_executables\", \"Grok Build Desktop\"]": {
+            "bounty": true,
+            "identifier": "Grok Build Desktop",
+            "type": "downloadable_executables"
+          },
+          "[\"downloadable_executables\", \"grok-build-cli\"]": {
+            "bounty": true,
+            "identifier": "grok-build-cli",
+            "type": "downloadable_executables"
+          },
+          "[\"google_play_app_id\", \"ai.x.grok\"]": {
+            "bounty": true,
+            "identifier": "ai.x.grok",
+            "type": "google_play_app_id"
+          },
+          "[\"google_play_app_id\", \"ai.x.grok.bot\"]": {
+            "bounty": true,
+            "identifier": "ai.x.grok.bot",
+            "type": "google_play_app_id"
+          },
+          "[\"google_play_app_id\", \"com.twitter.android\"]": {
+            "bounty": true,
+            "identifier": "com.twitter.android",
+            "type": "google_play_app_id"
+          },
+          "[\"other\", \"X Pixel Helper (Chrome Extension)\"]": {
+            "bounty": true,
+            "identifier": "X Pixel Helper (Chrome Extension)",
+            "type": "other"
+          },
+          "[\"url\", \"accounts.x.ai\"]": {
+            "bounty": true,
+            "identifier": "accounts.x.ai",
+            "type": "url"
+          },
+          "[\"url\", \"chat.x.com\"]": {
+            "bounty": true,
+            "identifier": "chat.x.com",
+            "type": "url"
+          },
+          "[\"url\", \"console.x.ai\"]": {
+            "bounty": true,
+            "identifier": "console.x.ai",
+            "type": "url"
+          },
+          "[\"url\", \"console.x.com\"]": {
+            "bounty": true,
+            "identifier": "console.x.com",
+            "type": "url"
+          },
+          "[\"url\", \"cursor.com\"]": {
+            "bounty": true,
+            "identifier": "cursor.com",
+            "type": "url"
+          },
+          "[\"url\", \"cursor.sh\"]": {
+            "bounty": true,
+            "identifier": "cursor.sh",
+            "type": "url"
+          },
+          "[\"url\", \"grok.com\"]": {
+            "bounty": true,
+            "identifier": "grok.com",
+            "type": "url"
+          },
+          "[\"url\", \"grokipedia.com\"]": {
+            "bounty": true,
+            "identifier": "grokipedia.com",
+            "type": "url"
+          },
+          "[\"url\", \"money.x.com\"]": {
+            "bounty": true,
+            "identifier": "money.x.com",
+            "type": "url"
+          },
+          "[\"url\", \"pscp.tv\"]": {
+            "bounty": true,
+            "identifier": "pscp.tv",
+            "type": "url"
+          },
+          "[\"url\", \"spacexsi.com\"]": {
+            "bounty": true,
+            "identifier": "spacexsi.com",
+            "type": "url"
+          },
+          "[\"url\", \"t.co\"]": {
+            "bounty": true,
+            "identifier": "t.co",
+            "type": "url"
+          },
+          "[\"url\", \"x.ai\"]": {
+            "bounty": true,
+            "identifier": "x.ai",
+            "type": "url"
+          },
+          "[\"url\", \"x.com\"]": {
+            "bounty": true,
+            "identifier": "x.com",
+            "type": "url"
+          },
+          "[\"url\", \"xadsacademy.com\"]": {
+            "bounty": false,
+            "identifier": "xadsacademy.com",
+            "type": "url"
+          },
+          "[\"wildcard\", \"*.grok.com\"]": {
+            "bounty": true,
+            "identifier": "*.grok.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.twimg.com\"]": {
+            "bounty": true,
+            "identifier": "*.twimg.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.twitter.com\"]": {
+            "bounty": true,
+            "identifier": "*.twitter.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.vine.co\"]": {
+            "bounty": true,
+            "identifier": "*.vine.co",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.x.ai\"]": {
+            "bounty": true,
+            "identifier": "*.x.ai",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.x.com\"]": {
+            "bounty": true,
+            "identifier": "*.x.com",
+            "type": "wildcard"
+          }
+        },
+        "name": "X / xAI",
+        "url": "https://hackerone.com/spacexsi"
       },
       "https://hackerone.com/spotify": {
         "assets": {
