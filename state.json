@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-04",
+  "last_checked_date": "2026-12-05",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -199155,6 +199155,11 @@
           "[\"url\", \"gsmsearchapi.deere.com\"]": {
             "bounty": false,
             "identifier": "gsmsearchapi.deere.com",
+            "type": "url"
+          },
+          "[\"url\", \"gsmspecstc.deere.com\"]": {
+            "bounty": false,
+            "identifier": "gsmspecstc.deere.com",
             "type": "url"
           },
           "[\"url\", \"guest1.wirtgenindia.com\"]": {
