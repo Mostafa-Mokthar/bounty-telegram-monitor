@@ -78463,6 +78463,11 @@
             "identifier": "https://github.com/circlefin/solana-gateway-contracts",
             "type": "smart_contract"
           },
+          "[\"smart_contract\", \"https://github.com/circlefin/stablecoin-canton\"]": {
+            "bounty": true,
+            "identifier": "https://github.com/circlefin/stablecoin-canton",
+            "type": "smart_contract"
+          },
           "[\"smart_contract\", \"https://github.com/circlefin/stablecoin-evm\"]": {
             "bounty": true,
             "identifier": "https://github.com/circlefin/stablecoin-evm",
