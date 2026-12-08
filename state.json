@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-07",
+  "last_checked_date": "2026-12-08",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -78448,9 +78448,24 @@
             "identifier": "https://github.com/circlefin/evm-xreserve-contracts",
             "type": "smart_contract"
           },
+          "[\"smart_contract\", \"https://github.com/circlefin/fee-orchestrator-contracts\"]": {
+            "bounty": true,
+            "identifier": "https://github.com/circlefin/fee-orchestrator-contracts",
+            "type": "smart_contract"
+          },
+          "[\"smart_contract\", \"https://github.com/circlefin/hyperevm-circle-contracts\"]": {
+            "bounty": true,
+            "identifier": "https://github.com/circlefin/hyperevm-circle-contracts",
+            "type": "smart_contract"
+          },
           "[\"smart_contract\", \"https://github.com/circlefin/noble-fiattokenfactory\"]": {
             "bounty": true,
             "identifier": "https://github.com/circlefin/noble-fiattokenfactory",
+            "type": "smart_contract"
+          },
+          "[\"smart_contract\", \"https://github.com/circlefin/seizure-registry-contracts\"]": {
+            "bounty": true,
+            "identifier": "https://github.com/circlefin/seizure-registry-contracts",
             "type": "smart_contract"
           },
           "[\"smart_contract\", \"https://github.com/circlefin/solana-cctp-contracts\"]": {
@@ -78461,6 +78476,11 @@
           "[\"smart_contract\", \"https://github.com/circlefin/solana-gateway-contracts\"]": {
             "bounty": true,
             "identifier": "https://github.com/circlefin/solana-gateway-contracts",
+            "type": "smart_contract"
+          },
+          "[\"smart_contract\", \"https://github.com/circlefin/sponsored-cctp-extension-contracts\"]": {
+            "bounty": true,
+            "identifier": "https://github.com/circlefin/sponsored-cctp-extension-contracts",
             "type": "smart_contract"
           },
           "[\"smart_contract\", \"https://github.com/circlefin/stablecoin-canton\"]": {
@@ -104500,6 +104520,11 @@
             "bounty": true,
             "identifier": "d-you Wallet iOS Test",
             "type": "testflight"
+          },
+          "[\"url\", \"eudi-hub.gov.de\"]": {
+            "bounty": true,
+            "identifier": "eudi-hub.gov.de",
+            "type": "url"
           }
         },
         "name": "d-you App & German EUDI Wallet Ecosystem",
@@ -108840,6 +108865,16 @@
           "[\"ip_address\", \"40.129.202.162\"]": {
             "bounty": false,
             "identifier": "40.129.202.162",
+            "type": "ip_address"
+          },
+          "[\"ip_address\", \"40.75.137.53\"]": {
+            "bounty": false,
+            "identifier": "40.75.137.53",
+            "type": "ip_address"
+          },
+          "[\"ip_address\", \"40.75.140.95\"]": {
+            "bounty": false,
+            "identifier": "40.75.140.95",
             "type": "ip_address"
           },
           "[\"ip_address\", \"40.83.138.117\"]": {
@@ -116606,6 +116641,31 @@
             "identifier": "*.certificadoboavista.com.br",
             "type": "wildcard"
           },
+          "[\"wildcard\", \"*.circuloapps.com\"]": {
+            "bounty": false,
+            "identifier": "*.circuloapps.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.circuloapps.mx\"]": {
+            "bounty": false,
+            "identifier": "*.circuloapps.mx",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.circulodecredito.com.mx\"]": {
+            "bounty": false,
+            "identifier": "*.circulodecredito.com.mx",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.circulodeinnovacion.com\"]": {
+            "bounty": false,
+            "identifier": "*.circulodeinnovacion.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.circulodeinnovacion.com.mx\"]": {
+            "bounty": false,
+            "identifier": "*.circulodeinnovacion.com.mx",
+            "type": "wildcard"
+          },
           "[\"wildcard\", \"*.creditapps.com.au\"]": {
             "bounty": false,
             "identifier": "*.creditapps.com.au",
@@ -116659,6 +116719,16 @@
           "[\"wildcard\", \"*.scpcnet.com.br\"]": {
             "bounty": false,
             "identifier": "*.scpcnet.com.br",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.solicita-tu-credito.com\"]": {
+            "bounty": false,
+            "identifier": "*.solicita-tu-credito.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.solicituddigital.com\"]": {
+            "bounty": false,
+            "identifier": "*.solicituddigital.com",
             "type": "wildcard"
           },
           "[\"wildcard\", \"*.vedaadvantage.com\"]": {
@@ -228203,7 +228273,7 @@
             "type": "wildcard"
           }
         },
-        "name": "X / xAI",
+        "name": "SpaceXSI",
         "url": "https://hackerone.com/spacexsi"
       },
       "https://hackerone.com/spotify": {
@@ -232636,6 +232706,36 @@
             "bounty": true,
             "identifier": "com.urbanclap.urbanclap",
             "type": "google_play_app_id"
+          },
+          "[\"other\", \"Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)\"]": {
+            "bounty": true,
+            "identifier": "Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)",
+            "type": "other"
+          },
+          "[\"other\", \"Other Urban Company properties and passive findings on non-production hosts\"]": {
+            "bounty": true,
+            "identifier": "Other Urban Company properties and passive findings on non-production hosts",
+            "type": "other"
+          },
+          "[\"other\", \"Tier 1\"]": {
+            "bounty": true,
+            "identifier": "Tier 1",
+            "type": "other"
+          },
+          "[\"other\", \"Tier 2\"]": {
+            "bounty": true,
+            "identifier": "Tier 2",
+            "type": "other"
+          },
+          "[\"other\", \"Tier 3\"]": {
+            "bounty": true,
+            "identifier": "Tier 3",
+            "type": "other"
+          },
+          "[\"url\", \"partner.urbancompany.com\"]": {
+            "bounty": true,
+            "identifier": "partner.urbancompany.com",
+            "type": "url"
           },
           "[\"url\", \"www.urbanclap.com\"]": {
             "bounty": true,
