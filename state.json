@@ -7623,6 +7623,11 @@
       },
       "https://bugcrowd.com/engagements/majidalfuttaim-loyalty": {
         "assets": {
+          "[\"android\", \"https://play.google.com/store/apps/details?id=com.belongi.moe\"]": {
+            "bounty": null,
+            "identifier": "https://play.google.com/store/apps/details?id=com.belongi.moe",
+            "type": "android"
+          },
           "[\"android\", \"https://play.google.com/store/apps/details?id=com.maf.share&hl=en_US&gl=US\"]": {
             "bounty": null,
             "identifier": "https://play.google.com/store/apps/details?id=com.maf.share&hl=en_US&gl=US",
@@ -116676,6 +116681,11 @@
             "identifier": "*.decisionpoint3.com",
             "type": "wildcard"
           },
+          "[\"wildcard\", \"*.digitalriskreduction.com\"]": {
+            "bounty": false,
+            "identifier": "*.digitalriskreduction.com",
+            "type": "wildcard"
+          },
           "[\"wildcard\", \"*.equifax.cr\"]": {
             "bounty": false,
             "identifier": "*.equifax.cr",
@@ -219997,6 +220007,47 @@
         "name": "Omarchy",
         "url": "https://hackerone.com/omarchy"
       },
+      "https://hackerone.com/omise": {
+        "assets": {
+          "[\"source_code\", \"github.com\"]": {
+            "bounty": true,
+            "identifier": "github.com",
+            "type": "source_code"
+          },
+          "[\"url\", \"api.omise.co\"]": {
+            "bounty": true,
+            "identifier": "api.omise.co",
+            "type": "url"
+          },
+          "[\"url\", \"dashboard.omise.co\"]": {
+            "bounty": true,
+            "identifier": "dashboard.omise.co",
+            "type": "url"
+          },
+          "[\"url\", \"offsite.omise.co\"]": {
+            "bounty": true,
+            "identifier": "offsite.omise.co",
+            "type": "url"
+          },
+          "[\"url\", \"vault.omise.co\"]": {
+            "bounty": true,
+            "identifier": "vault.omise.co",
+            "type": "url"
+          },
+          "[\"url\", \"www.omise.co\"]": {
+            "bounty": true,
+            "identifier": "www.omise.co",
+            "type": "url"
+          },
+          "[\"url\", \"www.opn.ooo\"]": {
+            "bounty": true,
+            "identifier": "www.opn.ooo",
+            "type": "url"
+          }
+        },
+        "name": "Omise",
+        "url": "https://hackerone.com/omise"
+      },
       "https://hackerone.com/omnicell": {
         "assets": {
           "[\"wildcard\", \"*.enlivenhealth.co\"]": {
@@ -233309,6 +233360,11 @@
           "[\"source_code\", \"https://github.com/vercel\"]": {
             "bounty": true,
             "identifier": "https://github.com/vercel",
+            "type": "source_code"
+          },
+          "[\"source_code\", \"https://github.com/vercel-labs/**\"]": {
+            "bounty": true,
+            "identifier": "https://github.com/vercel-labs/**",
             "type": "source_code"
           },
           "[\"source_code\", \"https://github.com/vercel-labs/agent-skills\"]": {
