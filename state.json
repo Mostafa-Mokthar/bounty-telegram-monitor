@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-08",
+  "last_checked_date": "2026-12-09",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -5417,6 +5417,11 @@
           "[\"website\", \"http://arcanitegames.ca/\"]": {
             "bounty": null,
             "identifier": "http://arcanitegames.ca/",
+            "type": "website"
+          },
+          "[\"website\", \"http://hytale.dev\"]": {
+            "bounty": null,
+            "identifier": "http://hytale.dev",
             "type": "website"
           },
           "[\"website\", \"https://accounts.hytale.com/login\"]": {
@@ -24847,9 +24852,19 @@
             "identifier": "com.schlage.overtur",
             "type": "apple_store_app_id"
           },
+          "[\"apple_store_app_id\", \"com.simonsvoss.ax2go\"]": {
+            "bounty": false,
+            "identifier": "com.simonsvoss.ax2go",
+            "type": "apple_store_app_id"
+          },
           "[\"apple_store_app_id\", \"com.simonsvoss.mobilekey.adminapp\"]": {
             "bounty": false,
             "identifier": "com.simonsvoss.mobilekey.adminapp",
+            "type": "apple_store_app_id"
+          },
+          "[\"apple_store_app_id\", \"com.simonsvoss.sync2go\"]": {
+            "bounty": false,
+            "identifier": "com.simonsvoss.sync2go",
             "type": "apple_store_app_id"
           },
           "[\"apple_store_app_id\", \"https://apps.apple.com/au/app/schlage-breeze-guest/id1533768823\"]": {
@@ -24997,6 +25012,11 @@
             "identifier": "SimonsVoss AX Manager",
             "type": "downloadable_executables"
           },
+          "[\"downloadable_executables\", \"SimonsVoss Locking System Management\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss Locking System Management",
+            "type": "downloadable_executables"
+          },
           "[\"google_play_app_id\", \"com.allegion.cisa.openx\"]": {
             "bounty": false,
             "identifier": "com.allegion.cisa.openx",
@@ -25062,6 +25082,11 @@
             "identifier": "com.schlage.overtur",
             "type": "google_play_app_id"
           },
+          "[\"google_play_app_id\", \"com.simonsvoss.ax2go\"]": {
+            "bounty": false,
+            "identifier": "com.simonsvoss.ax2go",
+            "type": "google_play_app_id"
+          },
           "[\"google_play_app_id\", \"com.simonsvoss.mobilekey.adminapp\"]": {
             "bounty": false,
             "identifier": "com.simonsvoss.mobilekey.adminapp",
@@ -25070,6 +25095,11 @@
           "[\"google_play_app_id\", \"com.simonsvoss.mobilekey.key4android\"]": {
             "bounty": false,
             "identifier": "com.simonsvoss.mobilekey.key4android",
+            "type": "google_play_app_id"
+          },
+          "[\"google_play_app_id\", \"com.simonsvoss.sync2go\"]": {
+            "bounty": false,
+            "identifier": "com.simonsvoss.sync2go",
             "type": "google_play_app_id"
           },
           "[\"google_play_app_id\", \"com.stanleyaccesstechnologies.iqtoolbox\"]": {
@@ -25670,6 +25700,101 @@
           "[\"hardware\", \"Schlage NDE/NDEB\"]": {
             "bounty": false,
             "identifier": "Schlage NDE/NDEB",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss Block Lock 3066\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss Block Lock 3066",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss Digital Cylinder\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss Digital Cylinder",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss FORTLOX Cylinder\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss FORTLOX Cylinder",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss FORTLOX Key\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss FORTLOX Key",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss GatewayNode\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss GatewayNode",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss LockNode\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss LockNode",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss PinCode\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss PinCode",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss RouterNode\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss RouterNode",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss SmartBridge\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss SmartBridge",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss SmartCD.MP\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss SmartCD.MP",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss SmartCD2.G2\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss SmartCD2.G2",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss SmartHandle\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss SmartHandle",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss SmartLocker AX\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss SmartLocker AX",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss SmartOutput Module\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss SmartOutput Module",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss SmartRelay\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss SmartRelay",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss SmartStick AX\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss SmartStick AX",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss Transponder\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss Transponder",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss USB Programming Device\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss USB Programming Device",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"SimonsVoss WaveNet\"]": {
+            "bounty": false,
+            "identifier": "SimonsVoss WaveNet",
             "type": "hardware"
           },
           "[\"hardware\", \"Stanley Access Technologies Bluetooth Adapter Kit\"]": {
@@ -196747,6 +196872,11 @@
             "identifier": "api-qual-casemanagement-financeconnect.deere.com",
             "type": "url"
           },
+          "[\"url\", \"api-space-viewer-devl.tal.deere.com\"]": {
+            "bounty": false,
+            "identifier": "api-space-viewer-devl.tal.deere.com",
+            "type": "url"
+          },
           "[\"url\", \"api-trade-mgmt.supplymgmt-tariffs-devl-vpn.use1.e15.c01.johndeerecloud.com\"]": {
             "bounty": false,
             "identifier": "api-trade-mgmt.supplymgmt-tariffs-devl-vpn.use1.e15.c01.johndeerecloud.com",
@@ -197225,6 +197355,11 @@
           "[\"url\", \"barcode.johndeereandco.com\"]": {
             "bounty": false,
             "identifier": "barcode.johndeereandco.com",
+            "type": "url"
+          },
+          "[\"url\", \"barcodeapi.deere.com\"]": {
+            "bounty": false,
+            "identifier": "barcodeapi.deere.com",
             "type": "url"
           },
           "[\"url\", \"beaconx.deere.com\"]": {
@@ -198010,6 +198145,11 @@
           "[\"url\", \"deere.co.in\"]": {
             "bounty": false,
             "identifier": "deere.co.in",
+            "type": "url"
+          },
+          "[\"url\", \"deeremsapi.deere.com\"]": {
+            "bounty": false,
+            "identifier": "deeremsapi.deere.com",
             "type": "url"
           },
           "[\"url\", \"deeresight-backend.isg-et-tag-qual-floating.us.e01.c01.johndeerecloud.com\"]": {
@@ -202207,6 +202347,11 @@
             "identifier": "rf.dev.myvirtualsuper.com",
             "type": "url"
           },
+          "[\"url\", \"rg-node.devl.myvirtualsuper.com\"]": {
+            "bounty": false,
+            "identifier": "rg-node.devl.myvirtualsuper.com",
+            "type": "url"
+          },
           "[\"url\", \"rico-manager-admin-dev.services.wirtgen-group.com\"]": {
             "bounty": false,
             "identifier": "rico-manager-admin-dev.services.wirtgen-group.com",
@@ -202980,6 +203125,11 @@
           "[\"url\", \"sonarqube.nprd-exco.deere.com\"]": {
             "bounty": false,
             "identifier": "sonarqube.nprd-exco.deere.com",
+            "type": "url"
+          },
+          "[\"url\", \"space-viewer.mfg-emerging-technologies-devl-floating.us.e11.c01.johndeerecloud.com\"]": {
+            "bounty": false,
+            "identifier": "space-viewer.mfg-emerging-technologies-devl-floating.us.e11.c01.johndeerecloud.com",
             "type": "url"
           },
           "[\"url\", \"spark.ai\"]": {
@@ -233738,6 +233888,11 @@
             "identifier": "askpeopleteam.visa.com",
             "type": "url"
           },
+          "[\"url\", \"atmlocatoradmin.visaonline.com\"]": {
+            "bounty": true,
+            "identifier": "atmlocatoradmin.visaonline.com",
+            "type": "url"
+          },
           "[\"url\", \"bd.visa.com\"]": {
             "bounty": true,
             "identifier": "bd.visa.com",
@@ -233811,6 +233966,11 @@
           "[\"url\", \"ebctest.cybersource.com\"]": {
             "bounty": true,
             "identifier": "ebctest.cybersource.com",
+            "type": "url"
+          },
+          "[\"url\", \"feeschedule.visaonline.com\"]": {
+            "bounty": true,
+            "identifier": "feeschedule.visaonline.com",
             "type": "url"
           },
           "[\"url\", \"forms.cybersource.com\"]": {
@@ -234093,6 +234253,11 @@
             "identifier": "https://www.visa.com.ua/",
             "type": "url"
           },
+          "[\"url\", \"indiairf.visaonline.com\"]": {
+            "bounty": true,
+            "identifier": "indiairf.visaonline.com",
+            "type": "url"
+          },
           "[\"url\", \"lac-visa-payments-day.visa.com\"]": {
             "bounty": true,
             "identifier": "lac-visa-payments-day.visa.com",
@@ -234171,6 +234336,11 @@
           "[\"url\", \"vgov.catalogue.digitalcontrolroom.com\"]": {
             "bounty": true,
             "identifier": "vgov.catalogue.digitalcontrolroom.com",
+            "type": "url"
+          },
+          "[\"url\", \"virpcm.visaonline.com\"]": {
+            "bounty": true,
+            "identifier": "virpcm.visaonline.com",
             "type": "url"
           },
           "[\"url\", \"visa.co.za\"]": {
