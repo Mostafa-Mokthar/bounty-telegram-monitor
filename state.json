@@ -229400,6 +229400,11 @@
             "identifier": "*.napoleongames.be",
             "type": "wildcard"
           },
+          "[\"wildcard\", \"*.napoleongames.ro\"]": {
+            "bounty": true,
+            "identifier": "*.napoleongames.ro",
+            "type": "wildcard"
+          },
           "[\"wildcard\", \"*.napoleonsports.be\"]": {
             "bounty": true,
             "identifier": "*.napoleonsports.be",
