@@ -27889,6 +27889,11 @@
             "identifier": "Claude Desktop Extensions and Claude.ai MCP servers",
             "type": "other"
           },
+          "[\"other\", \"Claude Duet\"]": {
+            "bounty": true,
+            "identifier": "Claude Duet",
+            "type": "other"
+          },
           "[\"other\", \"Claude in Chrome\"]": {
             "bounty": true,
             "identifier": "Claude in Chrome",
@@ -198937,6 +198942,11 @@
             "identifier": "events.deere.com",
             "type": "url"
           },
+          "[\"url\", \"eview-qual-cf.pdp-eview-devl-vpn.us.e20.c01.johndeerecloud.com\"]": {
+            "bounty": false,
+            "identifier": "eview-qual-cf.pdp-eview-devl-vpn.us.e20.c01.johndeerecloud.com",
+            "type": "url"
+          },
           "[\"url\", \"ewapi.channel-extended-warranty-cert-vpn2.us.e06.c01.johndeerecloud\"]": {
             "bounty": false,
             "identifier": "ewapi.channel-extended-warranty-cert-vpn2.us.e06.c01.johndeerecloud",
@@ -200350,6 +200360,11 @@
           "[\"url\", \"ke-uc-expe.kreiselelectric.com\"]": {
             "bounty": false,
             "identifier": "ke-uc-expe.kreiselelectric.com",
+            "type": "url"
+          },
+          "[\"url\", \"ke-welo-edge.kreiselelectric.com\"]": {
+            "bounty": false,
+            "identifier": "ke-welo-edge.kreiselelectric.com",
             "type": "url"
           },
           "[\"url\", \"kemper-stadtlohn.de\"]": {
