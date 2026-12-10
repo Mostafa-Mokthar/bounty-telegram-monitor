@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-09",
+  "last_checked_date": "2026-12-10",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -8873,6 +8873,16 @@
             "bounty": null,
             "identifier": "*.myfitnesspal.com",
             "type": "website"
+          },
+          "[\"website\", \"https://blog.myfitnesspal.com\"]": {
+            "bounty": null,
+            "identifier": "https://blog.myfitnesspal.com",
+            "type": "website"
+          },
+          "[\"website\", \"https://news.myfitnesspal.com\"]": {
+            "bounty": null,
+            "identifier": "https://news.myfitnesspal.com",
+            "type": "website"
           }
         },
         "name": "MyFitnessPal Managed Bug Bounty",
@@ -15069,6 +15079,21 @@
           "[\"api\", \"api.upwork.com/graphql\"]": {
             "bounty": null,
             "identifier": "api.upwork.com/graphql",
+            "type": "api"
+          },
+          "[\"api\", \"https://mcp.upwork.com/mcp\"]": {
+            "bounty": null,
+            "identifier": "https://mcp.upwork.com/mcp",
+            "type": "api"
+          },
+          "[\"api\", \"https://mcp.upwork.com/register\"]": {
+            "bounty": null,
+            "identifier": "https://mcp.upwork.com/register",
+            "type": "api"
+          },
+          "[\"api\", \"https://upwork.com/api/v3/oauth2/token\"]": {
+            "bounty": null,
+            "identifier": "https://upwork.com/api/v3/oauth2/token",
             "type": "api"
           },
           "[\"api\", \"www.upwork.com/api\"]": {
@@ -197102,6 +197127,11 @@
             "identifier": "assets.harvestprofit.com",
             "type": "url"
           },
+          "[\"url\", \"athenaeum.ghns-integration-enablement-devl-standalone.us.e00.c01.johndeerecloud.com\"]": {
+            "bounty": false,
+            "identifier": "athenaeum.ghns-integration-enablement-devl-standalone.us.e00.c01.johndeerecloud.com",
+            "type": "url"
+          },
           "[\"url\", \"atlantis.spark.ai\"]": {
             "bounty": false,
             "identifier": "atlantis.spark.ai",
@@ -197977,6 +198007,11 @@
             "identifier": "data-conversion-qual.deere.com",
             "type": "url"
           },
+          "[\"url\", \"data-conversion.deere.com\"]": {
+            "bounty": false,
+            "identifier": "data-conversion.deere.com",
+            "type": "url"
+          },
           "[\"url\", \"data-sync.deere.com\"]": {
             "bounty": false,
             "identifier": "data-sync.deere.com",
@@ -198460,6 +198495,11 @@
           "[\"url\", \"dns2.kleemann.info\"]": {
             "bounty": false,
             "identifier": "dns2.kleemann.info",
+            "type": "url"
+          },
+          "[\"url\", \"dnsbatchv.dpn.deere.com\"]": {
+            "bounty": false,
+            "identifier": "dnsbatchv.dpn.deere.com",
             "type": "url"
           },
           "[\"url\", \"docs.harvestprofit.com\"]": {
@@ -199040,6 +199080,11 @@
           "[\"url\", \"fieldagentstaging2.sentera.com\"]": {
             "bounty": false,
             "identifier": "fieldagentstaging2.sentera.com",
+            "type": "url"
+          },
+          "[\"url\", \"fiftyone-teams.deere.com\"]": {
+            "bounty": false,
+            "identifier": "fiftyone-teams.deere.com",
             "type": "url"
           },
           "[\"url\", \"file.kreiselelectric.com\"]": {
@@ -203442,6 +203487,11 @@
             "identifier": "status.agrisync.com",
             "type": "url"
           },
+          "[\"url\", \"status.brtws.com\"]": {
+            "bounty": false,
+            "identifier": "status.brtws.com",
+            "type": "url"
+          },
           "[\"url\", \"status.deere.com\"]": {
             "bounty": false,
             "identifier": "status.deere.com",
@@ -203665,6 +203715,11 @@
           "[\"url\", \"team.bluerivertechnology.com\"]": {
             "bounty": false,
             "identifier": "team.bluerivertechnology.com",
+            "type": "url"
+          },
+          "[\"url\", \"team.deere.com\"]": {
+            "bounty": false,
+            "identifier": "team.deere.com",
             "type": "url"
           },
           "[\"url\", \"teammanager.deere.com\"]": {
@@ -236556,6 +236611,36 @@
             "bounty": true,
             "identifier": "961114489414094898",
             "type": "other"
+          },
+          "[\"smart_contract\", \"https://etherscan.io/address/0x1be98ff2d1fb66abcb9809c6dc90dede1f97eec8\"]": {
+            "bounty": true,
+            "identifier": "https://etherscan.io/address/0x1be98ff2d1fb66abcb9809c6dc90dede1f97eec8",
+            "type": "smart_contract"
+          },
+          "[\"smart_contract\", \"https://solscan.io/account/EqZsuigVt4YweyZSHA3Li5FncMjy5g9UTvHsugVkRTUc\"]": {
+            "bounty": true,
+            "identifier": "https://solscan.io/account/EqZsuigVt4YweyZSHA3Li5FncMjy5g9UTvHsugVkRTUc",
+            "type": "smart_contract"
+          },
+          "[\"smart_contract\", \"https://solscan.io/account/bjZijVLWbQe315tf7q1dNbNx7JxEw4jyPpC3EQjMeSD\"]": {
+            "bounty": true,
+            "identifier": "https://solscan.io/account/bjZijVLWbQe315tf7q1dNbNx7JxEw4jyPpC3EQjMeSD",
+            "type": "smart_contract"
+          },
+          "[\"url\", \"assets.mudwater.bayc.com\"]": {
+            "bounty": true,
+            "identifier": "assets.mudwater.bayc.com",
+            "type": "url"
+          },
+          "[\"url\", \"mudwater.bayc.com\"]": {
+            "bounty": true,
+            "identifier": "mudwater.bayc.com",
+            "type": "url"
+          },
+          "[\"url\", \"mudwater.game\"]": {
+            "bounty": true,
+            "identifier": "mudwater.game",
+            "type": "url"
           },
           "[\"wildcard\", \"*.boredapeyachtclub.com\"]": {
             "bounty": true,
