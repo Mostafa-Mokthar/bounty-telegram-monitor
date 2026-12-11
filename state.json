@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-10",
+  "last_checked_date": "2026-12-11",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -104845,6 +104845,11 @@
             "identifier": "com.corporatetools.phoneservice",
             "type": "google_play_app_id"
           },
+          "[\"other\", \"Website Hosting platform (customer containers, shared database, host servers)\"]": {
+            "bounty": true,
+            "identifier": "Website Hosting platform (customer containers, shared database, host servers)",
+            "type": "other"
+          },
           "[\"url\", \"2fa-enroll.corporatetools.com\"]": {
             "bounty": true,
             "identifier": "2fa-enroll.corporatetools.com",
@@ -202800,6 +202805,11 @@
           "[\"url\", \"service.monosem.es\"]": {
             "bounty": false,
             "identifier": "service.monosem.es",
+            "type": "url"
+          },
+          "[\"url\", \"serviceadvisor.deere.com\"]": {
+            "bounty": false,
+            "identifier": "serviceadvisor.deere.com",
             "type": "url"
           },
           "[\"url\", \"servicecenter.deere.com\"]": {
