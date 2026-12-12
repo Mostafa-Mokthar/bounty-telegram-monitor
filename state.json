@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-11",
+  "last_checked_date": "2026-12-12",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -209002,6 +209002,11 @@
           "[\"url\", \"gateway*.marriott.com\"]": {
             "bounty": true,
             "identifier": "gateway*.marriott.com",
+            "type": "url"
+          },
+          "[\"url\", \"glpp.marriott.com\"]": {
+            "bounty": true,
+            "identifier": "glpp.marriott.com",
             "type": "url"
           },
           "[\"url\", \"help.marriott.com\"]": {
