@@ -183551,6 +183551,11 @@
             "identifier": "*.highland-international.com",
             "type": "wildcard"
           },
+          "[\"wildcard\", \"*.icpindustrial.com\"]": {
+            "bounty": false,
+            "identifier": "*.icpindustrial.com",
+            "type": "wildcard"
+          },
           "[\"wildcard\", \"*.indola.*\"]": {
             "bounty": false,
             "identifier": "*.indola.*",
@@ -184031,6 +184036,11 @@
             "identifier": "*.phenion.com",
             "type": "wildcard"
           },
+          "[\"wildcard\", \"*.pielcolor.com\"]": {
+            "bounty": false,
+            "identifier": "*.pielcolor.com",
+            "type": "wildcard"
+          },
           "[\"wildcard\", \"*.ponal.sk\"]": {
             "bounty": false,
             "identifier": "*.ponal.sk",
@@ -184201,6 +184211,11 @@
             "identifier": "*.sonderhoff.com",
             "type": "wildcard"
           },
+          "[\"wildcard\", \"*.stahl.com\"]": {
+            "bounty": false,
+            "identifier": "*.stahl.com",
+            "type": "wildcard"
+          },
           "[\"wildcard\", \"*.stmntgrooming.*\"]": {
             "bounty": false,
             "identifier": "*.stmntgrooming.*",
@@ -184364,6 +184379,11 @@
           "[\"wildcard\", \"*.wechat-henkel-adhesives.cn\"]": {
             "bounty": false,
             "identifier": "*.wechat-henkel-adhesives.cn",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.weilburgergraphics.com\"]": {
+            "bounty": false,
+            "identifier": "*.weilburgergraphics.com",
             "type": "wildcard"
           },
           "[\"wildcard\", \"*.wippexpress.es\"]": {
