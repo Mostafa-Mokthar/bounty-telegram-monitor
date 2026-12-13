@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-12",
+  "last_checked_date": "2026-12-13",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -229197,6 +229197,11 @@
             "identifier": "Stripe Radar",
             "type": "other"
           },
+          "[\"other\", \"Stripe Retained Developer Tools\"]": {
+            "bounty": true,
+            "identifier": "Stripe Retained Developer Tools",
+            "type": "other"
+          },
           "[\"other\", \"Stripe Revenue Recognition\"]": {
             "bounty": true,
             "identifier": "Stripe Revenue Recognition",
@@ -229235,6 +229240,11 @@
           "[\"other\", \"Stripe for Visual Studio Code\"]": {
             "bounty": true,
             "identifier": "Stripe for Visual Studio Code",
+            "type": "other"
+          },
+          "[\"other\", \"Stripe-supported Connectors\"]": {
+            "bounty": true,
+            "identifier": "Stripe-supported Connectors",
             "type": "other"
           },
           "[\"other\", \"Tap to Pay (Android)\"]": {
