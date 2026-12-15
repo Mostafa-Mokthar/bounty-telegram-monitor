@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-14",
+  "last_checked_date": "2026-12-15",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -24812,6 +24812,11 @@
       },
       "https://hackerone.com/allegion": {
         "assets": {
+          "[\"api\", \"CIAM\"]": {
+            "bounty": false,
+            "identifier": "CIAM",
+            "type": "api"
+          },
           "[\"apple_store_app_id\", \"com.allegion.IFkey\"]": {
             "bounty": false,
             "identifier": "com.allegion.IFkey",
@@ -104594,7 +104599,28 @@
         "url": "https://hackerone.com/coindcx_vdp"
       },
       "https://hackerone.com/coinmate": {
-        "assets": {},
+        "assets": {
+          "[\"apple_store_app_id\", \"6504192460\"]": {
+            "bounty": true,
+            "identifier": "6504192460",
+            "type": "apple_store_app_id"
+          },
+          "[\"google_play_app_id\", \"io.coinmate.app.android\"]": {
+            "bounty": true,
+            "identifier": "io.coinmate.app.android",
+            "type": "google_play_app_id"
+          },
+          "[\"url\", \"coinmate.io\"]": {
+            "bounty": true,
+            "identifier": "coinmate.io",
+            "type": "url"
+          },
+          "[\"url\", \"https://coinmate.io/api\"]": {
+            "bounty": true,
+            "identifier": "https://coinmate.io/api",
+            "type": "url"
+          }
+        },
         "name": "CoinMate.io",
         "url": "https://hackerone.com/coinmate"
       },
@@ -105437,6 +105463,16 @@
             "identifier": "COUPANG PLAY (IOS)",
             "type": "apple_store_app_id"
           },
+          "[\"apple_store_app_id\", \"Rocket Now (iOS)\"]": {
+            "bounty": true,
+            "identifier": "Rocket Now (iOS)",
+            "type": "apple_store_app_id"
+          },
+          "[\"apple_store_app_id\", \"SUPERAPP (IOS)\"]": {
+            "bounty": true,
+            "identifier": "SUPERAPP (IOS)",
+            "type": "apple_store_app_id"
+          },
           "[\"google_play_app_id\", \"COUPANG (AOS)\"]": {
             "bounty": true,
             "identifier": "COUPANG (AOS)",
@@ -105457,6 +105493,21 @@
             "identifier": "COUPANG PLAY (AOS)",
             "type": "google_play_app_id"
           },
+          "[\"google_play_app_id\", \"Rocket Now (Android)\"]": {
+            "bounty": true,
+            "identifier": "Rocket Now (Android)",
+            "type": "google_play_app_id"
+          },
+          "[\"google_play_app_id\", \"SUPERAPP (AOS)\"]": {
+            "bounty": true,
+            "identifier": "SUPERAPP (AOS)",
+            "type": "google_play_app_id"
+          },
+          "[\"url\", \"ads-partners.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "ads-partners.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"api.coupangeats.com\"]": {
             "bounty": true,
             "identifier": "api.coupangeats.com",
@@ -105472,14 +105523,29 @@
             "identifier": "as.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"cart-front-api.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "cart-front-api.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"cart.coupang.com\"]": {
             "bounty": true,
             "identifier": "cart.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"cart.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "cart.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"cash.coupang.com\"]": {
             "bounty": true,
             "identifier": "cash.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"cash.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "cash.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"cast.coupangstreaming.com\"]": {
@@ -105502,6 +105568,11 @@
             "identifier": "checkout.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"checkout.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "checkout.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"cmapi.coupang.com\"]": {
             "bounty": true,
             "identifier": "cmapi.coupang.com",
@@ -105510,6 +105581,11 @@
           "[\"url\", \"cmapi.coupang.kr\"]": {
             "bounty": true,
             "identifier": "cmapi.coupang.kr",
+            "type": "url"
+          },
+          "[\"url\", \"cmapi.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "cmapi.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"coupang.com\"]": {
@@ -105522,14 +105598,44 @@
             "identifier": "cousms.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"csg-d.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "csg-d.rocketnow.co.jp",
+            "type": "url"
+          },
+          "[\"url\", \"csg-m.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "csg-m.rocketnow.co.jp",
+            "type": "url"
+          },
+          "[\"url\", \"csg.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "csg.rocketnow.co.jp",
+            "type": "url"
+          },
           "[\"url\", \"csmessenger.coupang.com\"]": {
             "bounty": true,
             "identifier": "csmessenger.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"customer-web.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "customer-web.rocketnow.co.jp",
+            "type": "url"
+          },
           "[\"url\", \"dco.coupang.com\"]": {
             "bounty": true,
             "identifier": "dco.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"dco.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "dco.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"developers.tw.coupangcorp.com\"]": {
+            "bounty": true,
+            "identifier": "developers.tw.coupangcorp.com",
             "type": "url"
           },
           "[\"url\", \"dfs.coupang.com\"]": {
@@ -105557,9 +105663,44 @@
             "identifier": "feed-web.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"feed-web.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "feed-web.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"fileupload-video.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "fileupload-video.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"fileupload.coupang.com\"]": {
             "bounty": true,
             "identifier": "fileupload.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"fileupload.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "fileupload.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"fintech-aml-kyc-tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "fintech-aml-kyc-tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"go-cms.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "go-cms.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"helpcenter-tw.coupangcorp.com\"]": {
+            "bounty": true,
+            "identifier": "helpcenter-tw.coupangcorp.com",
+            "type": "url"
+          },
+          "[\"url\", \"helpseller.tw.coupangcorp.com\"]": {
+            "bounty": true,
+            "identifier": "helpseller.tw.coupangcorp.com",
             "type": "url"
           },
           "[\"url\", \"id.coupang.com\"]": {
@@ -105567,9 +105708,24 @@
             "identifier": "id.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"id.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "id.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"img.coupangstreaming.com\"]": {
             "bounty": true,
             "identifier": "img.coupangstreaming.com",
+            "type": "url"
+          },
+          "[\"url\", \"influencers.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "influencers.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"link.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "link.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"live.coupang.com\"]": {
@@ -105597,9 +105753,24 @@
             "identifier": "ljc-test.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"ljc-test.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "ljc-test.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"ljc.coupang.com\"]": {
             "bounty": true,
             "identifier": "ljc.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"ljc.jp.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "ljc.jp.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"ljc.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "ljc.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"login.coupang.com\"]": {
@@ -105607,9 +105778,19 @@
             "identifier": "login.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"logs-partners.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "logs-partners.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"loyalty.coupang.com\"]": {
             "bounty": true,
             "identifier": "loyalty.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"loyalty.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "loyalty.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"m.coupang.com\"]": {
@@ -105617,14 +105798,49 @@
             "identifier": "m.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"m.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "m.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"marketplace.tw.coupangcorp.com\"]": {
+            "bounty": true,
+            "identifier": "marketplace.tw.coupangcorp.com",
+            "type": "url"
+          },
+          "[\"url\", \"mauth.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "mauth.rocketnow.co.jp",
+            "type": "url"
+          },
+          "[\"url\", \"mauth.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "mauth.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"mc.coupang.com\"]": {
             "bounty": true,
             "identifier": "mc.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"mc.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "mc.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"media-log.coupang.com\"]": {
             "bounty": true,
             "identifier": "media-log.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"member.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "member.rocketnow.co.jp",
+            "type": "url"
+          },
+          "[\"url\", \"member.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "member.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"mercury.coupang.com\"]": {
@@ -105637,9 +105853,24 @@
             "identifier": "my.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"my.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "my.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"myself.coupang.com\"]": {
             "bounty": true,
             "identifier": "myself.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"myself.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "myself.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"notification-front-web.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "notification-front-web.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"p.coupang.com\"]": {
@@ -105652,9 +105883,29 @@
             "identifier": "pages.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"pages.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "pages.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"partners.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "partners.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"pay.coupang.com\"]": {
             "bounty": true,
             "identifier": "pay.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"pay.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "pay.rocketnow.co.jp",
+            "type": "url"
+          },
+          "[\"url\", \"pay.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "pay.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"payment.coupang.com\"]": {
@@ -105667,9 +105918,24 @@
             "identifier": "payment.coupangpay.com",
             "type": "url"
           },
+          "[\"url\", \"payment.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "payment.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"promo.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "promo.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"reco.coupang.com\"]": {
             "bounty": true,
             "identifier": "reco.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"reco.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "reco.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"review.coupang.com\"]": {
@@ -105677,9 +105943,24 @@
             "identifier": "review.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"review.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "review.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"rnhelpcenter.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "rnhelpcenter.rocketnow.co.jp",
+            "type": "url"
+          },
           "[\"url\", \"rocketpay.coupang.com\"]": {
             "bounty": true,
             "identifier": "rocketpay.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"rs-open-api.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "rs-open-api.tw.coupang.com",
             "type": "url"
           },
           "[\"url\", \"shop.coupang.com\"]": {
@@ -105692,6 +105973,16 @@
             "identifier": "shop.coupangpay.com",
             "type": "url"
           },
+          "[\"url\", \"shop.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "shop.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"store-display.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "store-display.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"subscribe-order.coupang.com\"]": {
             "bounty": true,
             "identifier": "subscribe-order.coupang.com",
@@ -105702,9 +105993,29 @@
             "identifier": "syndication.coupang.com",
             "type": "url"
           },
+          "[\"url\", \"syndication.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "syndication.tw.coupang.com",
+            "type": "url"
+          },
           "[\"url\", \"trip.coupang.com\"]": {
             "bounty": true,
             "identifier": "trip.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"tw.coupangcorp.com\"]": {
+            "bounty": true,
+            "identifier": "tw.coupangcorp.com",
+            "type": "url"
+          },
+          "[\"url\", \"tw.coupangls.com\"]": {
+            "bounty": true,
+            "identifier": "tw.coupangls.com",
             "type": "url"
           },
           "[\"url\", \"web.coupangeats.com\"]": {
@@ -105740,6 +106051,16 @@
           "[\"url\", \"www.coupangplay.com\"]": {
             "bounty": true,
             "identifier": "www.coupangplay.com",
+            "type": "url"
+          },
+          "[\"url\", \"www.rocketnow.co.jp\"]": {
+            "bounty": true,
+            "identifier": "www.rocketnow.co.jp",
+            "type": "url"
+          },
+          "[\"url\", \"www.tw.coupang.com\"]": {
+            "bounty": true,
+            "identifier": "www.tw.coupang.com",
             "type": "url"
           }
         },
@@ -196677,6 +196998,11 @@
             "identifier": "ai-quest.deere.com",
             "type": "url"
           },
+          "[\"url\", \"ai-studio-backend.itm-ai-studio-devl-vpn2.use1.e29.c01.johndeerecloud.com\"]": {
+            "bounty": false,
+            "identifier": "ai-studio-backend.itm-ai-studio-devl-vpn2.use1.e29.c01.johndeerecloud.com",
+            "type": "url"
+          },
           "[\"url\", \"ai.deere.com\"]": {
             "bounty": false,
             "identifier": "ai.deere.com",
@@ -230645,6 +230971,11 @@
             "identifier": "https://github.com/worldcoin/orb-software",
             "type": "source_code"
           },
+          "[\"source_code\", \"https://github.com/worldfnd/provekit\"]": {
+            "bounty": true,
+            "identifier": "https://github.com/worldfnd/provekit",
+            "type": "source_code"
+          },
           "[\"url\", \"developer.worldcoin.org\"]": {
             "bounty": true,
             "identifier": "developer.worldcoin.org",
@@ -234161,6 +234492,11 @@
           "[\"url\", \"https://ebctest.cybersource.com/cds/\"]": {
             "bounty": true,
             "identifier": "https://ebctest.cybersource.com/cds/",
+            "type": "url"
+          },
+          "[\"url\", \"https://ebctest.cybersource.com/crm\"]": {
+            "bounty": true,
+            "identifier": "https://ebctest.cybersource.com/crm",
             "type": "url"
           },
           "[\"url\", \"https://ebctest.cybersource.com/devicemanagement\"]": {
