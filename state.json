@@ -234060,7 +234060,7 @@
             "type": "source_code"
           },
           "[\"source_code\", \"https://github.com/vercel-labs/**\"]": {
-            "bounty": true,
+            "bounty": false,
             "identifier": "https://github.com/vercel-labs/**",
             "type": "source_code"
           },
