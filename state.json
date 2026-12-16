@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-15",
+  "last_checked_date": "2026-12-16",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -3016,6 +3016,87 @@
         },
         "name": "Canva",
         "url": "https://bugcrowd.com/engagements/canva"
+      },
+      "https://bugcrowd.com/engagements/capableforconfluence-market": {
+        "assets": {
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1192022879?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1192022879?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1216514/google-analytics-for-confluence-page-view-tracker-reports\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1216514/google-analytics-for-confluence-page-view-tracker-reports",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1224156/miro-whiteboard-for-confluence-draw-miro-boards?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1224156/miro-whiteboard-for-confluence-draw-miro-boards?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1224602/smartsheet-for-confluence-tables-gantt-sheets-roadmap?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1224602/smartsheet-for-confluence-tables-gantt-sheets-roadmap?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1224606/microsoft-power-bi-embed-for-confluence-reporting?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1224606/microsoft-power-bi-embed-for-confluence-reporting?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-documents?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-documents?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1235438?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1235438?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1235439?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1235439?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1235440?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1235440?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/1238214?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/1238214?hosting=cloud&tab=overview",
+            "type": "website"
+          },
+          "[\"website\", \"https://marketplace.atlassian.com/apps/2029014394?hosting=cloud&tab=overview\"]": {
+            "bounty": null,
+            "identifier": "https://marketplace.atlassian.com/apps/2029014394?hosting=cloud&tab=overview",
+            "type": "website"
+          }
+        },
+        "name": "Capable for Confluence Managed Bug Bounty Engagement",
+        "url": "https://bugcrowd.com/engagements/capableforconfluence-market"
       },
       "https://bugcrowd.com/engagements/cappsule-sarl": {
         "assets": {
@@ -182644,6 +182725,11 @@
             "bounty": true,
             "identifier": "www.goodrx.com",
             "type": "url"
+          },
+          "[\"url\", \"www.scriptdrop.co\"]": {
+            "bounty": true,
+            "identifier": "www.scriptdrop.co",
+            "type": "url"
           }
         },
         "name": "GoodRx",
@@ -198031,6 +198117,11 @@
           "[\"url\", \"channel-ai-solutions.deere.com\"]": {
             "bounty": false,
             "identifier": "channel-ai-solutions.deere.com",
+            "type": "url"
+          },
+          "[\"url\", \"channel-salesmanual-ecs-fargate.channel-pa-services-prod-vpn.us.e06.c01.johndeerecloud.com\"]": {
+            "bounty": false,
+            "identifier": "channel-salesmanual-ecs-fargate.channel-pa-services-prod-vpn.us.e06.c01.johndeerecloud.com",
             "type": "url"
           },
           "[\"url\", \"ciber.com.br\"]": {
