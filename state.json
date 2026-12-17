@@ -127371,6 +127371,11 @@
             "identifier": "altadis.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"altec-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "altec-uat.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"altec.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "altec.cardconnect.com",
@@ -127426,6 +127431,11 @@
             "identifier": "amerantbankcommercialcat.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"americanac.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "americanac.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"americanbankoffreedom-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "americanbankoffreedom-admin.originate.fiservapps.com",
@@ -127459,6 +127469,21 @@
           "[\"url\", \"americastacoshopstore.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "americastacoshopstore.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"amerigas.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "amerigas.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"ames-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ames-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"ames.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ames.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"amex.lac.3ds.firstdata.com\"]": {
@@ -127496,6 +127521,16 @@
             "identifier": "amistadbank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"amneal-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "amneal-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"amneal.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "amneal.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"amoreesapori.cloveronline.com.au\"]": {
             "bounty": false,
             "identifier": "amoreesapori.cloveronline.com.au",
@@ -127509,6 +127544,16 @@
           "[\"url\", \"amoryfirstbank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "amoryfirstbank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"amstd-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "amstd-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"amstd.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "amstd.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"anb.caaweb.com\"]": {
@@ -127556,6 +127601,11 @@
             "identifier": "anconnect-cit.fiservapp.com",
             "type": "url"
           },
+          "[\"url\", \"andmore.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "andmore.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"andoverbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "andoverbank-p2.onlinebank.com",
@@ -127596,6 +127646,16 @@
             "identifier": "annastate-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"ansell-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ansell-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"ansell.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ansell.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"anservice-cit.fiservapp.com\"]": {
             "bounty": false,
             "identifier": "anservice-cit.fiservapp.com",
@@ -127634,6 +127694,11 @@
           "[\"url\", \"anzcat.fdecs.com\"]": {
             "bounty": false,
             "identifier": "anzcat.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"aop.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "aop.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"ap-fimu-x-asns1.ns1.fiservapis.com\"]": {
@@ -128001,6 +128066,26 @@
             "identifier": "appsec.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"appsuite-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "appsuite-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"appsuite-uat.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "appsuite-uat.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"appsuite.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "appsuite.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"appsuite.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "appsuite.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"apptest.gyft.com\"]": {
             "bounty": false,
             "identifier": "apptest.gyft.com",
@@ -128014,6 +128099,16 @@
           "[\"url\", \"apptestecs.gyft.com\"]": {
             "bounty": false,
             "identifier": "apptestecs.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"aramark-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "aramark-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"aramark.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "aramark.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"arbi.skytef.com.br\"]": {
@@ -128096,6 +128191,16 @@
             "identifier": "argo01-opencheck.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"argos-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "argos-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"argos.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "argos.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"arithaistreetfood-brisbane-city.cloveronline.com.au\"]": {
             "bounty": false,
             "identifier": "arithaistreetfood-brisbane-city.cloveronline.com.au",
@@ -128141,6 +128246,11 @@
             "identifier": "array-test.fiserv.io",
             "type": "url"
           },
+          "[\"url\", \"arrow-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "arrow-uat.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"artesiacu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "artesiacu-admin.originate.fiservapps.com",
@@ -128164,6 +128274,11 @@
           "[\"url\", \"arupdg017.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "arupdg017.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"asbhawaii.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "asbhawaii.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"asbhawaii.icm-uat.fiservapps.com\"]": {
@@ -128214,6 +128329,16 @@
           "[\"url\", \"ashcroftandoakcat.fdecs.com\"]": {
             "bounty": false,
             "identifier": "ashcroftandoakcat.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"asn-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "asn-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"asn.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "asn.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"aspirecu-admin.originate.fiservapps.com\"]": {
@@ -128294,6 +128419,36 @@
           "[\"url\", \"au.clover.com\"]": {
             "bounty": false,
             "identifier": "au.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"auctionsys-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "auctionsys-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"auctionsys.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "auctionsys.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"auctmethod-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "auctmethod-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"auctmethod.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "auctmethod.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"augusta-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "augusta-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"augusta.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "augusta.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"auroracu-admin.originate.fiservapps.com\"]": {
@@ -128401,6 +128556,16 @@
             "identifier": "autorizadoroff-web-atacadao.softwareexpress.com.br",
             "type": "url"
           },
+          "[\"url\", \"autostar-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "autostar-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"autostar.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "autostar.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"autotreasury.olbanking.com\"]": {
             "bounty": false,
             "identifier": "autotreasury.olbanking.com",
@@ -128431,6 +128596,16 @@
             "identifier": "avantifcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"avaya-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "avaya-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"avaya.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "avaya.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"averp-posnet-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "averp-posnet-cert.fiservapis.com",
@@ -128441,6 +128616,21 @@
             "identifier": "averp-posnet.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"avery-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "avery-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"avery.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "avery.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"avery.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "avery.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"axoscert-temp.olbanking.com\"]": {
             "bounty": false,
             "identifier": "axoscert-temp.olbanking.com",
@@ -128449,6 +128639,21 @@
           "[\"url\", \"axoscert.olbanking.com\"]": {
             "bounty": false,
             "identifier": "axoscert.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"azalea-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "azalea-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"azalea.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "azalea.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"azalea.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "azalea.prinpay.com",
             "type": "url"
           },
           "[\"url\", \"azcertperfprm-qa.fiserv.io\"]": {
@@ -128491,6 +128696,16 @@
             "identifier": "b2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"b2bmon-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "b2bmon-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"b2bmon.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "b2bmon.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"b2bqa-backoffice.gyft.com\"]": {
             "bounty": false,
             "identifier": "b2bqa-backoffice.gyft.com",
@@ -128514,6 +128729,31 @@
           "[\"url\", \"b2bqaecs.gyft.com\"]": {
             "bounty": false,
             "identifier": "b2bqaecs.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"b2bsite-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "b2bsite-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"b2bsite.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "b2bsite.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"b2cmon-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "b2cmon-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"b2cmon.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "b2cmon.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"b2csite.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "b2csite.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"bac-billpay-saml-faks.fiservapps.com\"]": {
@@ -128611,9 +128851,39 @@
             "identifier": "bala.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"balboa-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "balboa-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"balboa.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "balboa.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"bana-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bana-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"bana.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bana.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"bancorpsouth.olbanking.com\"]": {
             "bounty": false,
             "identifier": "bancorpsouth.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"bancpass-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bancpass-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"bancpass.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bancpass.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"bank3.caaweb.com\"]": {
@@ -129336,6 +129606,26 @@
             "identifier": "basspro.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"batesville-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "batesville-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"batesville.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "batesville.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"baxter-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "baxter-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"baxter.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "baxter.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"bayarea-007.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "bayarea-007.staging.cloveronline.com",
@@ -129406,6 +129696,16 @@
             "identifier": "bbokcat.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"bbss-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bbss-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"bbss.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bbss.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"bbw.fdecs.com\"]": {
             "bounty": false,
             "identifier": "bbw.fdecs.com",
@@ -129414,6 +129714,31 @@
           "[\"url\", \"bbwcat.fdecs.com\"]": {
             "bounty": false,
             "identifier": "bbwcat.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcc.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bcc.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"bccpayments-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bccpayments-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"bccpayments-uat.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "bccpayments-uat.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"bccpayments.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "bccpayments.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"bccpayments.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "bccpayments.prinpay.com",
             "type": "url"
           },
           "[\"url\", \"bcmc.apm.test.ipg-online.com\"]": {
@@ -198972,6 +199297,11 @@
           "[\"url\", \"api-meubanco.deere.com\"]": {
             "bounty": false,
             "identifier": "api-meubanco.deere.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-odt.deere.com\"]": {
+            "bounty": false,
+            "identifier": "api-odt.deere.com",
             "type": "url"
           },
           "[\"url\", \"api-pay-qual.deere.com\"]": {
