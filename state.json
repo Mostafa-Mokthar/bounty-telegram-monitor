@@ -8595,14 +8595,59 @@
             "identifier": "https://account-registration.monash.edu/",
             "type": "website"
           },
+          "[\"website\", \"https://adore.org.au\"]": {
+            "bounty": null,
+            "identifier": "https://adore.org.au",
+            "type": "website"
+          },
           "[\"website\", \"https://agent.apps.monash.edu/\"]": {
             "bounty": null,
             "identifier": "https://agent.apps.monash.edu/",
             "type": "website"
           },
+          "[\"website\", \"https://alsop.aspree.org\"]": {
+            "bounty": null,
+            "identifier": "https://alsop.aspree.org",
+            "type": "website"
+          },
           "[\"website\", \"https://alumni-friends.monash.edu\"]": {
             "bounty": null,
             "identifier": "https://alumni-friends.monash.edu",
+            "type": "website"
+          },
+          "[\"website\", \"https://ams.aspree.org/\"]": {
+            "bounty": null,
+            "identifier": "https://ams.aspree.org/",
+            "type": "website"
+          },
+          "[\"website\", \"https://anzscts.registry.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://anzscts.registry.org.au/",
+            "type": "website"
+          },
+          "[\"website\", \"https://atr.org.au\"]": {
+            "bounty": null,
+            "identifier": "https://atr.org.au",
+            "type": "website"
+          },
+          "[\"website\", \"https://bcca.registry.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://bcca.registry.org.au/",
+            "type": "website"
+          },
+          "[\"website\", \"https://bdr.registry.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://bdr.registry.org.au/",
+            "type": "website"
+          },
+          "[\"website\", \"https://bi-nbr.registry.org.au\"]": {
+            "bounty": null,
+            "identifier": "https://bi-nbr.registry.org.au",
+            "type": "website"
+          },
+          "[\"website\", \"https://bsr.registry.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://bsr.registry.org.au/",
             "type": "website"
           },
           "[\"website\", \"https://cms.mobile.monash/\"]": {
@@ -8623,6 +8668,21 @@
           "[\"website\", \"https://connect.monash.edu\"]": {
             "bounty": null,
             "identifier": "https://connect.monash.edu",
+            "type": "website"
+          },
+          "[\"website\", \"https://crcaudit.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://crcaudit.org.au/",
+            "type": "website"
+          },
+          "[\"website\", \"https://data.aspree.org/\"]": {
+            "bounty": null,
+            "identifier": "https://data.aspree.org/",
+            "type": "website"
+          },
+          "[\"website\", \"https://eac.aspree.org/\"]": {
+            "bounty": null,
+            "identifier": "https://eac.aspree.org/",
             "type": "website"
           },
           "[\"website\", \"https://equella.monash.edu\"]": {
@@ -8650,6 +8710,11 @@
             "identifier": "https://forms.apps.monash.edu/",
             "type": "website"
           },
+          "[\"website\", \"https://helix.monash.edu\"]": {
+            "bounty": null,
+            "identifier": "https://helix.monash.edu",
+            "type": "website"
+          },
           "[\"website\", \"https://identity.monash.edu\"]": {
             "bounty": null,
             "identifier": "https://identity.monash.edu",
@@ -8668,6 +8733,16 @@
           "[\"website\", \"https://interviews.monash.edu/\"]": {
             "bounty": null,
             "identifier": "https://interviews.monash.edu/",
+            "type": "website"
+          },
+          "[\"website\", \"https://lupus.registry.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://lupus.registry.org.au/",
+            "type": "website"
+          },
+          "[\"website\", \"https://merrc.registry.org.au\"]": {
+            "bounty": null,
+            "identifier": "https://merrc.registry.org.au",
             "type": "website"
           },
           "[\"website\", \"https://mids.monash.edu/\"]": {
@@ -8700,9 +8775,24 @@
             "identifier": "https://move.monash.edu/",
             "type": "website"
           },
+          "[\"website\", \"https://mrdr.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://mrdr.org.au/",
+            "type": "website"
+          },
+          "[\"website\", \"https://mrdrapac.registry.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://mrdrapac.registry.org.au/",
+            "type": "website"
+          },
           "[\"website\", \"https://myapp.monash.edu/\"]": {
             "bounty": null,
             "identifier": "https://myapp.monash.edu/",
+            "type": "website"
+          },
+          "[\"website\", \"https://nait.registry.org.au\"]": {
+            "bounty": null,
+            "identifier": "https://nait.registry.org.au",
             "type": "website"
           },
           "[\"website\", \"https://online.monash.edu/\"]": {
@@ -8715,6 +8805,11 @@
             "identifier": "https://partner.apps.monash.edu",
             "type": "website"
           },
+          "[\"website\", \"https://redcap.erc.monash.edu/\"]": {
+            "bounty": null,
+            "identifier": "https://redcap.erc.monash.edu/",
+            "type": "website"
+          },
           "[\"website\", \"https://research.monash.edu/\"]": {
             "bounty": null,
             "identifier": "https://research.monash.edu/",
@@ -8725,14 +8820,29 @@
             "identifier": "https://researchmgt.monash.edu/",
             "type": "website"
           },
+          "[\"website\", \"https://sftp.helix.monash.edu/\"]": {
+            "bounty": null,
+            "identifier": "https://sftp.helix.monash.edu/",
+            "type": "website"
+          },
           "[\"website\", \"https://shop.monash.edu/\"]": {
             "bounty": null,
             "identifier": "https://shop.monash.edu/",
             "type": "website"
           },
+          "[\"website\", \"https://spleen.registry.org.au\"]": {
+            "bounty": null,
+            "identifier": "https://spleen.registry.org.au",
+            "type": "website"
+          },
           "[\"website\", \"https://staff.monash\"]": {
             "bounty": null,
             "identifier": "https://staff.monash",
+            "type": "website"
+          },
+          "[\"website\", \"https://staree.trial.org.au\"]": {
+            "bounty": null,
+            "identifier": "https://staree.trial.org.au",
             "type": "website"
           },
           "[\"website\", \"https://status.mobile.monash/\"]": {
@@ -8753,6 +8863,21 @@
           "[\"website\", \"https://unihub.monash.edu/\"]": {
             "bounty": null,
             "identifier": "https://unihub.monash.edu/",
+            "type": "website"
+          },
+          "[\"website\", \"https://vcor.registry.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://vcor.registry.org.au/",
+            "type": "website"
+          },
+          "[\"website\", \"https://vlcr.registry.org.au\"]": {
+            "bounty": null,
+            "identifier": "https://vlcr.registry.org.au",
+            "type": "website"
+          },
+          "[\"website\", \"https://vstorm.org.au/\"]": {
+            "bounty": null,
+            "identifier": "https://vstorm.org.au/",
             "type": "website"
           },
           "[\"website\", \"https://www.monash.edu\"]": {
