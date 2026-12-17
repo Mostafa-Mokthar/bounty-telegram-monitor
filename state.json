@@ -126541,14 +126541,54 @@
             "identifier": "99restaurantsstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"aaa-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "aaa-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"aaa.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "aaa.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"aaa.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "aaa.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"aaancnu.hepsiian.com\"]": {
             "bounty": false,
             "identifier": "aaancnu.hepsiian.com",
             "type": "url"
           },
+          "[\"url\", \"aaf-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "aaf-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"aaf.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "aaf.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"aafcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "aafcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"abc-uat.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "abc-uat.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"abc.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "abc.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"abc.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "abc.prinpay.com",
             "type": "url"
           },
           "[\"url\", \"abcofcu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -126574,6 +126614,11 @@
           "[\"url\", \"abdfcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "abdfcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"abena.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "abena.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"abricu-admin.originate.fiservapps.com\"]": {
@@ -126651,6 +126696,11 @@
             "identifier": "accounts-aux.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"accounts-uat-aux.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "accounts-uat-aux.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"accounts-uat.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "accounts-uat.cardconnect.com",
@@ -126701,6 +126751,16 @@
             "identifier": "acehardware.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"acg-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "acg-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"acg.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "acg.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"ach-processing-asp-cert-dr.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "ach-processing-asp-cert-dr.fiservapps.com",
@@ -126739,6 +126799,21 @@
           "[\"url\", \"acmecontinentalcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "acmecontinentalcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"act-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "act-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"act.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "act.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"act.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "act.prinpay.com",
             "type": "url"
           },
           "[\"url\", \"ada-restaurant-branded-site-colorado-springs.staging.cloveronline.com\"]": {
@@ -126836,6 +126911,26 @@
             "identifier": "adminsamldbpul-qa.fiserv.io",
             "type": "url"
           },
+          "[\"url\", \"adobe-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "adobe-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"adobe.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "adobe.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"adp-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "adp-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"adp.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "adp.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"adsfeds.hepsiian.com\"]": {
             "bounty": false,
             "identifier": "adsfeds.hepsiian.com",
@@ -126861,6 +126956,16 @@
             "identifier": "advancefcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"advenrgy-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "advenrgy-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"advenrgy.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "advenrgy.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"advfinfcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "advfinfcu-admin.originate.fiservapps.com",
@@ -126874,6 +126979,16 @@
           "[\"url\", \"advfinfcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "advfinfcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"advocharge.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "advocharge.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"advopay.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "advopay.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"aeacu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -126941,6 +127056,16 @@
             "identifier": "afirme.icm.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"afl-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "afl-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"afl.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "afl.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"afnb-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "afnb-p2.onlinebank.com",
@@ -126981,6 +127106,21 @@
             "identifier": "aibmopq.firstdata.eu",
             "type": "url"
           },
+          "[\"url\", \"airgas-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "airgas-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"airgas-uat.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "airgas-uat.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"airgas.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "airgas.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"aisadmin-uat.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "aisadmin-uat.fiservapps.com",
@@ -126999,6 +127139,16 @@
           "[\"url\", \"alamericabank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "alamericabank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"alamo-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "alamo-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"alamo.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "alamo.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"alaska.icm-uat.fiservapps.com\"]": {
@@ -127041,6 +127191,11 @@
             "identifier": "albanybank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"albashacharcoalchicken.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "albashacharcoalchicken.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"aldenstate-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "aldenstate-admin.originate.fiservapps.com",
@@ -127071,6 +127226,26 @@
             "identifier": "alerus-temp.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"alex-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "alex-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"alex-uat.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "alex-uat.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"alex.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "alex.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"alex.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "alex.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"alhambracu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "alhambracu-admin.originate.fiservapps.com",
@@ -127079,6 +127254,21 @@
           "[\"url\", \"alhambracu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "alhambracu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"alk-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "alk-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"alk.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "alk.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"alkemist-gc-broadbeach-waters.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "alkemist-gc-broadbeach-waters.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"alldata-api.fiservapps.com\"]": {
@@ -127126,6 +127316,16 @@
             "identifier": "allegentfcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"alliance-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "alliance-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"alliance.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "alliance.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"alliancecapitalbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "alliancecapitalbank-p2.onlinebank.com",
@@ -127159,6 +127359,21 @@
           "[\"url\", \"alpinebankcat.fdecs.com\"]": {
             "bounty": false,
             "identifier": "alpinebankcat.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"altadis-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "altadis-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"altadis.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "altadis.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"altec.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "altec.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"altoonafcu-admin.originate.fiservapps.com\"]": {
@@ -127196,9 +127411,19 @@
             "identifier": "amerantbank.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"amerantbankcat.fdecs.com\"]": {
+            "bounty": false,
+            "identifier": "amerantbankcat.fdecs.com",
+            "type": "url"
+          },
           "[\"url\", \"amerantbankcommercial.fdecs.com\"]": {
             "bounty": false,
             "identifier": "amerantbankcommercial.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"amerantbankcommercialcat.fdecs.com\"]": {
+            "bounty": false,
+            "identifier": "amerantbankcommercialcat.fdecs.com",
             "type": "url"
           },
           "[\"url\", \"americanbankoffreedom-admin.originate.fiservapps.com\"]": {
@@ -127256,6 +127481,11 @@
             "identifier": "amex.test2.3ds.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"amex.test3.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "amex.test3.3ds.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"amistadbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "amistadbank-p2.onlinebank.com",
@@ -127264,6 +127494,11 @@
           "[\"url\", \"amistadbank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "amistadbank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"amoreesapori.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "amoreesapori.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"amoryfirstbank-p2.onlinebank.com\"]": {
@@ -127324,6 +127559,16 @@
           "[\"url\", \"andoverbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "andoverbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"angry-pizza-morayfield.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "angry-pizza-morayfield.cloveronline.com.au",
+            "type": "url"
+          },
+          "[\"url\", \"anju-korea-pty-ltd-perth.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "anju-korea-pty-ltd-perth.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"anmedfcu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -127851,6 +128096,11 @@
             "identifier": "argo01-opencheck.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"arithaistreetfood-brisbane-city.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "arithaistreetfood-brisbane-city.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"arkansassuperiorfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "arkansassuperiorfcu-dc.cert.fec-dc.fiservapps.com",
@@ -128024,6 +128274,16 @@
           "[\"url\", \"atsmobileapi.firstdata.com\"]": {
             "bounty": false,
             "identifier": "atsmobileapi.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"attachments.test.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "attachments.test.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"attachmentstest.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "attachmentstest.gyft.com",
             "type": "url"
           },
           "[\"url\", \"au-ssoca.fiservapp.com\"]": {
@@ -129156,9 +129416,54 @@
             "identifier": "bbwcat.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"bcmc.apm.test.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.apm.test.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcmc.apm.test3.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.apm.test3.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcmc.apm.www.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.apm.www.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcmc.emea.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.emea.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcmc.lac.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.lac.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcmc.latam.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.latam.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcmc.na.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.na.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcmc.test.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.test.3ds.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"bcmc.test2.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "bcmc.test2.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"bcmc.test3.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "bcmc.test3.3ds.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"bcu.fdecs.com\"]": {
@@ -129346,6 +129651,16 @@
             "identifier": "bestcu-dc.cert.fec-dc.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"betta-lunches-cafe-north-wollongong.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "betta-lunches-cafe-north-wollongong.cloveronline.com.au",
+            "type": "url"
+          },
+          "[\"url\", \"beyond.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "beyond.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"bfgfcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "bfgfcu-admin.originate.fiservapps.com",
@@ -129446,6 +129761,11 @@
             "identifier": "bills.bnymellon.com",
             "type": "url"
           },
+          "[\"url\", \"bilo.wgiftcard.com\"]": {
+            "bounty": false,
+            "identifier": "bilo.wgiftcard.com",
+            "type": "url"
+          },
           "[\"url\", \"bin.dev.portaldocliente.fiserv.com\"]": {
             "bounty": false,
             "identifier": "bin.dev.portaldocliente.fiserv.com",
@@ -129494,6 +129814,11 @@
           "[\"url\", \"bk.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "bk.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"blackbird-espresso-sal-salisbury.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "blackbird-espresso-sal-salisbury.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"blackriflecoffee.gift.solutions\"]": {
@@ -129831,6 +130156,11 @@
             "identifier": "brcpefcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"breadwinnersandwiches.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "breadwinnersandwiches.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"bredasavingsbank-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "bredasavingsbank-admin.originate.fiservapps.com",
@@ -129849,6 +130179,16 @@
           "[\"url\", \"brickyardbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "brickyardbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"bridge-uat.firstdataapps.com\"]": {
+            "bounty": false,
+            "identifier": "bridge-uat.firstdataapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bridge.firstdataapps.com\"]": {
+            "bounty": false,
+            "identifier": "bridge.firstdataapps.com",
             "type": "url"
           },
           "[\"url\", \"bridge2bwb.com\"]": {
@@ -129954,6 +130294,11 @@
           "[\"url\", \"brotherhoodcu.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "brotherhoodcu.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"brownlowhillscafe.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "brownlowhillscafe.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"bruningstatebank.onlinebank.com\"]": {
@@ -130071,6 +130416,11 @@
             "identifier": "business-nab-au.fiservapp.com",
             "type": "url"
           },
+          "[\"url\", \"business-stage.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "business-stage.gyft.com",
+            "type": "url"
+          },
           "[\"url\", \"businessanalytics-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "businessanalytics-cert.fiservapps.com",
@@ -130099,6 +130449,16 @@
           "[\"url\", \"businesscashcard.ulsterbank.co.uk\"]": {
             "bounty": false,
             "identifier": "businesscashcard.ulsterbank.co.uk",
+            "type": "url"
+          },
+          "[\"url\", \"businesscdn.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "businesscdn.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"businessecs.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "businessecs.gyft.com",
             "type": "url"
           },
           "[\"url\", \"butterfieldmerchant.oneportal24.com\"]": {
@@ -130161,9 +130521,19 @@
             "identifier": "cadencebankcert2.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"cadillacfairview.wgiftcard.com\"]": {
+            "bounty": false,
+            "identifier": "cadillacfairview.wgiftcard.com",
+            "type": "url"
+          },
           "[\"url\", \"caedd.moneynetwork.com\"]": {
             "bounty": false,
             "identifier": "caedd.moneynetwork.com",
+            "type": "url"
+          },
+          "[\"url\", \"cafeallegra.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "cafeallegra.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"cagfcu.org\"]": {
@@ -130591,6 +130961,11 @@
             "identifier": "castlerockbank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"cat-accounts.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-accounts.businesstrack.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-alertcrtl-ext.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "cat-alertcrtl-ext.fiservapps.com",
@@ -130676,6 +131051,21 @@
             "identifier": "cat-cst-virtualtrainer.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"cat-east-accounts.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-east-accounts.businesstrack.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-east-miam.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-east-miam.businesstrack.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-east-proxy.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-east-proxy.businesstrack.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-enterprisesecuritysystem.fiservclients.com\"]": {
             "bounty": false,
             "identifier": "cat-enterprisesecuritysystem.fiservclients.com",
@@ -130711,6 +131101,11 @@
             "identifier": "cat-merchantsecure.businesstrack.com",
             "type": "url"
           },
+          "[\"url\", \"cat-miam.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-miam.businesstrack.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-omni-cit.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "cat-omni-cit.fiservapps.com",
@@ -130731,6 +131126,11 @@
             "identifier": "cat-pbxinfo-cit.fiservapp.com",
             "type": "url"
           },
+          "[\"url\", \"cat-proxy.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-proxy.businesstrack.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-rownetv5.firstdataclients.com\"]": {
             "bounty": false,
             "identifier": "cat-rownetv5.firstdataclients.com",
@@ -130749,6 +131149,21 @@
           "[\"url\", \"cat-us1-360control.fiserv.one\"]": {
             "bounty": false,
             "identifier": "cat-us1-360control.fiserv.one",
+            "type": "url"
+          },
+          "[\"url\", \"cat-west-accounts.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-west-accounts.businesstrack.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-west-miam.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-west-miam.businesstrack.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-west-proxy.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "cat-west-proxy.businesstrack.com",
             "type": "url"
           },
           "[\"url\", \"cat.apigee.fiservapps.com\"]": {
@@ -130806,6 +131221,11 @@
             "identifier": "cat0.govone.com",
             "type": "url"
           },
+          "[\"url\", \"cat1.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "cat1.3ds.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"cat1.authenticare.com\"]": {
             "bounty": false,
             "identifier": "cat1.authenticare.com",
@@ -130814,6 +131234,11 @@
           "[\"url\", \"cat1.ipg-online.com\"]": {
             "bounty": false,
             "identifier": "cat1.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat2.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "cat2.3ds.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"cat2.authenticare.com\"]": {
@@ -131504,6 +131929,11 @@
           "[\"url\", \"certification-pay.digitalpaymentnetwork.com\"]": {
             "bounty": false,
             "identifier": "certification-pay.digitalpaymentnetwork.com",
+            "type": "url"
+          },
+          "[\"url\", \"certification.test2.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "certification.test2.3ds.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"cfa.wgiftcard.com\"]": {
@@ -132276,6 +132706,11 @@
             "identifier": "clover.com",
             "type": "url"
           },
+          "[\"url\", \"clover.merchantportal.app\"]": {
+            "bounty": false,
+            "identifier": "clover.merchantportal.app",
+            "type": "url"
+          },
           "[\"url\", \"clover.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "clover.staging.cloveronline.com",
@@ -132444,6 +132879,11 @@
           "[\"url\", \"coastal1cuuat.caaweb.com\"]": {
             "bounty": false,
             "identifier": "coastal1cuuat.caaweb.com",
+            "type": "url"
+          },
+          "[\"url\", \"coastaloxcafe.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "coastaloxcafe.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"coconinofcu-admin.originate.fiservapps.com\"]": {
@@ -133106,6 +133546,11 @@
             "identifier": "cosdenfcu-dc.cert.fec-dc.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"costas-wynnum.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "costas-wynnum.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"costco.gift.solutions\"]": {
             "bounty": false,
             "identifier": "costco.gift.solutions",
@@ -133186,6 +133631,16 @@
             "identifier": "crcfcu-dc.cert.fec-dc.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"creativethaibar.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "creativethaibar.cloveronline.com.au",
+            "type": "url"
+          },
+          "[\"url\", \"cred.uat.merchantportal.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "cred.uat.merchantportal.firstdata.eu",
+            "type": "url"
+          },
           "[\"url\", \"creditchoice-apps-qa.creditcardservices.com\"]": {
             "bounty": false,
             "identifier": "creditchoice-apps-qa.creditcardservices.com",
@@ -133249,6 +133704,16 @@
           "[\"url\", \"crestfoods.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "crestfoods.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"crispyrolls.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "crispyrolls.cloveronline.com.au",
+            "type": "url"
+          },
+          "[\"url\", \"crunch-and-coast-clyde.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "crunch-and-coast-clyde.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"cs.icm-uat.fiservapps.com\"]": {
@@ -134196,6 +134661,11 @@
             "identifier": "discover.na.3ds.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"discover.test3.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "discover.test3.3ds.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"disney.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "disney.wgiftcard.com",
@@ -134471,6 +134941,11 @@
             "identifier": "dominosstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"don-don-francis-st-melbourne.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "don-don-francis-st-melbourne.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"dovetail-bppr-btat2.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "dovetail-bppr-btat2.fiservapps.com",
@@ -134626,9 +135101,19 @@
             "identifier": "download.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"dr-aibmope.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "dr-aibmope.firstdata.eu",
+            "type": "url"
+          },
           "[\"url\", \"dr-libra-prod.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "dr-libra-prod.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"dr-mope.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "dr-mope.firstdata.eu",
             "type": "url"
           },
           "[\"url\", \"dr-resources.fiservclients.com\"]": {
@@ -134971,9 +135456,19 @@
             "identifier": "eftpos.na.3ds.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"eftpos.test.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "eftpos.test.3ds.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"eftpos.test2.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "eftpos.test2.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"eftpos.test3.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "eftpos.test3.3ds.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"egefcu-admin.originate.fiservapps.com\"]": {
@@ -135074,6 +135569,11 @@
           "[\"url\", \"emea-webui-auth.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "emea-webui-auth.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"emeasecure.e-customer-service.com\"]": {
+            "bounty": false,
+            "identifier": "emeasecure.e-customer-service.com",
             "type": "url"
           },
           "[\"url\", \"emeraldcoastfcu-admin.originate.fiservapps.com\"]": {
@@ -135291,9 +135791,34 @@
             "identifier": "epluat.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"equ-clover.merchantportal.app\"]": {
+            "bounty": false,
+            "identifier": "equ-clover.merchantportal.app",
+            "type": "url"
+          },
+          "[\"url\", \"equ-pcfapi.fdcbusinessservices.com\"]": {
+            "bounty": false,
+            "identifier": "equ-pcfapi.fdcbusinessservices.com",
+            "type": "url"
+          },
           "[\"url\", \"equity.caaweb.com\"]": {
             "bounty": false,
             "identifier": "equity.caaweb.com",
+            "type": "url"
+          },
+          "[\"url\", \"eqx-mop2.telecash.de\"]": {
+            "bounty": false,
+            "identifier": "eqx-mop2.telecash.de",
+            "type": "url"
+          },
+          "[\"url\", \"eqx-mopq-new.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "eqx-mopq-new.firstdata.eu",
+            "type": "url"
+          },
+          "[\"url\", \"eqx-www.fiserv.oneportal24.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "eqx-www.fiserv.oneportal24.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"ergobank-p2.onlinebank.com\"]": {
@@ -135339,6 +135864,26 @@
           "[\"url\", \"eservis.olbanking.com\"]": {
             "bounty": false,
             "identifier": "eservis.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"esh-clover.merchantportal.app\"]": {
+            "bounty": false,
+            "identifier": "esh-clover.merchantportal.app",
+            "type": "url"
+          },
+          "[\"url\", \"esh-mopq-new.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "esh-mopq-new.firstdata.eu",
+            "type": "url"
+          },
+          "[\"url\", \"esh-pcfapi.fdcbusinessservices.com\"]": {
+            "bounty": false,
+            "identifier": "esh-pcfapi.fdcbusinessservices.com",
+            "type": "url"
+          },
+          "[\"url\", \"esh-www.fiserv.oneportal24.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "esh-www.fiserv.oneportal24.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"esluat.caaweb.com\"]": {
@@ -136036,9 +136581,29 @@
             "identifier": "fdpos-soap-cert.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"fead-aibmopq.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "fead-aibmopq.firstdata.eu",
+            "type": "url"
+          },
+          "[\"url\", \"fead-aibms.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "fead-aibms.firstdata.eu",
+            "type": "url"
+          },
+          "[\"url\", \"fead-insight.aibms.com\"]": {
+            "bounty": false,
+            "identifier": "fead-insight.aibms.com",
+            "type": "url"
+          },
           "[\"url\", \"fead-mop.firstdata.eu\"]": {
             "bounty": false,
             "identifier": "fead-mop.firstdata.eu",
+            "type": "url"
+          },
+          "[\"url\", \"fead-mopq.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "fead-mopq.firstdata.eu",
             "type": "url"
           },
           "[\"url\", \"feature-flip-direct-integration.bypassmobile.com\"]": {
@@ -136216,6 +136781,11 @@
             "identifier": "fhs-cert.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"fhs.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "fhs.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"fi-vaultportal.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "fi-vaultportal.fiservapps.com",
@@ -136311,6 +136881,11 @@
             "identifier": "files.fiservatlanta.net",
             "type": "url"
           },
+          "[\"url\", \"files.test.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "files.test.gyft.com",
+            "type": "url"
+          },
           "[\"url\", \"files001-web.ebankhost.net\"]": {
             "bounty": false,
             "identifier": "files001-web.ebankhost.net",
@@ -136356,6 +136931,11 @@
             "identifier": "filesstg6.dev.clover.com",
             "type": "url"
           },
+          "[\"url\", \"filestest.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "filestest.gyft.com",
+            "type": "url"
+          },
           "[\"url\", \"filetransfer-web.capitalonebank.com\"]": {
             "bounty": false,
             "identifier": "filetransfer-web.capitalonebank.com",
@@ -136374,6 +136954,11 @@
           "[\"url\", \"finishline.gift.solutions\"]": {
             "bounty": false,
             "identifier": "finishline.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"finishline.wgiftcard.com\"]": {
+            "bounty": false,
+            "identifier": "finishline.wgiftcard.com",
             "type": "url"
           },
           "[\"url\", \"finishlinestore.wgiftcard.com\"]": {
@@ -138461,6 +139046,11 @@
             "identifier": "greatnhrestaurantsstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"green-farm-meat-nsw-halal-wentworthville.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "green-farm-meat-nsw-halal-wentworthville.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"greencountryfcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "greencountryfcu-admin.originate.fiservapps.com",
@@ -138469,6 +139059,11 @@
           "[\"url\", \"greencountryfcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "greencountryfcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"greenfarmhalalmeatdeewhy.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "greenfarmhalalmeatdeewhy.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"greenfieldsavings-p2.onlinebank.com\"]": {
@@ -139204,6 +139799,16 @@
           "[\"url\", \"hornbachersstore.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "hornbachersstore.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"hotfix1.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "hotfix1.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"hotfix2.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "hotfix2.ipg-online.com",
             "type": "url"
           },
           "[\"url\", \"hou2-web.personix.com\"]": {
@@ -157086,6 +157691,11 @@
             "identifier": "http://portal.yescash.org",
             "type": "url"
           },
+          "[\"url\", \"http://portalcaixapagamentos.com.br\"]": {
+            "bounty": false,
+            "identifier": "http://portalcaixapagamentos.com.br",
+            "type": "url"
+          },
           "[\"url\", \"http://portchestertfcu-dn.financial-net.com\"]": {
             "bounty": false,
             "identifier": "http://portchestertfcu-dn.financial-net.com",
@@ -165761,6 +166371,16 @@
             "identifier": "images.getbills.com",
             "type": "url"
           },
+          "[\"url\", \"images.test.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "images.test.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"imagestest.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "imagestest.gyft.com",
+            "type": "url"
+          },
           "[\"url\", \"implementationhub.carat.fiserv.com\"]": {
             "bounty": false,
             "identifier": "implementationhub.carat.fiserv.com",
@@ -165971,6 +166591,11 @@
             "identifier": "internal.bpm-int.io",
             "type": "url"
           },
+          "[\"url\", \"internal.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "internal.ipg-online.com",
+            "type": "url"
+          },
           "[\"url\", \"intracoastal.caaweb.com\"]": {
             "bounty": false,
             "identifier": "intracoastal.caaweb.com",
@@ -165984,6 +166609,11 @@
           "[\"url\", \"investmentsb-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "investmentsb-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"invoicing.wgiftcard.com\"]": {
+            "bounty": false,
+            "identifier": "invoicing.wgiftcard.com",
             "type": "url"
           },
           "[\"url\", \"iowastatebank-admin.originate.fiservapps.com\"]": {
@@ -166136,6 +166766,11 @@
             "identifier": "ivr.paybill.com",
             "type": "url"
           },
+          "[\"url\", \"izakayakura-milton.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "izakayakura-milton.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"j4hsalon.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "j4hsalon.staging.cloveronline.com",
@@ -166174,6 +166809,11 @@
           "[\"url\", \"jcb.na.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "jcb.na.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"jcb.test2.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "jcb.test2.3ds.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"jcbank-admin.originate.fiservapps.com\"]": {
@@ -166304,6 +166944,11 @@
           "[\"url\", \"kahukufcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "kahukufcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"kahvi.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "kahvi.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"kaiser-integration.bypassmobile.com\"]": {
@@ -166841,6 +167486,11 @@
             "identifier": "leaderbank.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"lecornerglebe.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "lecornerglebe.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"leebank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "leebank.onlinebank.com",
@@ -167016,6 +167666,16 @@
             "identifier": "link-checkfreepay-uat.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"link.clover.com\"]": {
+            "bounty": false,
+            "identifier": "link.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"link.staging.clover.com\"]": {
+            "bounty": false,
+            "identifier": "link.staging.clover.com",
+            "type": "url"
+          },
           "[\"url\", \"linkdepagamento.sicredi.com.br\"]": {
             "bounty": false,
             "identifier": "linkdepagamento.sicredi.com.br",
@@ -167119,6 +167779,11 @@
           "[\"url\", \"longhorn.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "longhorn.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"longhornsteakhouse.wgiftcard.com\"]": {
+            "bounty": false,
+            "identifier": "longhornsteakhouse.wgiftcard.com",
             "type": "url"
           },
           "[\"url\", \"longhornsteakhousestore.wgiftcard.com\"]": {
@@ -167551,6 +168216,16 @@
             "identifier": "mc.na.3ds.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"mc.test2.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "mc.test2.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"mc.test3.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "mc.test3.3ds.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"mcbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "mcbank-p2.onlinebank.com",
@@ -167979,6 +168654,11 @@
           "[\"url\", \"miamifcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "miamifcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"micomercio-pre.unicaja.es\"]": {
+            "bounty": false,
+            "identifier": "micomercio-pre.unicaja.es",
             "type": "url"
           },
           "[\"url\", \"micomercio.unicaja.es\"]": {
@@ -168476,9 +169156,24 @@
             "identifier": "modirum2.cat2.3ds.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"modirum2.test.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "modirum2.test.3ds.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"modirum2.test2.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "modirum2.test2.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"modirum2.test3.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "modirum2.test3.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"mofos-tweed-heads-tweed-heads-south.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "mofos-tweed-heads-tweed-heads-south.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"monmouthpostalcu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -168601,9 +169296,19 @@
             "identifier": "mpi.safekey.amex.apac.3ds.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"mpi.safekey.amex.emea.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "mpi.safekey.amex.emea.3ds.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"mpi.safekey.amex.lac.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "mpi.safekey.amex.lac.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"mpi.safekey.test.amex.test.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "mpi.safekey.test.amex.test.3ds.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"ms-brasil-cat.fiservapp.com\"]": {
@@ -168749,6 +169454,16 @@
           "[\"url\", \"mwffcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "mwffcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"my-equ.telecash.de\"]": {
+            "bounty": false,
+            "identifier": "my-equ.telecash.de",
+            "type": "url"
+          },
+          "[\"url\", \"my-esh.telecash.de\"]": {
+            "bounty": false,
+            "identifier": "my-esh.telecash.de",
             "type": "url"
           },
           "[\"url\", \"my-investors-admin.originate.fiservapps.com\"]": {
@@ -168964,6 +169679,16 @@
           "[\"url\", \"mygiftcard.gyft.com\"]": {
             "bounty": false,
             "identifier": "mygiftcard.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"mygiftcardcdn.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "mygiftcardcdn.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"mygiftcardecs.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "mygiftcardecs.gyft.com",
             "type": "url"
           },
           "[\"url\", \"myhbank.onlinebank.com\"]": {
@@ -169356,6 +170081,16 @@
             "identifier": "netnewserapr11m1-fremont.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"new-madonotcall.govconnect.com\"]": {
+            "bounty": false,
+            "identifier": "new-madonotcall.govconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"new-nysdtf.govone.com\"]": {
+            "bounty": false,
+            "identifier": "new-nysdtf.govone.com",
+            "type": "url"
+          },
           "[\"url\", \"newaccounts-admin.suttonbank.com\"]": {
             "bounty": false,
             "identifier": "newaccounts-admin.suttonbank.com",
@@ -169546,6 +170281,11 @@
             "identifier": "norfolkfirefcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"norimono.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "norimono.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"norstarfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "norstarfcu-dc.cert.fec-dc.fiservapps.com",
@@ -169679,6 +170419,11 @@
           "[\"url\", \"notifi-rest.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "notifi-rest.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"nova.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "nova.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"novafcu-admin.originate.fiservapps.com\"]": {
@@ -170476,6 +171221,11 @@
             "identifier": "otp.catalyst.clover.com",
             "type": "url"
           },
+          "[\"url\", \"out.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "out.ipg-online.com",
+            "type": "url"
+          },
           "[\"url\", \"outback.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "outback.wgiftcard.com",
@@ -170599,6 +171349,11 @@
           "[\"url\", \"panhandlefcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "panhandlefcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"paninnis.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "paninnis.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"papamurphys.wgiftcard.com\"]": {
@@ -170879,6 +171634,11 @@
           "[\"url\", \"pbxinfo-cit.fiservapp.com\"]": {
             "bounty": false,
             "identifier": "pbxinfo-cit.fiservapp.com",
+            "type": "url"
+          },
+          "[\"url\", \"pcfapi.fdcbusinessservices.com\"]": {
+            "bounty": false,
+            "identifier": "pcfapi.fdcbusinessservices.com",
             "type": "url"
           },
           "[\"url\", \"pcsbbank.olbanking.com\"]": {
@@ -171861,6 +172621,11 @@
             "identifier": "preview-ensemble-emporium.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"preview-essentialraja1.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-essentialraja1.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"preview-fashion-store-2.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-fashion-store-2.staging.cloveronline.com",
@@ -171876,6 +172641,21 @@
             "identifier": "preview-fashion-store.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"preview-jan25.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-jan25.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-jan2501.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-jan2501.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-ladies-beauty-salon.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-ladies-beauty-salon.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"preview-null.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-null.staging.cloveronline.com",
@@ -171886,9 +172666,144 @@
             "identifier": "preview-restaurant-merchant.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"preview-restaurant-perf1.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf1.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf21-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf21-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf25-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf25-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf31-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf31-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf33-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf33-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf39-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf39-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf41-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf41-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf47-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf47-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf49-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf49-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf5.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf5.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf6.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf6.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf7.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf7.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf8.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf8.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-restaurant-perf9.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-restaurant-perf9.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"preview-restoo1-may25-colorado-springs.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-restoo1-may25-colorado-springs.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf10.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf10.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf11.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf11.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf16-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf16-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf2.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf2.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf23-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf23-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf24-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf24-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf28-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf28-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf30-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf30-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf36-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf36-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf41-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf41-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf46-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf46-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf49-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf49-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-retail-perf8.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-retail-perf8.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"preview-retail-staging.staging.cloveronline.com\"]": {
@@ -171966,14 +172881,29 @@
             "identifier": "preview-samtest.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"preview-sanretail2-wholeseller.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-sanretail2-wholeseller.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"preview-service-12may25-colorado-springs.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-service-12may25-colorado-springs.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"preview-service-biz.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-biz.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"preview-service-ddd-may25-colorado-springs.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-service-ddd-may25-colorado-springs.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-lakeland.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-lakeland.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"preview-service-may25.staging.cloveronline.com\"]": {
@@ -171986,9 +172916,84 @@
             "identifier": "preview-service-oauth-may25-colorado-springs11.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"preview-service-perf1.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf1.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf10.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf10.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf12.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf12.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf15.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf15.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf2.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf2.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf20.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf20.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf23.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf23.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf36.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf36.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf43.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf43.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf46.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf46.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-service-perf50.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-service-perf50.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"preview-services-merchant.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-services-merchant.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-speed-bites.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-speed-bites.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-stagges1s2-test-account-atlanta-6.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-stagges1s2-test-account-atlanta-6.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-stagges1s2-test-account-atlanta-9.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-stagges1s2-test-account-atlanta-9.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-staggeswss1s2-test-account-atlanta-3.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-staggeswss1s2-test-account-atlanta-3.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"preview-staging-retail.staging.cloveronline.com\"]": {
@@ -172031,6 +173036,11 @@
             "identifier": "preview-steelwin13-alpharetta.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"preview-stg-test.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-stg-test.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"preview-stylecollectionretail.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-stylecollectionretail.staging.cloveronline.com",
@@ -172039,6 +173049,21 @@
           "[\"url\", \"preview-tanglessalon.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-tanglessalon.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-test-servicegrowth-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-test-servicegrowth-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-thor-7.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-thor-7.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-thor-8.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-thor-8.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"preview-v1-rsztqratk3ed1.staging.cloveronline.com\"]": {
@@ -172054,6 +173079,21 @@
           "[\"url\", \"preview-wwww.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "preview-wwww.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview-yi-salon.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "preview-yi-salon.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"preview.clover-online.co.uk\"]": {
+            "bounty": false,
+            "identifier": "preview.clover-online.co.uk",
+            "type": "url"
+          },
+          "[\"url\", \"preview.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "preview.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"preview.staging.cloveronline.com\"]": {
@@ -172746,6 +173786,21 @@
             "identifier": "raleighcountyefcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"ramu23.omnipaytest.com\"]": {
+            "bounty": false,
+            "identifier": "ramu23.omnipaytest.com",
+            "type": "url"
+          },
+          "[\"url\", \"ramu24.omnipaytest.com\"]": {
+            "bounty": false,
+            "identifier": "ramu24.omnipaytest.com",
+            "type": "url"
+          },
+          "[\"url\", \"ramu25.omnipaytest.com\"]": {
+            "bounty": false,
+            "identifier": "ramu25.omnipaytest.com",
+            "type": "url"
+          },
           "[\"url\", \"rapidconnect.com\"]": {
             "bounty": false,
             "identifier": "rapidconnect.com",
@@ -172869,6 +173924,11 @@
           "[\"url\", \"referrals.catalyst.clover.com\"]": {
             "bounty": false,
             "identifier": "referrals.catalyst.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"refinery-coffee.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "refinery-coffee.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"regions.icm-uat.fiservapps.com\"]": {
@@ -172996,14 +174056,59 @@
             "identifier": "restaurant-merchant.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"restaurant-perf11-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf11-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"restaurant-perf12-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf12-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"restaurant-perf14-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf14-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"restaurant-perf15-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf15-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"restaurant-perf1746-colorado-springs.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "restaurant-perf1746-colorado-springs.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"restaurant-perf23-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf23-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"restaurant-perf25-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf25-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"restaurant-perf2890-colorado-springs.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "restaurant-perf2890-colorado-springs.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"restaurant-perf39-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf39-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"restaurant-perf42-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf42-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"restaurant-perf7.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "restaurant-perf7.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"restaurant-perf9.staging.cloveronline.com\"]": {
@@ -173041,6 +174146,11 @@
             "identifier": "resv12resv2-apr25-colorado-springs.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"retail-1-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-1-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"retail-12may25-colorado-springs.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "retail-12may25-colorado-springs.staging.cloveronline.com",
@@ -173066,6 +174176,11 @@
             "identifier": "retail-perf1716-colorado-springs.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"retail-perf2.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf2.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"retail-perf2015-colorado-springs.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "retail-perf2015-colorado-springs.staging.cloveronline.com",
@@ -173076,14 +174191,69 @@
             "identifier": "retail-perf23-atlanta.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"retail-perf3.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf3.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-perf30-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf30-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-perf34-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf34-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-perf4.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf4.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-perf40-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf40-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-perf42-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf42-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-perf43-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf43-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-perf49-atlanta.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf49-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-perf7.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-perf7.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"retail-perf9.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "retail-perf9.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"retail-reg.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-reg.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"retail-seller.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "retail-seller.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retail-store-test.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retail-store-test.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"retail1-oauth-may25-colorado-springs.staging.cloveronline.com\"]": {
@@ -173104,6 +174274,11 @@
           "[\"url\", \"retailgcwebsite1-fremont1.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "retailgcwebsite1-fremont1.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"retailstore.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "retailstore.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"revproxy-esbna.configure-digital-cert.fiservapps.com\"]": {
@@ -173304,6 +174479,11 @@
           "[\"url\", \"roundtopstatebank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "roundtopstatebank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"rouse-hill-takeaway.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "rouse-hill-takeaway.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"rownetv5.firstdataclients.com\"]": {
@@ -173751,6 +174931,11 @@
             "identifier": "saucepizzaandwine.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"sayhi-thainoodlebar.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "sayhi-thainoodlebar.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"sb.firstdata.com\"]": {
             "bounty": false,
             "identifier": "sb.firstdata.com",
@@ -173846,6 +175031,11 @@
             "identifier": "scl-dev2.dev.clover.com",
             "type": "url"
           },
+          "[\"url\", \"scl.ap.clover.com\"]": {
+            "bounty": false,
+            "identifier": "scl.ap.clover.com",
+            "type": "url"
+          },
           "[\"url\", \"scl.ap.staging.clover.com\"]": {
             "bounty": false,
             "identifier": "scl.ap.staging.clover.com",
@@ -173854,6 +175044,11 @@
           "[\"url\", \"scl.clover.com\"]": {
             "bounty": false,
             "identifier": "scl.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"scl.eu.clover.com\"]": {
+            "bounty": false,
+            "identifier": "scl.eu.clover.com",
             "type": "url"
           },
           "[\"url\", \"scl.staging.clover.com\"]": {
@@ -173869,6 +175064,11 @@
           "[\"url\", \"scrantondtfcu-dn.financial-net.com\"]": {
             "bounty": false,
             "identifier": "scrantondtfcu-dn.financial-net.com",
+            "type": "url"
+          },
+          "[\"url\", \"scroll-boi.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "scroll-boi.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"sd3fcu-admin.originate.fiservapps.com\"]": {
@@ -174041,6 +175241,11 @@
             "identifier": "service-28may25-colorado-springs.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"service-biz.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-biz.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"service-lakeland.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "service-lakeland.staging.cloveronline.com",
@@ -174051,9 +175256,109 @@
             "identifier": "service-merchant-0718-fremont.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"service-perf1.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf1.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf10.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf10.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf12.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf12.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf15.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf15.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf17.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf17.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf1718.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf1718.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf19.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf19.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf21.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf21.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf22.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf22.staging.cloveronline.com",
+            "type": "url"
+          },
           "[\"url\", \"service-perf225-colorado-springs.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "service-perf225-colorado-springs.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf26.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf26.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf28.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf28.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf30.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf30.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf31.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf31.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf34.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf34.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf35.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf35.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf38.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf38.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf48.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf48.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf5.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf5.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf7.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf7.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"service-perf9.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "service-perf9.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"servicegateway-dit1.fiservapps.com\"]": {
@@ -174289,6 +175594,11 @@
           "[\"url\", \"shrewsburycu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "shrewsburycu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"siamspice.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "siamspice.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"sicredi.dev.portaldocliente.fiserv.com\"]": {
@@ -174591,6 +175901,11 @@
             "identifier": "sn01-auth-prod.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"snap-onca.wgiftcard.com\"]": {
+            "bounty": false,
+            "identifier": "snap-onca.wgiftcard.com",
+            "type": "url"
+          },
           "[\"url\", \"snapon.gift.solutions\"]": {
             "bounty": false,
             "identifier": "snapon.gift.solutions",
@@ -174769,6 +176084,11 @@
           "[\"url\", \"snbomaha.caaweb.com\"]": {
             "bounty": false,
             "identifier": "snbomaha.caaweb.com",
+            "type": "url"
+          },
+          "[\"url\", \"sneaky-albion-park.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "sneaky-albion-park.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"snifcu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -175226,6 +176546,11 @@
             "identifier": "stage-www.fastermoneyloc.com",
             "type": "url"
           },
+          "[\"url\", \"stage.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "stage.gyft.com",
+            "type": "url"
+          },
           "[\"url\", \"stage.snappayglobal.com\"]": {
             "bounty": false,
             "identifier": "stage.snappayglobal.com",
@@ -175239,6 +176564,11 @@
           "[\"url\", \"stagge1s1-test-account-atlanta.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "stagge1s1-test-account-atlanta.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"stagges1s2-test-account-atlanta-3.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "stagges1s2-test-account-atlanta-3.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"stagges1s2-test-account-atlanta-9.staging.cloveronline.com\"]": {
@@ -175259,6 +176589,11 @@
           "[\"url\", \"staggeswss1s2-test-account-atlanta-2.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "staggeswss1s2-test-account-atlanta-2.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"staggeswss1s2-test-account-atlanta-3.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "staggeswss1s2-test-account-atlanta-3.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"staggeswss1s2-test-account-atlanta-4.staging.cloveronline.com\"]": {
@@ -175349,6 +176684,16 @@
           "[\"url\", \"staging.trunkclover.com\"]": {
             "bounty": false,
             "identifier": "staging.trunkclover.com",
+            "type": "url"
+          },
+          "[\"url\", \"stagingcdn.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "stagingcdn.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"stagingecs.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "stagingecs.gyft.com",
             "type": "url"
           },
           "[\"url\", \"staginggiftcard-lakeland-2.staging.cloveronline.com\"]": {
@@ -176401,6 +177746,16 @@
             "identifier": "test-customer.ig.cloud.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"test-dc-internal.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "test-dc-internal.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-dc-staging.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "test-dc-staging.ipg-online.com",
+            "type": "url"
+          },
           "[\"url\", \"test-dcs.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-dcs.gift.solutions",
@@ -176414,6 +177769,11 @@
           "[\"url\", \"test-deananddeluca.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "test-deananddeluca.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-dr-staging.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "test-dr-staging.ipg-online.com",
             "type": "url"
           },
           "[\"url\", \"test-eatnpark.gift.solutions\"]": {
@@ -176464,6 +177824,11 @@
           "[\"url\", \"test-iherb.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-iherb.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-internal.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "test-internal.ipg-online.com",
             "type": "url"
           },
           "[\"url\", \"test-jackinthebox.gift.solutions\"]": {
@@ -176616,6 +177981,11 @@
             "identifier": "test-valero.gift.solutions",
             "type": "url"
           },
+          "[\"url\", \"test-vt.natwestpayments.com\"]": {
+            "bounty": false,
+            "identifier": "test-vt.natwestpayments.com",
+            "type": "url"
+          },
           "[\"url\", \"test-winners.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-winners.gift.solutions",
@@ -176686,9 +178056,29 @@
             "identifier": "test.pclender.com",
             "type": "url"
           },
+          "[\"url\", \"test101.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "test101.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"test101.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "test101.ipg-online.com",
+            "type": "url"
+          },
           "[\"url\", \"test102.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "test102.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"test103.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "test103.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"test103.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "test103.ipg-online.com",
             "type": "url"
           },
           "[\"url\", \"test2-dc-staging.ipg-online.com\"]": {
@@ -176701,9 +178091,19 @@
             "identifier": "test2-dr-staging.ipg-online.com",
             "type": "url"
           },
+          "[\"url\", \"test2-vt.natwestpayments.com\"]": {
+            "bounty": false,
+            "identifier": "test2-vt.natwestpayments.com",
+            "type": "url"
+          },
           "[\"url\", \"test2.ipg-online.com\"]": {
             "bounty": false,
             "identifier": "test2.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"test3-dc-staging.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "test3-dc-staging.ipg-online.com",
             "type": "url"
           },
           "[\"url\", \"testcfcxd.fiserv.io\"]": {
@@ -176831,6 +178231,11 @@
             "identifier": "thcu-dc.cert.fec-dc.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"the-flying-dutchman-leominster-2.clover-online.co.uk\"]": {
+            "bounty": false,
+            "identifier": "the-flying-dutchman-leominster-2.clover-online.co.uk",
+            "type": "url"
+          },
           "[\"url\", \"thebankhere-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "thebankhere-p2.onlinebank.com",
@@ -176866,14 +178271,29 @@
             "identifier": "thebankofnewglarus.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"thebrewandbakeco-kingscliff.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "thebrewandbakeco-kingscliff.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"thecfgbank.olbanking.com\"]": {
             "bounty": false,
             "identifier": "thecfgbank.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"thechainookparramatta.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "thechainookparramatta.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"thecnb-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "thecnb-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"thefarmnorwest.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "thefarmnorwest.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"thefederalsavingsbank-p2.onlinebank.com\"]": {
@@ -176914,6 +178334,16 @@
           "[\"url\", \"thirdpartylending.axosbank.com\"]": {
             "bounty": false,
             "identifier": "thirdpartylending.axosbank.com",
+            "type": "url"
+          },
+          "[\"url\", \"thor-5.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "thor-5.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"thor-7.staging.cloveronline.com\"]": {
+            "bounty": false,
+            "identifier": "thor-7.staging.cloveronline.com",
             "type": "url"
           },
           "[\"url\", \"thorntons.wgiftcard.com\"]": {
@@ -177081,6 +178511,11 @@
             "identifier": "token-dev2.dev.clover.com",
             "type": "url"
           },
+          "[\"url\", \"token.ap.clover.com\"]": {
+            "bounty": false,
+            "identifier": "token.ap.clover.com",
+            "type": "url"
+          },
           "[\"url\", \"token.ap.staging.clover.com\"]": {
             "bounty": false,
             "identifier": "token.ap.staging.clover.com",
@@ -177089,6 +178524,11 @@
           "[\"url\", \"token.clover.com\"]": {
             "bounty": false,
             "identifier": "token.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"token.eu.clover.com\"]": {
+            "bounty": false,
+            "identifier": "token.eu.clover.com",
             "type": "url"
           },
           "[\"url\", \"token.staging.clover.com\"]": {
@@ -177359,6 +178799,11 @@
           "[\"url\", \"tumcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "tumcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"turquoisecoast.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "turquoisecoast.cloveronline.com.au",
             "type": "url"
           },
           "[\"url\", \"tvtfcu-admin.originate.fiservapps.com\"]": {
@@ -178376,6 +179821,16 @@
             "identifier": "umbcat.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"uncleshaks.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "uncleshaks.cloveronline.com.au",
+            "type": "url"
+          },
+          "[\"url\", \"undergroundchucks.wgiftcard.com\"]": {
+            "bounty": false,
+            "identifier": "undergroundchucks.wgiftcard.com",
+            "type": "url"
+          },
           "[\"url\", \"unifiedapi-stage.gyft.com\"]": {
             "bounty": false,
             "identifier": "unifiedapi-stage.gyft.com",
@@ -178609,6 +180064,11 @@
           "[\"url\", \"upi.na.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "upi.na.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"upi.test.3ds.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "upi.test.3ds.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"upscreditunion-admin.originate.fiservapps.com\"]": {
@@ -178946,6 +180406,11 @@
             "identifier": "vcnbfamily.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"velvetcafe.cloveronline.com.au\"]": {
+            "bounty": false,
+            "identifier": "velvetcafe.cloveronline.com.au",
+            "type": "url"
+          },
           "[\"url\", \"veritexbank.fdecs.com\"]": {
             "bounty": false,
             "identifier": "veritexbank.fdecs.com",
@@ -179081,6 +180546,11 @@
             "identifier": "vpn-test-pdx.corp.clover.com",
             "type": "url"
           },
+          "[\"url\", \"vt.natwestpayments.com\"]": {
+            "bounty": false,
+            "identifier": "vt.natwestpayments.com",
+            "type": "url"
+          },
           "[\"url\", \"vtexplugins-cat.fiservapp.com\"]": {
             "bounty": false,
             "identifier": "vtexplugins-cat.fiservapp.com",
@@ -179114,6 +180584,11 @@
           "[\"url\", \"wagamama.gift.solutions\"]": {
             "bounty": false,
             "identifier": "wagamama.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"wagamama_ukstore.wgiftcard.co\"]": {
+            "bounty": false,
+            "identifier": "wagamama_ukstore.wgiftcard.co",
             "type": "url"
           },
           "[\"url\", \"wagamamauk.wgiftcard.co\"]": {
@@ -180441,9 +181916,19 @@
             "identifier": "www-chd.authenticare.com",
             "type": "url"
           },
+          "[\"url\", \"www-dc-staging.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "www-dc-staging.ipg-online.com",
+            "type": "url"
+          },
           "[\"url\", \"www-dr-api-portico.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "www-dr-api-portico.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"www-dr-staging.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "www-dr-staging.ipg-online.com",
             "type": "url"
           },
           "[\"url\", \"www-dr-ux-portico.fiservapps.com\"]": {
@@ -180451,9 +181936,19 @@
             "identifier": "www-dr-ux-portico.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"www-new.authenticare.com\"]": {
+            "bounty": false,
+            "identifier": "www-new.authenticare.com",
+            "type": "url"
+          },
           "[\"url\", \"www-new.fiserv.govone.com\"]": {
             "bounty": false,
             "identifier": "www-new.fiserv.govone.com",
+            "type": "url"
+          },
+          "[\"url\", \"www-new.govone.com\"]": {
+            "bounty": false,
+            "identifier": "www-new.govone.com",
             "type": "url"
           },
           "[\"url\", \"www-oma.authenticare.com\"]": {
@@ -180484,6 +181979,11 @@
           "[\"url\", \"www.everywherepaycard.com\"]": {
             "bounty": false,
             "identifier": "www.everywherepaycard.com",
+            "type": "url"
+          },
+          "[\"url\", \"www101.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "www101.ipg-online.com",
             "type": "url"
           },
           "[\"url\", \"www102.ipg-online.com\"]": {
@@ -180569,6 +182069,16 @@
           "[\"url\", \"www8.thepayplace.com\"]": {
             "bounty": false,
             "identifier": "www8.thepayplace.com",
+            "type": "url"
+          },
+          "[\"url\", \"wwwcdn.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "wwwcdn.gyft.com",
+            "type": "url"
+          },
+          "[\"url\", \"wwwecs.gyft.com\"]": {
+            "bounty": false,
+            "identifier": "wwwecs.gyft.com",
             "type": "url"
           },
           "[\"url\", \"wwwq.global.americanexpress.co.in\"]": {
@@ -180774,6 +182284,11 @@
           "[\"url\", \"yi-salon.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "yi-salon.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"yiayiamarysstore.wgiftcard.com\"]": {
+            "bounty": false,
+            "identifier": "yiayiamarysstore.wgiftcard.com",
             "type": "url"
           },
           "[\"url\", \"ynbok-c2.configure-digital-cert.fiservapps.com\"]": {
