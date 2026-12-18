@@ -127081,9 +127081,24 @@
             "identifier": "afnb-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"agentos-dr.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "agentos-dr.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"agentos-test.fiserv.io\"]": {
             "bounty": false,
             "identifier": "agentos-test.fiserv.io",
+            "type": "url"
+          },
+          "[\"url\", \"agentos-ul.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "agentos-ul.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"agentos.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "agentos.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"agfed.architect-cert.fiservapps.com\"]": {
@@ -128401,6 +128416,11 @@
             "identifier": "athomestore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"atmcommander-uat.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "atmcommander-uat.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"atsapi.firstdata.com\"]": {
             "bounty": false,
             "identifier": "atsapi.firstdata.com",
@@ -128981,9 +129001,34 @@
             "identifier": "banking.flagstar.com",
             "type": "url"
           },
+          "[\"url\", \"bankinghub-aws-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-aws-cert.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankinghub-aws-dev.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-aws-dev.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankinghub-aws-qa.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-aws-qa.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankinghub-aws-test.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-aws-test.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"bankinghub-aws-uat.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "bankinghub-aws-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankinghub-aws.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-aws.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"bankinghub-cert.fiservapis.com\"]": {
@@ -132276,6 +132321,16 @@
             "identifier": "centrustbank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"cert-agentos-ul.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "cert-agentos-ul.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-agentos.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "cert-agentos.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"cert-alws-x-usc1.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "cert-alws-x-usc1.ns1.fiservapis.com",
@@ -132421,6 +132476,11 @@
             "identifier": "cert-implementationhub.carat.fiserv.com",
             "type": "url"
           },
+          "[\"url\", \"cert-lift.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "cert-lift.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"cert-mdes-latam.fiservsoa.com\"]": {
             "bounty": false,
             "identifier": "cert-mdes-latam.fiservsoa.com",
@@ -132439,6 +132499,16 @@
           "[\"url\", \"cert-niah.fiserv.com\"]": {
             "bounty": false,
             "identifier": "cert-niah.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-ondemandreport.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "cert-ondemandreport.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-ondemandreport.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cert-ondemandreport.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"cert-onlinestore.businesstrack.com\"]": {
@@ -132494,6 +132564,11 @@
           "[\"url\", \"cert-self-serve-ui.catalyst.clover.com\"]": {
             "bounty": false,
             "identifier": "cert-self-serve-ui.catalyst.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-tryagentos.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "cert-tryagentos.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"cert-unifieddeveloper.fiserv.com\"]": {
@@ -133729,6 +133804,11 @@
           "[\"url\", \"cohnrestaurantsstore.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "cohnrestaurantsstore.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"coldstonecreamery.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "coldstonecreamery.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"coldstonecreamery.wgiftcard.com\"]": {
@@ -135021,6 +135101,16 @@
             "identifier": "daikin.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"dairyqueen-ca.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "dairyqueen-ca.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"dairyqueen.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "dairyqueen.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"dairyqueen.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "dairyqueen.wgiftcard.com",
@@ -135541,6 +135631,11 @@
             "identifier": "dev-www.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"dev.appstore.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "dev.appstore.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"dev.fimu.me\"]": {
             "bounty": false,
             "identifier": "dev.fimu.me",
@@ -135666,6 +135761,11 @@
             "identifier": "diamondvalleyfcu-xp2.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"dierbergs.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "dierbergs.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"dierbergs.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "dierbergs.wgiftcard.com",
@@ -135744,6 +135844,11 @@
           "[\"url\", \"discover.test3.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "discover.test3.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"disney.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "disney.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"disney.wgiftcard.com\"]": {
@@ -136024,6 +136129,11 @@
           "[\"url\", \"dominioncert.olbanking.com\"]": {
             "bounty": false,
             "identifier": "dominioncert.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"dominos.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "dominos.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"dominos.wgiftcard.com\"]": {
@@ -136609,6 +136719,11 @@
           "[\"url\", \"eddiev.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "eddiev.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"eddievs.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "eddievs.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"eddievstore.wgiftcard.com\"]": {
@@ -137429,6 +137544,16 @@
           "[\"url\", \"familybankonline-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "familybankonline-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"familyexpress.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "familyexpress.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"famousdaves.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "famousdaves.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"famousdaves.wgiftcard.com\"]": {
@@ -140424,6 +140549,11 @@
           "[\"url\", \"goldenrulecu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "goldenrulecu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"golfnow.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "golfnow.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"golfnow.wgiftcard.com\"]": {
@@ -168431,6 +168561,11 @@
             "identifier": "insouth.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"inspirebrands.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "inspirebrands.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"inspirebrands.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "inspirebrands.wgiftcard.com",
@@ -169161,6 +169296,66 @@
             "identifier": "kfc.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"kg-fts-pub-dev.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-fts-pub-dev.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-fts-pub-qa.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-fts-pub-qa.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-fts-pub-test.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-fts-pub-test.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-fts-pub-uat.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-fts-pub-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-gbs-pub-dev.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-gbs-pub-dev.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-gbs-pub-qa.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-gbs-pub-qa.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-gbs-pub-test.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-gbs-pub-test.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-gbs-pub-uat.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-gbs-pub-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-shr-pub-dev.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-shr-pub-dev.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-shr-pub-qa.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-shr-pub-qa.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-shr-pub-test.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-shr-pub-test.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"kg-shr-pub-uat.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "kg-shr-pub-uat.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"kingstonnationalbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "kingstonnationalbank-p2.onlinebank.com",
@@ -169816,6 +170011,11 @@
             "identifier": "licensingapi-integration.bypassmobile.com",
             "type": "url"
           },
+          "[\"url\", \"lift.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "lift.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"lincolnsdacu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "lincolnsdacu-dc.cert.fec-dc.fiservapps.com",
@@ -169886,6 +170086,11 @@
             "identifier": "lmefcu-dn.financial-net.com",
             "type": "url"
           },
+          "[\"url\", \"localfavorite.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "localfavorite.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"localfavorite.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "localfavorite.wgiftcard.com",
@@ -169954,6 +170159,11 @@
           "[\"url\", \"longhorn.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "longhorn.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"longhornsteakhouse.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "longhornsteakhouse.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"longhornsteakhouse.wgiftcard.com\"]": {
@@ -170194,6 +170404,11 @@
           "[\"url\", \"madonotcall-dr.govconnect.com\"]": {
             "bounty": false,
             "identifier": "madonotcall-dr.govconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"maggianos.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "maggianos.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"maggianos.wgiftcard.com\"]": {
@@ -172616,6 +172831,11 @@
             "identifier": "neighborhoodcfcu-dn.financial-net.com",
             "type": "url"
           },
+          "[\"url\", \"neimanmarcus.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "neimanmarcus.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"neimanmarcus.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "neimanmarcus.wgiftcard.com",
@@ -173551,6 +173771,16 @@
             "identifier": "ondemand.fiserv.com",
             "type": "url"
           },
+          "[\"url\", \"ondemandreport.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "ondemandreport.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"ondemandreport.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ondemandreport.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"oneazcu.caaweb.com\"]": {
             "bounty": false,
             "identifier": "oneazcu.caaweb.com",
@@ -173689,6 +173919,11 @@
           "[\"url\", \"onlinetest.sawyersavings.bank\"]": {
             "bounty": false,
             "identifier": "onlinetest.sawyersavings.bank",
+            "type": "url"
+          },
+          "[\"url\", \"ontheborder.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "ontheborder.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"ontheborder.wgiftcard.com\"]": {
@@ -174081,6 +174316,11 @@
             "identifier": "pandaexpressstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"panerabread.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "panerabread.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"panerabread.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "panerabread.wgiftcard.com",
@@ -174109,6 +174349,11 @@
           "[\"url\", \"paninnis.cloveronline.com.au\"]": {
             "bounty": false,
             "identifier": "paninnis.cloveronline.com.au",
+            "type": "url"
+          },
+          "[\"url\", \"papamurphys.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "papamurphys.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"papamurphys.wgiftcard.com\"]": {
@@ -174761,6 +175006,11 @@
             "identifier": "petsmartstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"pfchangs.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "pfchangs.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"pfchangs.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "pfchangs.wgiftcard.com",
@@ -174829,6 +175079,11 @@
           "[\"url\", \"pinefcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "pinefcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"pinkberry.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "pinkberry.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"pinkberry.wgiftcard.com\"]": {
@@ -175301,9 +175556,19 @@
             "identifier": "poncebank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"popeyes.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "popeyes.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"popeyes.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "popeyes.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"popeyesca.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "popeyesca.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"portagecountybank-p2.onlinebank.com\"]": {
@@ -176681,6 +176946,11 @@
             "identifier": "quiktrip.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"racetrac.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "racetrac.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"rad-pinpad.paysecure.acculynk.net\"]": {
             "bounty": false,
             "identifier": "rad-pinpad.paysecure.acculynk.net",
@@ -176849,6 +177119,11 @@
           "[\"url\", \"redlobster.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "redlobster.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"redlobsterca.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "redlobsterca.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"redlobstercanada.wgiftcard.com\"]": {
@@ -177761,9 +178036,19 @@
             "identifier": "rustytacostore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"ruthschris.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "ruthschris.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"ruthschris.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "ruthschris.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"ruthschrisca.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "ruthschrisca.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"rv1rv27222-colorado-springs.staging.cloveronline.com\"]": {
@@ -178051,6 +178336,11 @@
             "identifier": "sasshoesstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"saucepizzaandwine.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "saucepizzaandwine.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"saucepizzaandwine.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "saucepizzaandwine.wgiftcard.com",
@@ -178091,6 +178381,16 @@
             "identifier": "sbtcajun.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"scansource-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "scansource-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"scansource.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "scansource.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"scb.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "scb.onlinebank.com",
@@ -178124,6 +178424,16 @@
           "[\"url\", \"scfcu.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "scfcu.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"schedany-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "schedany-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"schedany.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "schedany.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"schertzbank-admin.originate.fiservapps.com\"]": {
@@ -178209,6 +178519,11 @@
           "[\"url\", \"sd3fcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "sd3fcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"seasons52.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "seasons52.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"seasons52.wgiftcard.com\"]": {
@@ -178339,6 +178654,21 @@
           "[\"url\", \"senecasavings.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "senecasavings.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"senva.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "senva.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"serta-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "serta-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"serta.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "serta.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"servbank.architect-cert.fiservapps.com\"]": {
@@ -178596,6 +178926,11 @@
             "identifier": "sgtspos.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"shadymaple.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "shadymaple.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"shareadvantage-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "shareadvantage-dc.cert.fec-dc.fiservapps.com",
@@ -178614,6 +178949,16 @@
           "[\"url\", \"shccu.com\"]": {
             "bounty": false,
             "identifier": "shccu.com",
+            "type": "url"
+          },
+          "[\"url\", \"shelby-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "shelby-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"shelby.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "shelby.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"shelbycountycu-admin.originate.fiservapps.com\"]": {
@@ -178644,6 +178989,26 @@
           "[\"url\", \"shellstore.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "shellstore.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"shelter-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "shelter-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"shelter.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "shelter.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"shieldpayments.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "shieldpayments.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"shimano.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "shimano.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"shimmer-retail-lakeland.staging.cloveronline.com\"]": {
@@ -178706,6 +179071,16 @@
             "identifier": "shoppersstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"shopware-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "shopware-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"shopware.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "shopware.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"shortner.gyft.com\"]": {
             "bounty": false,
             "identifier": "shortner.gyft.com",
@@ -178761,6 +179136,16 @@
             "identifier": "sidneyfederal.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"sierra-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sierra-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"sierra.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sierra.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"sigintlfda-prod.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "sigintlfda-prod.fiservapps.com",
@@ -178791,6 +179176,16 @@
             "identifier": "simmonscert-temp.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"simon-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "simon-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"simon.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "simon.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"simple-retail-oct.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "simple-retail-oct.staging.cloveronline.com",
@@ -178814,6 +179209,11 @@
           "[\"url\", \"sinclairoil.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "sinclairoil.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"singularpayments.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "singularpayments.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"siouxvalleyccu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -178996,6 +179396,56 @@
             "identifier": "slvfed.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"sm-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sm-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"sm.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sm.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"sm.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "sm.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"smartpay.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "smartpay.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"smb-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "smb-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"smb.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "smb.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"smbmon-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "smbmon-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"smbmon.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "smbmon.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"smiths-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "smiths-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"smiths.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "smiths.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"smokeybones.gift.solutions\"]": {
             "bounty": false,
             "identifier": "smokeybones.gift.solutions",
@@ -179034,6 +179484,26 @@
           "[\"url\", \"snap-onca.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "snap-onca.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"snap-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "snap-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"snap.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "snap.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"snapexprs-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "snapexprs-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"snapexprs.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "snapexprs.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"snapon.gift.solutions\"]": {
@@ -179236,6 +179706,16 @@
             "identifier": "sobeys.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"solenis-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "solenis-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"solenis.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "solenis.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"solution-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "solution-p2.onlinebank.com",
@@ -179299,6 +179779,16 @@
           "[\"url\", \"sonicstore.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "sonicstore.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"sotexas-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sotexas-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"sotexas.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sotexas.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"southcentralbank-p2.onlinebank.com\"]": {
@@ -179451,6 +179941,16 @@
             "identifier": "spawish.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"speco-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "speco-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"speco.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "speco.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"speed-bites.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "speed-bites.staging.cloveronline.com",
@@ -179484,6 +179984,11 @@
           "[\"url\", \"sports-authority.bypassmobile.com\"]": {
             "bounty": false,
             "identifier": "sports-authority.bypassmobile.com",
+            "type": "url"
+          },
+          "[\"url\", \"sportspilot.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sportspilot.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"springbankwi.onlinebank.com\"]": {
@@ -179521,6 +180026,11 @@
             "identifier": "sproutsstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"sps.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sps.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"square1bank.fdecs.com\"]": {
             "bounty": false,
             "identifier": "square1bank.fdecs.com",
@@ -179551,6 +180061,16 @@
             "identifier": "sr-docusign-integration.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"sram-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sram-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"sram.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sram.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"srcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "srcu-admin.originate.fiservapps.com",
@@ -179559,6 +180079,21 @@
           "[\"url\", \"srcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "srcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"srmconcrete.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "srmconcrete.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"ssa.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ssa.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"ssa.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "ssa.prinpay.com",
             "type": "url"
           },
           "[\"url\", \"ssbiowa-p2.onlinebank.com\"]": {
@@ -179836,6 +180371,16 @@
             "identifier": "staginggiftcard-lakeland.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"stance-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "stance-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"stance.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "stance.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"standsheets-integration-rad.bypassmobile.com\"]": {
             "bounty": false,
             "identifier": "standsheets-integration-rad.bypassmobile.com",
@@ -179971,6 +180516,51 @@
             "identifier": "statuspageauth.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"staubliec-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "staubliec-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"staubliec.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "staubliec.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"staywell-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "staywell-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"staywell.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "staywell.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"staywell.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "staywell.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"steris-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "steris-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"steris.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "steris.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"sterlingnb-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sterlingnb-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"sterlingnb.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "sterlingnb.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"steubencfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "steubencfcu-dc.cert.fec-dc.fiservapps.com",
@@ -180056,6 +180646,16 @@
             "identifier": "stifelcert.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"stodel-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "stodel-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"stodel.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "stodel.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"stonegatecardservices.fdecs.com\"]": {
             "bounty": false,
             "identifier": "stonegatecardservices.fdecs.com",
@@ -180111,6 +180711,16 @@
             "identifier": "stored-value.bypassmobile.com",
             "type": "url"
           },
+          "[\"url\", \"storis-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "storis-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"storis.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "storis.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"stp2-web.personix.com\"]": {
             "bounty": false,
             "identifier": "stp2-web.personix.com",
@@ -180119,6 +180729,21 @@
           "[\"url\", \"stp2.personix.com\"]": {
             "bounty": false,
             "identifier": "stp2.personix.com",
+            "type": "url"
+          },
+          "[\"url\", \"streamenergy-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "streamenergy-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"streamenergy.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "streamenergy.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"streamline.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "streamline.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"stress5.ipg-online.com\"]": {
@@ -180166,6 +180791,16 @@
             "identifier": "studio.vnlat.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"stuller-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "stuller-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"stuller.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "stuller.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"sturgis-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "sturgis-p2.onlinebank.com",
@@ -180194,6 +180829,21 @@
           "[\"url\", \"subiacofcu-dn.financial-net.com\"]": {
             "bounty": false,
             "identifier": "subiacofcu-dn.financial-net.com",
+            "type": "url"
+          },
+          "[\"url\", \"summit-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "summit-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"summit.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "summit.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"summit.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "summit.prinpay.com",
             "type": "url"
           },
           "[\"url\", \"summitnb-p2.onlinebank.com\"]": {
@@ -180299,6 +180949,16 @@
           "[\"url\", \"support.cardpointe.com\"]": {
             "bounty": false,
             "identifier": "support.cardpointe.com",
+            "type": "url"
+          },
+          "[\"url\", \"supremegolf-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "supremegolf-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"supremegolf.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "supremegolf.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"sustg1apr101-atlanta.staging.cloveronline.com\"]": {
@@ -180509,6 +181169,11 @@
           "[\"url\", \"tacojohns.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "tacojohns.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"tacotime.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "tacotime.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"tacotime.wgiftcard.com\"]": {
@@ -180751,6 +181416,11 @@
             "identifier": "terminal.cc",
             "type": "url"
           },
+          "[\"url\", \"test-acehardware.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-acehardware.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-agentic-commerce.commercehub.solutions\"]": {
             "bounty": false,
             "identifier": "test-agentic-commerce.commercehub.solutions",
@@ -180791,6 +181461,16 @@
             "identifier": "test-bergdorfgoodman.gift.solutions",
             "type": "url"
           },
+          "[\"url\", \"test-bestbuy.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-bestbuy.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-blackriflecoffee.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-blackriflecoffee.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-bose.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-bose.gift.solutions",
@@ -180806,6 +181486,11 @@
             "identifier": "test-buckle.gift.solutions",
             "type": "url"
           },
+          "[\"url\", \"test-buffalowildwings.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-buffalowildwings.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-buffalowildwings.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "test-buffalowildwings.wgiftcard.com",
@@ -180819,6 +181504,11 @@
           "[\"url\", \"test-chevron.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-chevron.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-chuys.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-chuys.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"test-citybbq.gift.solutions\"]": {
@@ -180901,9 +181591,24 @@
             "identifier": "test-deananddeluca.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"test-deltaco.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-deltaco.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-disney.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-disney.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-dr-staging.ipg-online.com\"]": {
             "bounty": false,
             "identifier": "test-dr-staging.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-dunkin.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-dunkin.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"test-eatnpark.gift.solutions\"]": {
@@ -180924,6 +181629,11 @@
           "[\"url\", \"test-firstwatch.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-firstwatch.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-fogodechao.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-fogodechao.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"test-giftcard-atlanta.staging.cloveronline.com\"]": {
@@ -180951,6 +181661,11 @@
             "identifier": "test-gyft-marketplace.gift.solutions",
             "type": "url"
           },
+          "[\"url\", \"test-hotelplanner.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-hotelplanner.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-iherb.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-iherb.gift.solutions",
@@ -180964,6 +181679,11 @@
           "[\"url\", \"test-jackinthebox.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-jackinthebox.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-jcp.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-jcp.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"test-jerseymikes.gift.solutions\"]": {
@@ -180991,6 +181711,11 @@
             "identifier": "test-merchant-houston.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"test-mimiscafe.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-mimiscafe.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-noodles.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-noodles.gift.solutions",
@@ -181016,6 +181741,11 @@
             "identifier": "test-pay.digitalpaymentnetwork.com",
             "type": "url"
           },
+          "[\"url\", \"test-peiwei.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-peiwei.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-petsmart.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-petsmart.gift.solutions",
@@ -181024,6 +181754,11 @@
           "[\"url\", \"test-petsmartca.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-petsmartca.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-pfchangs.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-pfchangs.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"test-pizzahut.gift.solutions\"]": {
@@ -181056,6 +181791,11 @@
             "identifier": "test-smokeybones.gift.solutions",
             "type": "url"
           },
+          "[\"url\", \"test-sobeys.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-sobeys.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-spafinder.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "test-spafinder.wgiftcard.com",
@@ -181069,6 +181809,11 @@
           "[\"url\", \"test-sprouts.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-sprouts.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-stonewoodgrill.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-stonewoodgrill.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"test-sunoco.gift.solutions\"]": {
@@ -181086,6 +181831,11 @@
             "identifier": "test-svmuk.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"test-tacobell.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-tacobell.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"test-thorntons.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "test-thorntons.wgiftcard.com",
@@ -181094,6 +181844,11 @@
           "[\"url\", \"test-thorntonsstore.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "test-thorntonsstore.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-tommyhilfiger.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-tommyhilfiger.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"test-totalwine.gift.solutions\"]": {
@@ -181114,6 +181869,16 @@
           "[\"url\", \"test-vt.natwestpayments.com\"]": {
             "bounty": false,
             "identifier": "test-vt.natwestpayments.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-wafflehouse.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-wafflehouse.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-wendys.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "test-wendys.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"test-winners.gift.solutions\"]": {
@@ -181911,6 +182676,11 @@
             "identifier": "trusttexas.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"tryagentos.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "tryagentos.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"tscbank.olbanking.com\"]": {
             "bounty": false,
             "identifier": "tscbank.olbanking.com",
@@ -182024,6 +182794,11 @@
           "[\"url\", \"uat-fimu-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "uat-fimu-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"uat.appstore.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "uat.appstore.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"uat.checkout-lane.com\"]": {
@@ -183321,6 +184096,11 @@
             "identifier": "usecuweb.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"ushg.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "ushg.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"ushg.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "ushg.wgiftcard.com",
@@ -183394,6 +184174,11 @@
           "[\"url\", \"vahlyonsefcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "vahlyonsefcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"valero.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "valero.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"valero.wgiftcard.com\"]": {
@@ -183559,6 +184344,11 @@
           "[\"url\", \"villagebankonline-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "villagebankonline-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"villageinn.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "villageinn.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"villageinn.wgiftcard.com\"]": {
@@ -184226,6 +185016,11 @@
             "identifier": "westmetroschoolscu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"wetzelspretzels.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "wetzelspretzels.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"wetzelspretzels.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "wetzelspretzels.wgiftcard.com",
@@ -184351,6 +185146,11 @@
             "identifier": "willys.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"willysmexicanagrill.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "willysmexicanagrill.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"wilmingtonsavings-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "wilmingtonsavings-p2.onlinebank.com",
@@ -184359,6 +185159,11 @@
           "[\"url\", \"winco.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "winco.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"wincofoods.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "wincofoods.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"wincostore.wgiftcard.com\"]": {
@@ -185399,6 +186204,11 @@
           "[\"url\", \"yampavalleybank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "yampavalleybank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"yardhouse.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "yardhouse.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"yardhouse.wgiftcard.com\"]": {
@@ -202089,6 +202899,11 @@
             "identifier": "api-jdfcalculator.deere.com",
             "type": "url"
           },
+          "[\"url\", \"api-lotus.deere.com\"]": {
+            "bounty": false,
+            "identifier": "api-lotus.deere.com",
+            "type": "url"
+          },
           "[\"url\", \"api-manufacturing-center.deere.com\"]": {
             "bounty": false,
             "identifier": "api-manufacturing-center.deere.com",
@@ -203277,6 +204092,11 @@
           "[\"url\", \"dc-service.expertconnect.deere.com\"]": {
             "bounty": false,
             "identifier": "dc-service.expertconnect.deere.com",
+            "type": "url"
+          },
+          "[\"url\", \"dcemsappmw-dev.deere.com\"]": {
+            "bounty": false,
+            "identifier": "dcemsappmw-dev.deere.com",
             "type": "url"
           },
           "[\"url\", \"de.benninghoven-gm.com\"]": {
@@ -207107,6 +207927,11 @@
           "[\"url\", \"pdi.deere.com\"]": {
             "bounty": false,
             "identifier": "pdi.deere.com",
+            "type": "url"
+          },
+          "[\"url\", \"pegacsfscert.deere.com\"]": {
+            "bounty": false,
+            "identifier": "pegacsfscert.deere.com",
             "type": "url"
           },
           "[\"url\", \"performanceresults.deere.com\"]": {
@@ -234489,9 +235314,24 @@
             "identifier": "api.taxjar.com",
             "type": "url"
           },
+          "[\"url\", \"app.link.com\"]": {
+            "bounty": true,
+            "identifier": "app.link.com",
+            "type": "url"
+          },
+          "[\"url\", \"app.onelink.com\"]": {
+            "bounty": true,
+            "identifier": "app.onelink.com",
+            "type": "url"
+          },
           "[\"url\", \"app.taxjar.com\"]": {
             "bounty": true,
             "identifier": "app.taxjar.com",
+            "type": "url"
+          },
+          "[\"url\", \"crypto.link.com\"]": {
+            "bounty": true,
+            "identifier": "crypto.link.com",
             "type": "url"
           },
           "[\"url\", \"files.stripe.com\"]": {
@@ -234502,6 +235342,11 @@
           "[\"url\", \"js.stripe.com\"]": {
             "bounty": true,
             "identifier": "js.stripe.com",
+            "type": "url"
+          },
+          "[\"url\", \"link.com\"]": {
+            "bounty": true,
+            "identifier": "link.com",
             "type": "url"
           },
           "[\"url\", \"mcp.stripe.com\"]": {
@@ -234532,6 +235377,11 @@
           "[\"wildcard\", \"*.lemonsqueezy.com\"]": {
             "bounty": true,
             "identifier": "*.lemonsqueezy.com",
+            "type": "wildcard"
+          },
+          "[\"wildcard\", \"*.link.com\"]": {
+            "bounty": true,
+            "identifier": "*.link.com",
             "type": "wildcard"
           },
           "[\"wildcard\", \"*.metronome.com\"]": {
@@ -239423,6 +240273,11 @@
           "[\"url\", \"https://ebctest.cybersource.com/notification-subscriptions\"]": {
             "bounty": true,
             "identifier": "https://ebctest.cybersource.com/notification-subscriptions",
+            "type": "url"
+          },
+          "[\"url\", \"https://ebctest.cybersource.com/oauth\"]": {
+            "bounty": true,
+            "identifier": "https://ebctest.cybersource.com/oauth",
             "type": "url"
           },
           "[\"url\", \"https://ebctest.cybersource.com/oms\"]": {
