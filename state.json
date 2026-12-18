@@ -8625,6 +8625,11 @@
             "identifier": "https://anzscts.registry.org.au/",
             "type": "website"
           },
+          "[\"website\", \"https://apps.connect.monash.edu/apex/\"]": {
+            "bounty": null,
+            "identifier": "https://apps.connect.monash.edu/apex/",
+            "type": "website"
+          },
           "[\"website\", \"https://atr.org.au\"]": {
             "bounty": null,
             "identifier": "https://atr.org.au",
