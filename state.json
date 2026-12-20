@@ -188072,6 +188072,17 @@
         "name": "GoCardless Bug Bounty Program",
         "url": "https://hackerone.com/gocardless_bbp"
       },
+      "https://hackerone.com/gocd": {
+        "assets": {
+          "[\"downloadable_executables\", \"GoCD (https://www.gocd.org/download)\"]": {
+            "bounty": false,
+            "identifier": "GoCD (https://www.gocd.org/download)",
+            "type": "downloadable_executables"
+          }
+        },
+        "name": "GoCD",
+        "url": "https://hackerone.com/gocd"
+      },
       "https://hackerone.com/godaddy-vdp": {
         "assets": {},
         "name": "GoDaddy VDP",
