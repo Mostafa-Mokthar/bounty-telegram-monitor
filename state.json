@@ -3685,7 +3685,63 @@
         "url": "https://bugcrowd.com/engagements/cloudinary"
       },
       "https://bugcrowd.com/engagements/cms-bbpublic": {
-        "assets": {},
+        "assets": {
+          "[\"website\", \"*nsa-idr.cms.gov\"]": {
+            "bounty": null,
+            "identifier": "*nsa-idr.cms.gov",
+            "type": "website"
+          },
+          "[\"website\", \"https://*.bluebutton.cms.gov\"]": {
+            "bounty": null,
+            "identifier": "https://*.bluebutton.cms.gov",
+            "type": "website"
+          },
+          "[\"website\", \"https://*.cms.gov\"]": {
+            "bounty": null,
+            "identifier": "https://*.cms.gov",
+            "type": "website"
+          },
+          "[\"website\", \"https://*.medicaid.gov\"]": {
+            "bounty": null,
+            "identifier": "https://*.medicaid.gov",
+            "type": "website"
+          },
+          "[\"website\", \"https://cmsnationaltrainingprogram.cms.gov/\"]": {
+            "bounty": null,
+            "identifier": "https://cmsnationaltrainingprogram.cms.gov/",
+            "type": "website"
+          },
+          "[\"website\", \"https://csscoperations.com/\"]": {
+            "bounty": null,
+            "identifier": "https://csscoperations.com/",
+            "type": "website"
+          },
+          "[\"website\", \"https://eua.cms.gov/\"]": {
+            "bounty": null,
+            "identifier": "https://eua.cms.gov/",
+            "type": "website"
+          },
+          "[\"website\", \"https://eua.cms.gov/efi\"]": {
+            "bounty": null,
+            "identifier": "https://eua.cms.gov/efi",
+            "type": "website"
+          },
+          "[\"website\", \"https://idm.cms.gov/\"]": {
+            "bounty": null,
+            "identifier": "https://idm.cms.gov/",
+            "type": "website"
+          },
+          "[\"website\", \"https://qpp.cms.gov\"]": {
+            "bounty": null,
+            "identifier": "https://qpp.cms.gov",
+            "type": "website"
+          },
+          "[\"website\", \"https://www.insurekidsnow.gov/\"]": {
+            "bounty": null,
+            "identifier": "https://www.insurekidsnow.gov/",
+            "type": "website"
+          }
+        },
         "name": "Centers for Medicare & Medicaid Services - Public Bug Bounty Program 2026",
         "url": "https://bugcrowd.com/engagements/cms-bbpublic"
       },
@@ -126366,6 +126422,11 @@
             "identifier": "1firstbank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"1firstbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "1firstbank.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"1fsb-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "1fsb-admin.originate.fiservapps.com",
@@ -126431,6 +126492,11 @@
             "identifier": "1stgateway.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"1stnatbk-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "1stnatbk-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"1stnatbk.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "1stnatbk.originate.fiservapps.com",
@@ -126456,9 +126522,19 @@
             "identifier": "1stsecurityroundup-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"2riversacu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "2riversacu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"2riversacu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "2riversacu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"2riversacu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "2riversacu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"360control.fdecs.com\"]": {
@@ -126654,6 +126730,11 @@
           "[\"url\", \"abricu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "abricu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"abtbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "abtbank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"abwebpay-mbod-qa.bankofamerica.com\"]": {
@@ -127096,6 +127177,11 @@
             "identifier": "afnb-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"afnb.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "afnb.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"agentos-dr.fiserv.com\"]": {
             "bounty": false,
             "identifier": "agentos-dr.fiserv.com",
@@ -127129,6 +127215,21 @@
           "[\"url\", \"aglending.architect-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "aglending.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"ahcu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ahcu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"ahcu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "ahcu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"ahcu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ahcu.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"ahefcu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -127429,6 +127530,21 @@
           "[\"url\", \"altoonafcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "altoonafcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"am-accor-pre1-ul.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "am-accor-pre1-ul.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"am-adcb-pre1-ul.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "am-adcb-pre1-ul.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"am-cluk-pre1-ul.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "am-cluk-pre1-ul.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"am-fdel-pre1-ul.fiservapps.com\"]": {
@@ -128406,6 +128522,16 @@
             "identifier": "associatebank.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"associatedhcu.ld.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "associatedhcu.ld.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"associatedhcu.uat-ld.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "associatedhcu.uat-ld.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"astra-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "astra-admin.originate.fiservapps.com",
@@ -128551,6 +128677,16 @@
             "identifier": "auth-uat.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"auth.architect-dime-2249-1.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "auth.architect-dime-2249-1.pdxlab.net",
+            "type": "url"
+          },
+          "[\"url\", \"auth.architect-dime-2249-2.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "auth.architect-dime-2249-2.pdxlab.net",
+            "type": "url"
+          },
           "[\"url\", \"auth.bpm-int.io\"]": {
             "bounty": false,
             "identifier": "auth.bpm-int.io",
@@ -128586,6 +128722,16 @@
             "identifier": "auth.in.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"auth.upgrade-dime-2249-1.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "auth.upgrade-dime-2249-1.pdxlab.net",
+            "type": "url"
+          },
+          "[\"url\", \"auth.upgrade-dime-2249-2.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "auth.upgrade-dime-2249-2.pdxlab.net",
+            "type": "url"
+          },
           "[\"url\", \"auth.xd.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "auth.xd.fiservapps.com",
@@ -128619,6 +128765,11 @@
           "[\"url\", \"availa-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "availa-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"availa.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "availa.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"availabank.onlinebank.com\"]": {
@@ -128891,6 +129042,16 @@
             "identifier": "bakerssquarestore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"bakofcolorado-c2.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bakofcolorado-c2.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bakofcolorado.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bakofcolorado.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"bala.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "bala.staging.cloveronline.com",
@@ -128951,6 +129112,11 @@
             "identifier": "bankaplus-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"bankaplus2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankaplus2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"bankatpeoplesuat.caaweb.com\"]": {
             "bounty": false,
             "identifier": "bankatpeoplesuat.caaweb.com",
@@ -128959,6 +129125,11 @@
           "[\"url\", \"bankatsecurity-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "bankatsecurity-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankatsecurity-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankatsecurity-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"bankatsecurity.originate.fiservapps.com\"]": {
@@ -129081,6 +129252,11 @@
             "identifier": "bankingwithcsb-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"bankisb-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankisb-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"banklandmark-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "banklandmark-p2.onlinebank.com",
@@ -129136,6 +129312,11 @@
             "identifier": "bankofbozeman.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"bankofcalhouncounty-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankofcalhouncounty-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"bankofcattaraugus-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "bankofcattaraugus-p2.onlinebank.com",
@@ -129171,9 +129352,29 @@
             "identifier": "bankofclarke2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"bankofcolorado-c2.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bankofcolorado-c2.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankofcolorado-d2.create-digital-dev.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bankofcolorado-d2.create-digital-dev.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"bankofcolorado.architect-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "bankofcolorado.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankofcolorado.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bankofcolorado.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankofcolorado.create-digital-dev.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bankofcolorado.create-digital-dev.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"bankofcolorado.onlinebank.com\"]": {
@@ -129234,6 +129435,11 @@
           "[\"url\", \"bankofhollandny-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "bankofhollandny-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankofhollandny.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankofhollandny.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"bankofhollysprings-admin.originate.fiservapps.com\"]": {
@@ -129386,6 +129592,11 @@
             "identifier": "bankofsouthtexas-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"bankofsouthtexas.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankofsouthtexas.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"bankoftampauat.caaweb.com\"]": {
             "bounty": false,
             "identifier": "bankoftampauat.caaweb.com",
@@ -129421,6 +129632,11 @@
             "identifier": "bankofutah.caaweb.com",
             "type": "url"
           },
+          "[\"url\", \"bankofwinona-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankofwinona-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"bankri.olbanking.com\"]": {
             "bounty": false,
             "identifier": "bankri.olbanking.com",
@@ -129444,6 +129660,16 @@
           "[\"url\", \"banksbt.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "banksbt.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"banksouthern.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "banksouthern.caaweb.com",
+            "type": "url"
+          },
+          "[\"url\", \"banksouthernuat.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "banksouthernuat.caaweb.com",
             "type": "url"
           },
           "[\"url\", \"banksovereign-p2.onlinebank.com\"]": {
@@ -129531,6 +129757,11 @@
             "identifier": "bankvista.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"bankwith1st-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankwith1st-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"bankwithbos-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "bankwithbos-p2.onlinebank.com",
@@ -129561,14 +129792,29 @@
             "identifier": "bankwithfarmers-admin.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"bankwithfirstcapital-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bankwithfirstcapital-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"bankwithfirstcapital-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "bankwithfirstcapital-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"bankwithfirstcapital.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bankwithfirstcapital.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"bankwithlnb-c2.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "bankwithlnb-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankwithlnb-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bankwithlnb-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"bankwithlnb.onlinebank.com\"]": {
@@ -129941,6 +130187,11 @@
             "identifier": "beapi-cert.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"beapi.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "beapi.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"bearcom-uat.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "bearcom-uat.cardconnect.com",
@@ -130094,6 +130345,16 @@
           "[\"url\", \"bestcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "bestcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bestrewardfcucoop-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bestrewardfcucoop-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"bestrewardfcucoop.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "bestrewardfcucoop.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"betta-lunches-cafe-north-wollongong.cloveronline.com.au\"]": {
@@ -130251,6 +130512,16 @@
             "identifier": "bimba.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"bin.cat.portal.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "bin.cat.portal.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"bin.dev.portal.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "bin.dev.portal.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"bin.dev.portaldocliente.fiserv.com\"]": {
             "bounty": false,
             "identifier": "bin.dev.portaldocliente.fiserv.com",
@@ -130376,6 +130647,11 @@
             "identifier": "bloomsdalebank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"bloomsdalebank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bloomsdalebank.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"bluebonnet-uat.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "bluebonnet-uat.cardconnect.com",
@@ -130404,6 +130680,11 @@
           "[\"url\", \"blueridgebank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "blueridgebank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"blueridgebank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "blueridgebank.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"bluewaterfcu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -130676,6 +130957,21 @@
             "identifier": "botwbank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"boulderdamcu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "boulderdamcu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"boulderdamcu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "boulderdamcu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"boulderdamcu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "boulderdamcu.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"boystown-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "boystown-dc.cert.fec-dc.fiservapps.com",
@@ -130724,6 +131020,11 @@
           "[\"url\", \"bracco.prinpay.com\"]": {
             "bounty": false,
             "identifier": "bracco.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"bradfordbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "bradfordbank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"branding5.secureinternetbank.com\"]": {
@@ -131326,6 +131627,11 @@
             "identifier": "capitol-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"capitol.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "capitol.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"capone.icm-uat.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "capone.icm-uat.fiservapps.com",
@@ -131881,6 +132187,11 @@
             "identifier": "cat.oamportal.fdvs.com",
             "type": "url"
           },
+          "[\"url\", \"cat.portal.operador.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "cat.portal.operador.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"cat.transactionverify.com\"]": {
             "bounty": false,
             "identifier": "cat.transactionverify.com",
@@ -131966,9 +132277,19 @@
             "identifier": "cbctfcu-dc.cert.fec-dc.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"cbfg-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "cbfg-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"cbhutch-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "cbhutch-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"cbhutch.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "cbhutch.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"cbmott-p2.onlinebank.com\"]": {
@@ -132231,6 +132552,21 @@
             "identifier": "cenderabank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"cenderabank2-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cenderabank2-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"cenderabank2-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "cenderabank2-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"cenderabank2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cenderabank2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"censusfcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "censusfcu-admin.originate.fiservapps.com",
@@ -132249,6 +132585,11 @@
           "[\"url\", \"centralbank-c2.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "centralbank-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"centralbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "centralbank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"centralbank.configure-digital-cert.fiservapps.com\"]": {
@@ -132334,6 +132675,11 @@
           "[\"url\", \"centrustbank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "centrustbank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-admin.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "cert-admin.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"cert-agentos-ul.fiserv.com\"]": {
@@ -132551,6 +132897,16 @@
             "identifier": "cert-payments-exchange-pod2.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"cert-payments-exchange-services-pod1.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cert-payments-exchange-services-pod1.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-payments-exchange-services-pod2.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cert-payments-exchange-services-pod2.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"cert-payments-exchange.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "cert-payments-exchange.fiservapps.com",
@@ -132564,6 +132920,11 @@
           "[\"url\", \"cert-referrals.catalyst.clover.com\"]": {
             "bounty": false,
             "identifier": "cert-referrals.catalyst.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-sales.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "cert-sales.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"cert-salesconnect.fiserv.com\"]": {
@@ -132891,6 +133252,16 @@
             "identifier": "ch.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"championcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "championcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"championcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "championcu.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"champps.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "champps.wgiftcard.com",
@@ -133021,9 +133392,19 @@
             "identifier": "cherokeestatebank.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"cherry-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "cherry-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"chesapeaketrust-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "chesapeaketrust-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"chesapeaketrust.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "chesapeaketrust.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"chevron.gift.solutions\"]": {
@@ -133064,6 +133445,11 @@
           "[\"url\", \"chinocommercialbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "chinocommercialbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"chinocommercialbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "chinocommercialbank.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"chinocommercialbank.originate.fiservapps.com\"]": {
@@ -133216,9 +133602,19 @@
             "identifier": "citizensbanktx-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"citizensbanktx.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "citizensbanktx.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"citizensbt-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "citizensbt-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"citizensbt.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "citizensbt.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"citizenscfcu.org\"]": {
@@ -133244,6 +133640,11 @@
           "[\"url\", \"citizensfirstbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "citizensfirstbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"citizensfirstbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "citizensfirstbank.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"citizensoneloan-hp.fdecs.com\"]": {
@@ -133706,6 +134107,11 @@
             "identifier": "cnbohio-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"cnsuatfileupload.olbanking.com\"]": {
+            "bounty": false,
+            "identifier": "cnsuatfileupload.olbanking.com",
+            "type": "url"
+          },
           "[\"url\", \"coafcu-c2.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "coafcu-c2.configure-digital-cert.fiservapps.com",
@@ -133761,6 +134167,11 @@
             "identifier": "coastaloxcafe.cloveronline.com.au",
             "type": "url"
           },
+          "[\"url\", \"coastalstatesbank.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "coastalstatesbank.caaweb.com",
+            "type": "url"
+          },
           "[\"url\", \"coconinofcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "coconinofcu-admin.originate.fiservapps.com",
@@ -133784,6 +134195,11 @@
           "[\"url\", \"coffeebank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "coffeebank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"coffeebank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "coffeebank.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"coffeebank.originate.fiservapps.com\"]": {
@@ -133851,6 +134267,11 @@
             "identifier": "commercecontrol.com",
             "type": "url"
           },
+          "[\"url\", \"commercehub-cat.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "commercehub-cat.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"commercehub-cdn.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "commercehub-cdn.fiservapps.com",
@@ -133866,6 +134287,11 @@
             "identifier": "commercehub-checkout.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"commercehub-custperf.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "commercehub-custperf.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"commercehub-dev-xc.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "commercehub-dev-xc.ns1.fiservapis.com",
@@ -133874,6 +134300,11 @@
           "[\"url\", \"commercehub-dev.fiserv.com\"]": {
             "bounty": false,
             "identifier": "commercehub-dev.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"commercehub-dev.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "commercehub-dev.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"commercehub-ebay-cert-usc1.ns1.fiservapis.com\"]": {
@@ -133919,6 +134350,11 @@
           "[\"url\", \"commercehub-qa.fiserv.com\"]": {
             "bounty": false,
             "identifier": "commercehub-qa.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"commercehub-qa.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "commercehub-qa.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"commercehub-secure-data-capture-cert.fiservapps.com\"]": {
@@ -134046,6 +134482,11 @@
             "identifier": "communitysavingsbank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"communitysavingsbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "communitysavingsbank.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"communitywestbank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "communitywestbank.onlinebank.com",
@@ -134054,6 +134495,21 @@
           "[\"url\", \"compass.cashedge.com\"]": {
             "bounty": false,
             "identifier": "compass.cashedge.com",
+            "type": "url"
+          },
+          "[\"url\", \"compassbank-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "compassbank-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"compassbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "compassbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"compassbank.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "compassbank.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"compeer-poc.fiserv.io\"]": {
@@ -134581,6 +135037,11 @@
             "identifier": "crafco.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"cranberryfcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cranberryfcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"cranberryfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "cranberryfcu-dc.cert.fec-dc.fiservapps.com",
@@ -134589,6 +135050,11 @@
           "[\"url\", \"cranberryfcu-dn.financial-net.com\"]": {
             "bounty": false,
             "identifier": "cranberryfcu-dn.financial-net.com",
+            "type": "url"
+          },
+          "[\"url\", \"cranberryfcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cranberryfcu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"crb-p2.onlinebank.com\"]": {
@@ -134694,6 +135160,11 @@
           "[\"url\", \"crocs.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "crocs.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"crownbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "crownbank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"crunch-and-coast-clyde.cloveronline.com.au\"]": {
@@ -135086,6 +135557,16 @@
             "identifier": "cvfcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"cvmccu-dc.cert.fec-dc.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cvmccu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"cvmccu-dn.financial-net.com\"]": {
+            "bounty": false,
+            "identifier": "cvmccu-dn.financial-net.com",
+            "type": "url"
+          },
           "[\"url\", \"cwcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "cwcu-admin.originate.fiservapps.com",
@@ -135139,6 +135620,11 @@
           "[\"url\", \"dairystatebank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "dairystatebank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"dairystatebank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "dairystatebank.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"dairystatebank.originate.fiservapps.com\"]": {
@@ -135294,6 +135780,11 @@
           "[\"url\", \"dbd.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "dbd.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"dbp-web-us-test-createxd-sni01.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "dbp-web-us-test-createxd-sni01.pdxlab.net",
             "type": "url"
           },
           "[\"url\", \"dcalonline.com\"]": {
@@ -135656,6 +136147,11 @@
             "identifier": "dev.fimu.me",
             "type": "url"
           },
+          "[\"url\", \"dev.portal.operador.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "dev.portal.operador.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"dev.transactionwireless.com\"]": {
             "bounty": false,
             "identifier": "dev.transactionwireless.com",
@@ -135691,6 +136187,11 @@
             "identifier": "dev5.dev.clover.com",
             "type": "url"
           },
+          "[\"url\", \"dev6.cardhub.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "dev6.cardhub.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"dev6.dev.clover.com\"]": {
             "bounty": false,
             "identifier": "dev6.dev.clover.com",
@@ -135701,14 +136202,29 @@
             "identifier": "dev6.eu.dev.clover.com",
             "type": "url"
           },
+          "[\"url\", \"dev7.cardhub.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "dev7.cardhub.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"dev7.dev.clover.com\"]": {
             "bounty": false,
             "identifier": "dev7.dev.clover.com",
             "type": "url"
           },
+          "[\"url\", \"dev8.cardhub.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "dev8.cardhub.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"devauth-snappay.fiserv.io\"]": {
             "bounty": false,
             "identifier": "devauth-snappay.fiserv.io",
+            "type": "url"
+          },
+          "[\"url\", \"devcert.olbanking.com\"]": {
+            "bounty": false,
+            "identifier": "devcert.olbanking.com",
             "type": "url"
           },
           "[\"url\", \"developerstudio.fiserv.com\"]": {
@@ -135726,6 +136242,11 @@
             "identifier": "devonseafood.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"devopscert.olbanking.com\"]": {
+            "bounty": false,
+            "identifier": "devopscert.olbanking.com",
+            "type": "url"
+          },
           "[\"url\", \"devote.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "devote.cardconnect.com",
@@ -135741,9 +136262,24 @@
             "identifier": "dexis.prinpay.com",
             "type": "url"
           },
+          "[\"url\", \"dfcu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "dfcu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"dfcu-financial.fdecs.com\"]": {
             "bounty": false,
             "identifier": "dfcu-financial.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"dfcu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "dfcu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"dfcu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "dfcu.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"dfcutulsa-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -135794,6 +136330,11 @@
           "[\"url\", \"digitalbillpay.firstcitizens.com\"]": {
             "bounty": false,
             "identifier": "digitalbillpay.firstcitizens.com",
+            "type": "url"
+          },
+          "[\"url\", \"dime-temp.olbanking.com\"]": {
+            "bounty": false,
+            "identifier": "dime-temp.olbanking.com",
             "type": "url"
           },
           "[\"url\", \"dime.architect-cert.fiservapps.com\"]": {
@@ -136046,6 +136587,16 @@
             "identifier": "dmmcatm.fiservapp.com",
             "type": "url"
           },
+          "[\"url\", \"dmmcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "dmmcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"dmmcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "dmmcu.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"dmmdrb.fiservapp.com\"]": {
             "bounty": false,
             "identifier": "dmmdrb.fiservapp.com",
@@ -136119,6 +136670,11 @@
           "[\"url\", \"dollarbank.architect-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "dollarbank.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"dollarbank2.architect-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "dollarbank2.architect-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"dominion-uat.cardconnect.com\"]": {
@@ -136386,6 +136942,16 @@
             "identifier": "dpp.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"dps-ui-cat.fiservapp.com\"]": {
+            "bounty": false,
+            "identifier": "dps-ui-cat.fiservapp.com",
+            "type": "url"
+          },
+          "[\"url\", \"dps-ui.fiservapp.com\"]": {
+            "bounty": false,
+            "identifier": "dps-ui.fiservapp.com",
+            "type": "url"
+          },
           "[\"url\", \"dr-aibmope.firstdata.eu\"]": {
             "bounty": false,
             "identifier": "dr-aibmope.firstdata.eu",
@@ -136631,6 +137197,11 @@
             "identifier": "ebankstar.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"ebas-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ebas-cert.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ebas-dev.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ebas-dev.fiservapis.com",
@@ -136641,14 +137212,34 @@
             "identifier": "ebas-uat.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ebas.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ebas.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ebg.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "ebg.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"ebillapi-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ebillapi-cert.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ebillapi-dev.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ebillapi-dev.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ebillapi-uat.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ebillapi-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ebillapi.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ebillapi.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ebillapi.fiservapps.com\"]": {
@@ -136881,6 +137472,16 @@
             "identifier": "elemibk.caaweb.com",
             "type": "url"
           },
+          "[\"url\", \"elktonbankandtrust-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "elktonbankandtrust-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"elktonbankandtrust.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "elktonbankandtrust.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"elmerbank.architect-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "elmerbank.architect-cert.fiservapps.com",
@@ -137081,6 +137682,36 @@
             "identifier": "enbrightcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"enfactccs-dev.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "enfactccs-dev.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"enfactccs-dev3.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "enfactccs-dev3.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"enfactccs-test1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "enfactccs-test1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"enfactccs-test2.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "enfactccs-test2.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"enfactccs-test3.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "enfactccs-test3.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"enfactccs-uat.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "enfactccs-uat.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"enmark.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "enmark.cardconnect.com",
@@ -137161,6 +137792,11 @@
             "identifier": "eoefcu-admin.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"eoefcu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "eoefcu-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"eoefcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "eoefcu.originate.fiservapps.com",
@@ -137206,6 +137842,11 @@
             "identifier": "equity.caaweb.com",
             "type": "url"
           },
+          "[\"url\", \"equityuat.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "equityuat.caaweb.com",
+            "type": "url"
+          },
           "[\"url\", \"eqx-mop2.telecash.de\"]": {
             "bounty": false,
             "identifier": "eqx-mop2.telecash.de",
@@ -137214,6 +137855,16 @@
           "[\"url\", \"eqx-mopq-new.firstdata.eu\"]": {
             "bounty": false,
             "identifier": "eqx-mopq-new.firstdata.eu",
+            "type": "url"
+          },
+          "[\"url\", \"eqx-online-qa.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "eqx-online-qa.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"eqx-securepayments.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "eqx-securepayments.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"eqx-www.fiserv.oneportal24.firstdata.com\"]": {
@@ -137414,6 +138065,16 @@
           "[\"url\", \"evergreenfederal-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "evergreenfederal-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"evergreenfederalbank-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "evergreenfederalbank-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"evergreenfederalbank.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "evergreenfederalbank.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"everywherereward.com\"]": {
@@ -137734,6 +138395,11 @@
           "[\"url\", \"fcbbanks.architect-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "fcbbanks.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"fcbbanks.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "fcbbanks.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"fccucharlescity-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -138211,6 +138877,21 @@
             "identifier": "ffnwbcert-temp.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"ffs-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ffs-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"ffs-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "ffs-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"ffs.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ffs.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"ffsbweb-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "ffsbweb-p2.onlinebank.com",
@@ -138219,6 +138900,11 @@
           "[\"url\", \"ffsbweb.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "ffsbweb.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"fhb.cloversecurity.com\"]": {
+            "bounty": false,
+            "identifier": "fhb.cloversecurity.com",
             "type": "url"
           },
           "[\"url\", \"fhb.olbanking.com\"]": {
@@ -138696,6 +139382,11 @@
             "identifier": "firstfedweb.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"firstfedweb2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "firstfedweb2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"firstfinancial-in.fiserv.io\"]": {
             "bounty": false,
             "identifier": "firstfinancial-in.fiserv.io",
@@ -138739,6 +139430,21 @@
           "[\"url\", \"firstgeneralbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "firstgeneralbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"firstharvestcu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "firstharvestcu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"firstharvestcu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "firstharvestcu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"firstharvestcu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "firstharvestcu.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"firsthorizon.icm-uat.fiservapps.com\"]": {
@@ -138946,6 +139652,11 @@
             "identifier": "firstunitedonline-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"firstunitedonline.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "firstunitedonline.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"firstutahbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "firstutahbank-p2.onlinebank.com",
@@ -139076,9 +139787,34 @@
             "identifier": "fiservtestservicepoint.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"flagstar-c2.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "flagstar-c2.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"flagstar-d2.create-digital-dev.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "flagstar-d2.create-digital-dev.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"flagstar.architect-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "flagstar.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"flagstar.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "flagstar.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"flagstar.create-digital-dev.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "flagstar.create-digital-dev.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"flagstarcert.olbanking.com\"]": {
+            "bounty": false,
+            "identifier": "flagstarcert.olbanking.com",
             "type": "url"
           },
           "[\"url\", \"flavors.staging.cloveronline.com\"]": {
@@ -139104,6 +139840,21 @@
           "[\"url\", \"flemingsstore.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "flemingsstore.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"flfcu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "flfcu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"flfcu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "flfcu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"flfcu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "flfcu.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"flintgrp.cardconnect.com\"]": {
@@ -139231,6 +139982,11 @@
             "identifier": "fnbamboy-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"fnbamboy.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "fnbamboy.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"fnbava-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "fnbava-p2.onlinebank.com",
@@ -139296,6 +140052,26 @@
             "identifier": "fnbcokato.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"fnbetx-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "fnbetx-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"fnbetx-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "fnbetx-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"fnbetx.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "fnbetx.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"fnbetx.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "fnbetx.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"fnbhartford-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "fnbhartford-p2.onlinebank.com",
@@ -139304,6 +140080,11 @@
           "[\"url\", \"fnbky-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "fnbky-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"fnbky.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "fnbky.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"fnblecenter-p2.onlinebank.com\"]": {
@@ -139756,6 +140537,11 @@
             "identifier": "frazerbank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"frazerbank2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "frazerbank2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"frbfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "frbfcu-dc.cert.fec-dc.fiservapps.com",
@@ -139779,6 +140565,11 @@
           "[\"url\", \"frontierbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "frontierbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"frontierbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "frontierbank.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"frost.icm-uat.fiservapps.com\"]": {
@@ -139869,6 +140660,11 @@
           "[\"url\", \"fsbbanks-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "fsbbanks-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"fsbbanks-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "fsbbanks-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"fsbbanks.originate.fiservapps.com\"]": {
@@ -139964,6 +140760,11 @@
           "[\"url\", \"fsbnh.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "fsbnh.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"fsbshannonpolo-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "fsbshannonpolo-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"fsbtahlequah-p2.onlinebank.com\"]": {
@@ -140139,6 +140940,11 @@
           "[\"url\", \"fullservicecredit-ws-test.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "fullservicecredit-ws-test.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"fullservicecredit-ws.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "fullservicecredit-ws.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"fusionseven-uat.cardconnect.com\"]": {
@@ -140336,6 +141142,21 @@
             "identifier": "gencofcu-admin.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"gencofcu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "gencofcu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"gencofcu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "gencofcu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"gencofcu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "gencofcu.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"gencofcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "gencofcu.originate.fiservapps.com",
@@ -140359,6 +141180,11 @@
           "[\"url\", \"genesisbankcert.olbanking.com\"]": {
             "bounty": false,
             "identifier": "genesisbankcert.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"genoabank.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "genoabank.caaweb.com",
             "type": "url"
           },
           "[\"url\", \"genoacb-p2.onlinebank.com\"]": {
@@ -140549,6 +141375,21 @@
           "[\"url\", \"gnbbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "gnbbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"gnbbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "gnbbank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"goldencirclecu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "goldencirclecu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"goldencirclecu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "goldencirclecu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"goldencorral.wgiftcard.com\"]": {
@@ -140776,6 +141617,11 @@
             "identifier": "greatmidwestbank.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"greatmidwestbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "greatmidwestbank.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"greatnationsbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "greatnationsbank-p2.onlinebank.com",
@@ -140834,6 +141680,11 @@
           "[\"url\", \"greenvillefederal.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "greenvillefederal.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"greenvillesavings-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "greenvillesavings-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"greenwaybank-admin.originate.fiservapps.com\"]": {
@@ -140971,6 +141822,11 @@
             "identifier": "gtservices.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"guarantybnk-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "guarantybnk-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"guardiansavingsbank-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "guardiansavingsbank-admin.originate.fiservapps.com",
@@ -140984,6 +141840,21 @@
           "[\"url\", \"guardianscu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "guardianscu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"guardianscu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "guardianscu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"guardianscu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "guardianscu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"guardianscu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "guardianscu.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"guardianscu.originate.fiservapps.com\"]": {
@@ -141276,6 +142147,16 @@
             "identifier": "heartlandsteakco.gift.solutions",
             "type": "url"
           },
+          "[\"url\", \"hecoefcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "hecoefcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"hecoefcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "hecoefcu.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"hefcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "hefcu-admin.originate.fiservapps.com",
@@ -141374,6 +142255,11 @@
           "[\"url\", \"heritagebankandtrust.caaweb.com\"]": {
             "bounty": false,
             "identifier": "heritagebankandtrust.caaweb.com",
+            "type": "url"
+          },
+          "[\"url\", \"heritagebankandtrustuat.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "heritagebankandtrustuat.caaweb.com",
             "type": "url"
           },
           "[\"url\", \"heritagebankmn-p2.onlinebank.com\"]": {
@@ -141651,6 +142537,16 @@
             "identifier": "hometrusttest.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"homewoodfsb-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "homewoodfsb-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"homewoodfsb.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "homewoodfsb.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"homol.caixatem.fiserv.com.br\"]": {
             "bounty": false,
             "identifier": "homol.caixatem.fiserv.com.br",
@@ -141689,6 +142585,16 @@
           "[\"url\", \"horchowstore.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "horchowstore.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"horizonretail.cat.portalhub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "horizonretail.cat.portalhub.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"horizonretail.dev.portalhub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "horizonretail.dev.portalhub.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"hornbachers.wgiftcard.com\"]": {
@@ -141809,6 +142715,11 @@
           "[\"url\", \"hsbankiowa.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "hsbankiowa.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"hsbankiowa2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "hsbankiowa2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"hsbc-achex-dr.onefiserv.com\"]": {
@@ -168071,6 +168982,11 @@
             "identifier": "hunterfan.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"huntington.cloversecurity.com\"]": {
+            "bounty": false,
+            "identifier": "huntington.cloversecurity.com",
+            "type": "url"
+          },
           "[\"url\", \"huntington.fdecs.com\"]": {
             "bounty": false,
             "identifier": "huntington.fdecs.com",
@@ -168244,6 +169160,11 @@
           "[\"url\", \"iconex.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "iconex.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"ics.cloversecurity.com\"]": {
+            "bounty": false,
+            "identifier": "ics.cloversecurity.com",
             "type": "url"
           },
           "[\"url\", \"idahotrust-p2.onlinebank.com\"]": {
@@ -168511,6 +169432,11 @@
             "identifier": "ingress-aztest.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"inlaneservice-checkfreepay-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "inlaneservice-checkfreepay-cert.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"inlaneservice-checkfreepay-dev.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "inlaneservice-checkfreepay-dev.fiservapis.com",
@@ -168519,6 +169445,11 @@
           "[\"url\", \"inlaneservice-checkfreepay-uat.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "inlaneservice-checkfreepay-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"inlaneservice-checkfreepay.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "inlaneservice-checkfreepay.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"innoutburger.wgiftcard.com\"]": {
@@ -168574,6 +169505,11 @@
           "[\"url\", \"insouth.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "insouth.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"inspirebrands.cloversecurity.com\"]": {
+            "bounty": false,
+            "identifier": "inspirebrands.cloversecurity.com",
             "type": "url"
           },
           "[\"url\", \"inspirebrands.gift.solutions\"]": {
@@ -168656,9 +169592,19 @@
             "identifier": "intracoastal.caaweb.com",
             "type": "url"
           },
+          "[\"url\", \"intracoastalbank-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "intracoastalbank-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"intracoastalbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "intracoastalbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"intracoastalbank.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "intracoastalbank.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"investmentsb-p2.onlinebank.com\"]": {
@@ -168796,9 +169742,19 @@
             "identifier": "ite-dev.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"ite-prod.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ite-prod.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"ite-qa.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "ite-qa.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"ite-uat.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ite-uat.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"itemprocessing-cit-oasis.fiservapps.com\"]": {
@@ -168874,6 +169830,16 @@
           "[\"url\", \"j4hsalon.staging.cloveronline.com\"]": {
             "bounty": false,
             "identifier": "j4hsalon.staging.cloveronline.com",
+            "type": "url"
+          },
+          "[\"url\", \"jaclcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "jaclcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"jaclcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "jaclcu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"jalexanders.wgiftcard.com\"]": {
@@ -169381,6 +170347,11 @@
             "identifier": "kingstonnationalbank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"kingstonnationalbank2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "kingstonnationalbank2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"kiosk-api.bpm-int.io\"]": {
             "bounty": false,
             "identifier": "kiosk-api.bpm-int.io",
@@ -169831,6 +170802,11 @@
             "identifier": "ld.bypassmobile.com",
             "type": "url"
           },
+          "[\"url\", \"leadbankuat.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "leadbankuat.caaweb.com",
+            "type": "url"
+          },
           "[\"url\", \"leaderbank-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "leaderbank-admin.originate.fiservapps.com",
@@ -170036,6 +171012,11 @@
             "identifier": "lincolnsdacu-dc.cert.fec-dc.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"link-checkfreepay-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "link-checkfreepay-cert.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"link-checkfreepay-dev.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "link-checkfreepay-dev.fiservapis.com",
@@ -170044,6 +171025,11 @@
           "[\"url\", \"link-checkfreepay-uat.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "link-checkfreepay-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"link-checkfreepay.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "link-checkfreepay.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"link.clover.com\"]": {
@@ -170881,6 +171867,16 @@
             "identifier": "mcsbank.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"mct-fcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "mct-fcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"mct-fcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "mct-fcu.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"mct-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "mct-p2.onlinebank.com",
@@ -170924,6 +171920,11 @@
           "[\"url\", \"mechanics.olbanking.com\"]": {
             "bounty": false,
             "identifier": "mechanics.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"mechanicsbank-temp.olbanking.com\"]": {
+            "bounty": false,
+            "identifier": "mechanicsbank-temp.olbanking.com",
             "type": "url"
           },
           "[\"url\", \"mechanicsbankuat.caaweb.com\"]": {
@@ -171566,6 +172567,16 @@
             "identifier": "mirastarfcu.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"misc-dr.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "misc-dr.firstdata.eu",
+            "type": "url"
+          },
+          "[\"url\", \"misc.firstdata.eu\"]": {
+            "bounty": false,
+            "identifier": "misc.firstdata.eu",
+            "type": "url"
+          },
           "[\"url\", \"misconsultas.com.ar\"]": {
             "bounty": false,
             "identifier": "misconsultas.com.ar",
@@ -171924,6 +172935,16 @@
           "[\"url\", \"mope.firstdata.eu\"]": {
             "bounty": false,
             "identifier": "mope.firstdata.eu",
+            "type": "url"
+          },
+          "[\"url\", \"morasp-az-lowers-web-ssr-13.fiservmobileapps.com\"]": {
+            "bounty": false,
+            "identifier": "morasp-az-lowers-web-ssr-13.fiservmobileapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"morasp-az-lowers-web-ssr-18.fiservmobileapps.com\"]": {
+            "bounty": false,
+            "identifier": "morasp-az-lowers-web-ssr-18.fiservmobileapps.com",
             "type": "url"
           },
           "[\"url\", \"morgantonsavings-p2.onlinebank.com\"]": {
@@ -172376,6 +173397,16 @@
             "identifier": "mycmccu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"mycommunitynationalbank-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "mycommunitynationalbank-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"mycommunitynationalbank.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "mycommunitynationalbank.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"myems.emspay.eu\"]": {
             "bounty": false,
             "identifier": "myems.emspay.eu",
@@ -172424,6 +173455,11 @@
           "[\"url\", \"myfirstbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "myfirstbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"myfirstbank.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "myfirstbank.caaweb.com",
             "type": "url"
           },
           "[\"url\", \"myfmbank-p2.onlinebank.com\"]": {
@@ -172509,6 +173545,16 @@
           "[\"url\", \"mykemba.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "mykemba.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"mylegacybank-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "mylegacybank-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"mylegacybank.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "mylegacybank.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"mylibertytrust-p2.onlinebank.com\"]": {
@@ -172836,6 +173882,11 @@
             "identifier": "needhambank.caaweb.com",
             "type": "url"
           },
+          "[\"url\", \"neighborhoodcfcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "neighborhoodcfcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"neighborhoodcfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "neighborhoodcfcu-dc.cert.fec-dc.fiservapps.com",
@@ -172844,6 +173895,11 @@
           "[\"url\", \"neighborhoodcfcu-dn.financial-net.com\"]": {
             "bounty": false,
             "identifier": "neighborhoodcfcu-dn.financial-net.com",
+            "type": "url"
+          },
+          "[\"url\", \"neighborhoodcfcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "neighborhoodcfcu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"neimanmarcus.gift.solutions\"]": {
@@ -173031,6 +174087,16 @@
             "identifier": "nextierbank.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"nexuscommerceholdings.cat.portalhub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "nexuscommerceholdings.cat.portalhub.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"nexuscommerceholdings.dev.portalhub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "nexuscommerceholdings.dev.portalhub.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"niam.fiserv.com\"]": {
             "bounty": false,
             "identifier": "niam.fiserv.com",
@@ -173076,6 +174142,11 @@
             "identifier": "nisc.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"nisc.cloversecurity.com\"]": {
+            "bounty": false,
+            "identifier": "nisc.cloversecurity.com",
+            "type": "url"
+          },
           "[\"url\", \"njlpscu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "njlpscu-admin.originate.fiservapps.com",
@@ -173106,9 +174177,19 @@
             "identifier": "nmbonline.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"nnmecu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "nnmecu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"nnmecu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "nnmecu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"nnmecu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "nnmecu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"nonprod-websocket.catalyst.clover.com\"]": {
@@ -173314,6 +174395,16 @@
           "[\"url\", \"novafcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "novafcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"novapayservices.cat.portalhub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "novapayservices.cat.portalhub.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"novapayservices.dev.portalhub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "novapayservices.dev.portalhub.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"novi.cardconnect.com\"]": {
@@ -173851,6 +174942,21 @@
             "identifier": "online-cat.telecash.de",
             "type": "url"
           },
+          "[\"url\", \"online-dr.telecash.de\"]": {
+            "bounty": false,
+            "identifier": "online-dr.telecash.de",
+            "type": "url"
+          },
+          "[\"url\", \"online-equ.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "online-equ.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"online-esh.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "online-esh.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"online.alecu.org\"]": {
             "bounty": false,
             "identifier": "online.alecu.org",
@@ -174204,6 +175310,16 @@
           "[\"url\", \"p2p-regions.api.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "p2p-regions.api.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"p2pservices-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "p2pservices-cert.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"p2pservices.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "p2pservices.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"p3-cert.captcha-billpay.com\"]": {
@@ -175526,6 +176642,16 @@
             "identifier": "podi.robo.secureinternetbank.com",
             "type": "url"
           },
+          "[\"url\", \"podj.accessmgr.secureinternetbank.com\"]": {
+            "bounty": false,
+            "identifier": "podj.accessmgr.secureinternetbank.com",
+            "type": "url"
+          },
+          "[\"url\", \"podj.robo.secureinternetbank.com\"]": {
+            "bounty": false,
+            "identifier": "podj.robo.secureinternetbank.com",
+            "type": "url"
+          },
           "[\"url\", \"podo.robo.secureinternetbank.com\"]": {
             "bounty": false,
             "identifier": "podo.robo.secureinternetbank.com",
@@ -175654,6 +176780,11 @@
           "[\"url\", \"portaldocliente.softwareexpress.com.br\"]": {
             "bounty": false,
             "identifier": "portaldocliente.softwareexpress.com.br",
+            "type": "url"
+          },
+          "[\"url\", \"portaldocliented.softwareexpress.com.br\"]": {
+            "bounty": false,
+            "identifier": "portaldocliented.softwareexpress.com.br",
             "type": "url"
           },
           "[\"url\", \"portaldoclienteh.softwareexpress.com.br\"]": {
@@ -176606,6 +177737,16 @@
             "identifier": "prosperitytest.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"psb1922-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "psb1922-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"psb1922.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "psb1922.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"psbanywhere.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "psbanywhere.onlinebank.com",
@@ -176784,6 +177925,11 @@
           "[\"url\", \"qa-r2-cardvalet-m.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "qa-r2-cardvalet-m.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa-sales.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "qa-sales.businesstrack.com",
             "type": "url"
           },
           "[\"url\", \"qa-sales.fiserv.com\"]": {
@@ -178171,6 +179317,16 @@
             "identifier": "salemvafcu-admin.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"salemvafcu-dc.cert.fec-dc.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "salemvafcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"salemvafcu-dn.financial-net.com\"]": {
+            "bounty": false,
+            "identifier": "salemvafcu-dn.financial-net.com",
+            "type": "url"
+          },
           "[\"url\", \"salemvafcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "salemvafcu.originate.fiservapps.com",
@@ -178566,6 +179722,11 @@
             "identifier": "securcommunityfcu-dn.financial-net.com",
             "type": "url"
           },
+          "[\"url\", \"securcommunityfcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "securcommunityfcu.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"secure-urwfcu.org\"]": {
             "bounty": false,
             "identifier": "secure-urwfcu.org",
@@ -178599,6 +179760,11 @@
           "[\"url\", \"securedelivery.online.e-gulfbank.com\"]": {
             "bounty": false,
             "identifier": "securedelivery.online.e-gulfbank.com",
+            "type": "url"
+          },
+          "[\"url\", \"securenow-uat.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "securenow-uat.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"securenowcp-cert.nsone.fiservapps.com\"]": {
@@ -179101,9 +180267,19 @@
             "identifier": "shortner.gyft.com",
             "type": "url"
           },
+          "[\"url\", \"showmecu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "showmecu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"showmecu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "showmecu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"showmecu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "showmecu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"shrewsburycu-admin.originate.fiservapps.com\"]": {
@@ -180016,6 +181192,11 @@
             "identifier": "springfieldstate-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"springhillbank-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "springhillbank-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"springhillbank-c2.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "springhillbank-c2.configure-digital-cert.fiservapps.com",
@@ -180024,6 +181205,11 @@
           "[\"url\", \"springhillbank.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "springhillbank.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"springhillbank.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "springhillbank.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"sprouts.gift.solutions\"]": {
@@ -180059,6 +181245,11 @@
           "[\"url\", \"sr-api-qa.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "sr-api-qa.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"sr-api.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "sr-api.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"sr-docusign-integration-dit1.fiservapps.com\"]": {
@@ -180134,6 +181325,16 @@
           "[\"url\", \"ssbwyoo-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "ssbwyoo-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"ssefcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ssefcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"ssefcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ssefcu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"sso-p2p-bmo.fiservapps.com\"]": {
@@ -180476,6 +181677,16 @@
             "identifier": "staroftexascu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"starsfcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "starsfcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"starsfcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "starsfcu.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"start-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "start-cert.fiservapis.com",
@@ -180816,6 +182027,11 @@
             "identifier": "stuller.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"sturdyonline.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "sturdyonline.caaweb.com",
+            "type": "url"
+          },
           "[\"url\", \"sturgis-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "sturgis-p2.onlinebank.com",
@@ -181001,6 +182217,11 @@
             "identifier": "svb-ach-btat2.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"svb-ach-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "svb-ach-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"svb-ach-dr.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "svb-ach-dr.fiservapps.com",
@@ -181051,6 +182272,11 @@
             "identifier": "svmuk.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"svpsewing.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "svpsewing.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"svsus-merchant.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "svsus-merchant.wgiftcard.com",
@@ -181071,9 +182297,19 @@
             "identifier": "swbfcu-dc.cert.fec-dc.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"swcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "swcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"swcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "swcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"swcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "swcu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"sweetfrog.gift.solutions\"]": {
@@ -181101,6 +182337,51 @@
             "identifier": "swempfcu.org",
             "type": "url"
           },
+          "[\"url\", \"swire-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "swire-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"swire.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "swire.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"swirepay.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "swirepay.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"swissarmy-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "swissarmy-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"swissarmy.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "swissarmy.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"swisslog-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "swisslog-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"swisslog.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "swisslog.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"swofcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "swofcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"swofcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "swofcu.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"syfbank.tn.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "syfbank.tn.fiservapps.com",
@@ -181124,6 +182405,16 @@
           "[\"url\", \"synergyfcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "synergyfcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"synnex-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "synnex-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"synnex.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "synnex.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"synovus.icm-uat.fiservapps.com\"]": {
@@ -181159,6 +182450,16 @@
           "[\"url\", \"tableau-saml.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "tableau-saml.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"tacit.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tacit.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tacit.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "tacit.prinpay.com",
             "type": "url"
           },
           "[\"url\", \"tacobell.gift.solutions\"]": {
@@ -181426,9 +182727,24 @@
             "identifier": "telecash.de",
             "type": "url"
           },
+          "[\"url\", \"telosprocessing.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "telosprocessing.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"terminal.cc\"]": {
             "bounty": false,
             "identifier": "terminal.cc",
+            "type": "url"
+          },
+          "[\"url\", \"tervis-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tervis-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tervis.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tervis.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"test-acehardware.gift.solutions\"]": {
@@ -182056,9 +183372,19 @@
             "identifier": "testpossgts.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"tewksburyfcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "tewksburyfcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"tewksburyfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "tewksburyfcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"tewksburyfcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "tewksburyfcu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"texasadvantagecommunitybank.onlinebank.com\"]": {
@@ -182079,6 +183405,16 @@
           "[\"url\", \"texaschampionbank.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "texaschampionbank.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"texasdir-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "texasdir-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"texasdir.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "texasdir.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"texasfinancialbank-admin.originate.fiservapps.com\"]": {
@@ -182114,6 +183450,11 @@
           "[\"url\", \"textelcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "textelcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"tfmc.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tfmc.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"tgifridays.wgiftcard.com\"]": {
@@ -182221,6 +183562,21 @@
             "identifier": "theprovidentbankuat.caaweb.com",
             "type": "url"
           },
+          "[\"url\", \"therapynotes-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "therapynotes-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"therapynotes.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "therapynotes.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"therapynotes.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "therapynotes.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"theseus-c2.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "theseus-c2.configure-digital-cert.fiservapps.com",
@@ -182276,6 +183632,16 @@
             "identifier": "threerivers.icm.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"thyssenkrupp-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "thyssenkrupp-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"thyssenkrupp.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "thyssenkrupp.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"tib.fdecs.com\"]": {
             "bounty": false,
             "identifier": "tib.fdecs.com",
@@ -182284,6 +183650,16 @@
           "[\"url\", \"tibcat.fdecs.com\"]": {
             "bounty": false,
             "identifier": "tibcat.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"ticketech-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ticketech-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"ticketech.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ticketech.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"tiendanubeplugin-cat.fiservapp.com\"]": {
@@ -182299,6 +183675,21 @@
           "[\"url\", \"tiffany.fdecs.com\"]": {
             "bounty": false,
             "identifier": "tiffany.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"tig.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tig.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tileshop-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tileshop-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tileshop.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tileshop.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"till-cash-management-integration.bypassmobile.com\"]": {
@@ -182369,6 +183760,16 @@
           "[\"url\", \"tmhfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "tmhfcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"tmna-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tmna-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tmna.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tmna.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"tmtfcu-admin.originate.fiservapps.com\"]": {
@@ -182456,6 +183857,21 @@
             "identifier": "tommyhilfiger.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"toolbox-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "toolbox-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"toolbox.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "toolbox.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"toolbox.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "toolbox.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"totalchoicefcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "totalchoicefcu-dc.cert.fec-dc.fiservapps.com",
@@ -182476,9 +183892,44 @@
             "identifier": "totalwine.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"touchpoint-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "touchpoint-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"touchpoint.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "touchpoint.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"touchpoint.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "touchpoint.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"tpc-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tpc-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tpc.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tpc.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"tpolcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "tpolcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"trac-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "trac-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"trac.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "trac.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"tradesandlabor-admin.originate.fiservapps.com\"]": {
@@ -182491,14 +183942,44 @@
             "identifier": "tradesandlabor.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"transact-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "transact-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"transact.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "transact.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"transactionverify.com\"]": {
             "bounty": false,
             "identifier": "transactionverify.com",
             "type": "url"
           },
+          "[\"url\", \"transactis-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "transactis-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"transactis.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "transactis.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"travelocityincentives.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "travelocityincentives.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"treasury-ach02-btat2.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "treasury-ach02-btat2.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"treasury-ach02-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "treasury-ach02-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"treasury.mcbankny.com\"]": {
@@ -182509,6 +183990,16 @@
           "[\"url\", \"treasurybankingsuite.olbanking.com\"]": {
             "bounty": false,
             "identifier": "treasurybankingsuite.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"treasurydefender-cert.olbanking.com\"]": {
+            "bounty": false,
+            "identifier": "treasurydefender-cert.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"treasuryfileupload-cert.olbanking.com\"]": {
+            "bounty": false,
+            "identifier": "treasuryfileupload-cert.olbanking.com",
             "type": "url"
           },
           "[\"url\", \"treasurymanagement.axosbank.com\"]": {
@@ -182581,6 +184072,16 @@
             "identifier": "tricountybank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"trimark-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "trimark-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"trimark.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "trimark.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"tristatecert-temp.olbanking.com\"]": {
             "bounty": false,
             "identifier": "tristatecert-temp.olbanking.com",
@@ -182594,6 +184095,11 @@
           "[\"url\", \"trsrecoveryservices.com\"]": {
             "bounty": false,
             "identifier": "trsrecoveryservices.com",
+            "type": "url"
+          },
+          "[\"url\", \"truemerchant.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "truemerchant.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"truist.fdecs.com\"]": {
@@ -182671,6 +184177,16 @@
             "identifier": "trustco.architect-cert.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"trustcobank-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "trustcobank-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"trustcobank.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "trustcobank.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"trustfcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "trustfcu-admin.originate.fiservapps.com",
@@ -182711,6 +184227,21 @@
             "identifier": "tsfccu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"tthai.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tthai.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tti-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tti-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tti.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tti.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"tumcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "tumcu-dc.cert.fec-dc.fiservapps.com",
@@ -182736,6 +184267,16 @@
             "identifier": "twdemo.gift.solutions",
             "type": "url"
           },
+          "[\"url\", \"twh-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "twh-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"twh.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "twh.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"twinriversfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "twinriversfcu-dc.cert.fec-dc.fiservapps.com",
@@ -182751,14 +184292,49 @@
             "identifier": "txnationalbank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"txnationalbank.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "txnationalbank.caaweb.com",
+            "type": "url"
+          },
           "[\"url\", \"txnationalbank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "txnationalbank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"txnationalbankuat.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "txnationalbankuat.caaweb.com",
+            "type": "url"
+          },
+          "[\"url\", \"tylertech-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tylertech-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tylertech.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "tylertech.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"tylertech.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "tylertech.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"u.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "u.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"ualocal50-dc.cert.fec-dc.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ualocal50-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"ualocal50-dn.financial-net.com\"]": {
+            "bounty": false,
+            "identifier": "ualocal50-dn.financial-net.com",
             "type": "url"
           },
           "[\"url\", \"uarkfcu-admin.originate.fiservapps.com\"]": {
@@ -183741,6 +185317,11 @@
             "identifier": "umbcat.fdecs.com",
             "type": "url"
           },
+          "[\"url\", \"umbrellapayment.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "umbrellapayment.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"uncleshaks.cloveronline.com.au\"]": {
             "bounty": false,
             "identifier": "uncleshaks.cloveronline.com.au",
@@ -183749,6 +185330,11 @@
           "[\"url\", \"undergroundchucks.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "undergroundchucks.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"unicor.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "unicor.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"unifiedapi-stage.gyft.com\"]": {
@@ -183814,6 +185400,16 @@
           "[\"url\", \"unisonbank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "unisonbank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"unitedassociationcu-dc.cert.fec-dc.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "unitedassociationcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"unitedassociationcu-dn.financial-net.com\"]": {
+            "bounty": false,
+            "identifier": "unitedassociationcu-dn.financial-net.com",
             "type": "url"
           },
           "[\"url\", \"unitedbank4u-p2.onlinebank.com\"]": {
@@ -183936,6 +185532,16 @@
             "identifier": "unitytech.wfg-baweb.com",
             "type": "url"
           },
+          "[\"url\", \"universal-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "universal-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"universal.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "universal.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"university-bank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "university-bank-p2.onlinebank.com",
@@ -183954,6 +185560,16 @@
           "[\"url\", \"university-bank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "university-bank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"univision-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "univision-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"univision.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "univision.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"upbnet-admin.originate.fiservapps.com\"]": {
@@ -183989,6 +185605,11 @@
           "[\"url\", \"upi.test.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "upi.test.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"upngo.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "upngo.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"upscreditunion-admin.originate.fiservapps.com\"]": {
@@ -184136,6 +185757,11 @@
             "identifier": "usifcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"uslbm-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "uslbm-uat.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"utbhome-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "utbhome-admin.originate.fiservapps.com",
@@ -184154,6 +185780,16 @@
           "[\"url\", \"utbhome.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "utbhome.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"utc-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "utc-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"utc.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "utc.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"utcuonline-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -184199,6 +185835,26 @@
           "[\"url\", \"valero.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "valero.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"valetmanager-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "valetmanager-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"valetmanager.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "valetmanager.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"valexfcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "valexfcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"valexfcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "valexfcu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"vallantbank.caaweb.com\"]": {
@@ -184259,6 +185915,26 @@
           "[\"url\", \"valleycu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "valleycu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"valvoline-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "valvoline-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"valvoline.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "valvoline.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vantive-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vantive-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vantive.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vantive.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"vanwertfederal-admin.originate.fiservapps.com\"]": {
@@ -184341,6 +186017,16 @@
             "identifier": "velvetcafe.cloveronline.com.au",
             "type": "url"
           },
+          "[\"url\", \"vente.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vente.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vente.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "vente.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"veritexbank.fdecs.com\"]": {
             "bounty": false,
             "identifier": "veritexbank.fdecs.com",
@@ -184354,6 +186040,31 @@
           "[\"url\", \"vertmember.com\"]": {
             "bounty": false,
             "identifier": "vertmember.com",
+            "type": "url"
+          },
+          "[\"url\", \"vetter-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vetter-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vetter.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vetter.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vetter.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "vetter.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"videojet-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "videojet-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"videojet.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "videojet.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"villagebankonline-p2.onlinebank.com\"]": {
@@ -184376,6 +186087,21 @@
             "identifier": "villageinnstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"vineyard-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vineyard-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vineyard.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vineyard.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"viperpay.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "viperpay.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"visa.lac.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "visa.lac.3ds.firstdata.com",
@@ -184391,9 +186117,34 @@
             "identifier": "visa.na.3ds.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"viscomfort-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "viscomfort-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"viscomfort.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "viscomfort.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"viseca-online-qa.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "viseca-online-qa.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"visionaryfcu-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "visionaryfcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"visionaryfcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "visionaryfcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"visionaryfcu.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "visionaryfcu.originate.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"visionbank-p2.onlinebank.com\"]": {
@@ -184466,6 +186217,16 @@
             "identifier": "vnpc.vnlat.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"voxx-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "voxx-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"voxx.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "voxx.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"voyagefcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "voyagefcu-admin.originate.fiservapps.com",
@@ -184476,9 +186237,39 @@
             "identifier": "voyagefcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"vpay-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vpay-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vpay.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vpay.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vpay.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "vpay.prinpay.com",
+            "type": "url"
+          },
           "[\"url\", \"vpn-test-pdx.corp.clover.com\"]": {
             "bounty": false,
             "identifier": "vpn-test-pdx.corp.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"vsi-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vsi-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vsi-uat.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "vsi-uat.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"vsi.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vsi.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"vt.natwestpayments.com\"]": {
@@ -184499,6 +186290,21 @@
           "[\"url\", \"vudu.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "vudu.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"vulsys-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vulsys-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"vulsys.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "vulsys.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"waf.cardpointe.com\"]": {
+            "bounty": false,
+            "identifier": "waf.cardpointe.com",
             "type": "url"
           },
           "[\"url\", \"wafflehouse.gift.solutions\"]": {
@@ -184529,6 +186335,21 @@
           "[\"url\", \"wagamamauk.wgiftcard.co\"]": {
             "bounty": false,
             "identifier": "wagamamauk.wgiftcard.co",
+            "type": "url"
+          },
+          "[\"url\", \"wagner-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wagner-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wagner.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wagner.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wagnerequ.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wagnerequ.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"wahoostatebank-admin.originate.fiservapps.com\"]": {
@@ -184596,6 +186417,16 @@
             "identifier": "walliscert.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"walmart-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "walmart-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"walmart.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "walmart.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"walmart.everywherepaycard.com\"]": {
             "bounty": false,
             "identifier": "walmart.everywherepaycard.com",
@@ -184641,6 +186472,11 @@
             "identifier": "washingtonsavings-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"washtrustuat.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "washtrustuat.caaweb.com",
+            "type": "url"
+          },
           "[\"url\", \"waterfordbankna-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "waterfordbankna-p2.onlinebank.com",
@@ -184649,6 +186485,16 @@
           "[\"url\", \"waterfordbankna.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "waterfordbankna.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"waters-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "waters-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"waters.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "waters.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"watertownsavings-p2.onlinebank.com\"]": {
@@ -184664,6 +186510,26 @@
           "[\"url\", \"watrustcert.olbanking.com\"]": {
             "bounty": false,
             "identifier": "watrustcert.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"wattstopper-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wattstopper-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wattstopper.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wattstopper.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wattswater-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wattswater-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wattswater.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wattswater.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"waukeshabank-p2.onlinebank.com\"]": {
@@ -184709,6 +186575,16 @@
           "[\"url\", \"waynecert.olbanking.com\"]": {
             "bounty": false,
             "identifier": "waynecert.olbanking.com",
+            "type": "url"
+          },
+          "[\"url\", \"wbc-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wbc-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wbc.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wbc.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"wbhfcu-admin.originate.fiservapps.com\"]": {
@@ -185016,6 +186892,11 @@
             "identifier": "westfieldbank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"westfieldbank.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "westfieldbank.caaweb.com",
+            "type": "url"
+          },
           "[\"url\", \"westfieldbank.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "westfieldbank.configure-digital-cert.fiservapps.com",
@@ -185029,6 +186910,16 @@
           "[\"url\", \"westmetroschoolscu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "westmetroschoolscu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"westpacbld-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "westpacbld-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"westpacbld.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "westpacbld.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"wetzelspretzels.gift.solutions\"]": {
@@ -185201,6 +187092,16 @@
             "identifier": "wisdomusers.com",
             "type": "url"
           },
+          "[\"url\", \"wlgore-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wlgore-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wlgore.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wlgore.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"wm-aot-uat.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "wm-aot-uat.fiservapps.com",
@@ -185316,6 +187217,11 @@
             "identifier": "worthington-admin.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"worthington.caaweb.com\"]": {
+            "bounty": false,
+            "identifier": "worthington.caaweb.com",
+            "type": "url"
+          },
           "[\"url\", \"worthington.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "worthington.originate.fiservapps.com",
@@ -185331,9 +187237,24 @@
             "identifier": "worthingtonbank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"wph-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wph-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wph.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wph.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"wrenthamcoop-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "wrenthamcoop-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-beapi-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-beapi-cert.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-card-dev-api.fiservapis.com\"]": {
@@ -185366,6 +187287,11 @@
             "identifier": "ws-card-uat-sandbox-api.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-cfc-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-cfc-cert.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-cfc-dev.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-cfc-dev.fiservapis.com",
@@ -185384,6 +187310,11 @@
           "[\"url\", \"ws-cfc-uat.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-cfc-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-cfc.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-cfc.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-connect-dev.fiservapis.com\"]": {
@@ -185701,6 +187632,11 @@
             "identifier": "ws-sapi.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-securenow-uat.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-securenow-uat.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-sigintl-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-sigintl-cert.fiservapis.com",
@@ -185836,9 +187772,34 @@
             "identifier": "wtxn.polcard.com.pl",
             "type": "url"
           },
+          "[\"url\", \"wurth-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wurth-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wurth.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wurth.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wurthusainc-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wurthusainc-uat.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"wvpecu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "wvpecu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"wvsto-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wvsto-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"wvsto.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "wvsto.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"ww1.rapidconnect.com\"]": {
@@ -186176,6 +188137,26 @@
             "identifier": "xdstg22.architect-cert.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"xerox-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "xerox-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"xerox.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "xerox.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"xerox.prinpay.com\"]": {
+            "bounty": false,
+            "identifier": "xerox.prinpay.com",
+            "type": "url"
+          },
+          "[\"url\", \"xyz.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "xyz.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"yacare-api-cat-v2.fiservapp.com\"]": {
             "bounty": false,
             "identifier": "yacare-api-cat-v2.fiservapp.com",
@@ -186246,6 +188227,16 @@
             "identifier": "yiayiamarysstore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"ymca-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ymca-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"ymca.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "ymca.cardconnect.com",
+            "type": "url"
+          },
           "[\"url\", \"ynbok-c2.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "ynbok-c2.configure-digital-cert.fiservapps.com",
@@ -186254,6 +188245,41 @@
           "[\"url\", \"ynbok-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "ynbok-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"ynce-admin.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ynce-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"ynce.originate.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "ynce.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"yocale.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "yocale.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"yokohama-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "yokohama-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"yokohama.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "yokohama.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"youngliving-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "youngliving-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"youngliving.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "youngliving.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"yourgcu-admin.originate.fiservapps.com\"]": {
@@ -186334,6 +188360,16 @@
           "[\"url\", \"zapatanationalbank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "zapatanationalbank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"zebra-uat.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "zebra-uat.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"zebra.cardconnect.com\"]": {
+            "bounty": false,
+            "identifier": "zebra.cardconnect.com",
             "type": "url"
           },
           "[\"url\", \"zellcofcu-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -215438,6 +217474,11 @@
             "identifier": "*.mars.com",
             "type": "wildcard"
           },
+          "[\"wildcard\", \"*.marschina.com\"]": {
+            "bounty": false,
+            "identifier": "*.marschina.com",
+            "type": "wildcard"
+          },
           "[\"wildcard\", \"*.marschocolate.com\"]": {
             "bounty": false,
             "identifier": "*.marschocolate.com",
@@ -237182,6 +239223,11 @@
             "identifier": "duoemail.neustar.biz",
             "type": "url"
           },
+          "[\"url\", \"dv.transunion.co.uk\"]": {
+            "bounty": false,
+            "identifier": "dv.transunion.co.uk",
+            "type": "url"
+          },
           "[\"url\", \"e1ch.neustar.biz\"]": {
             "bounty": false,
             "identifier": "e1ch.neustar.biz",
@@ -237335,6 +239381,11 @@
           "[\"url\", \"infodefender.ca\"]": {
             "bounty": false,
             "identifier": "infodefender.ca",
+            "type": "url"
+          },
+          "[\"url\", \"iovation.com\"]": {
+            "bounty": false,
+            "identifier": "iovation.com",
             "type": "url"
           },
           "[\"url\", \"monitormyidentity.com\"]": {
