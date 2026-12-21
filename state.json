@@ -26641,6 +26641,16 @@
             "identifier": "eg.hm.com",
             "type": "url"
           },
+          "[\"url\", \"eyewa.com\"]": {
+            "bounty": false,
+            "identifier": "eyewa.com",
+            "type": "url"
+          },
+          "[\"url\", \"eyewacdn.com\"]": {
+            "bounty": false,
+            "identifier": "eyewacdn.com",
+            "type": "url"
+          },
           "[\"url\", \"gtmsservice.alshaya.com\"]": {
             "bounty": false,
             "identifier": "gtmsservice.alshaya.com",
@@ -26809,6 +26819,11 @@
           "[\"url\", \"suppliertraining.alshaya.com\"]": {
             "bounty": false,
             "identifier": "suppliertraining.alshaya.com",
+            "type": "url"
+          },
+          "[\"url\", \"theopticalclub.com\"]": {
+            "bounty": false,
+            "identifier": "theopticalclub.com",
             "type": "url"
           },
           "[\"url\", \"tracking.victoriassecret.cz\"]": {
