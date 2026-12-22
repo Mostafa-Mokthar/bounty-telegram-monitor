@@ -105760,6 +105760,11 @@
             "identifier": "Rocket Now (iOS)",
             "type": "apple_store_app_id"
           },
+          "[\"apple_store_app_id\", \"Rocket Pay (iOS)\"]": {
+            "bounty": true,
+            "identifier": "Rocket Pay (iOS)",
+            "type": "apple_store_app_id"
+          },
           "[\"apple_store_app_id\", \"SUPERAPP (IOS)\"]": {
             "bounty": true,
             "identifier": "SUPERAPP (IOS)",
@@ -105788,6 +105793,11 @@
           "[\"google_play_app_id\", \"Rocket Now (Android)\"]": {
             "bounty": true,
             "identifier": "Rocket Now (Android)",
+            "type": "google_play_app_id"
+          },
+          "[\"google_play_app_id\", \"Rocket Pay (Android)\"]": {
+            "bounty": true,
+            "identifier": "Rocket Pay (Android)",
             "type": "google_play_app_id"
           },
           "[\"google_play_app_id\", \"SUPERAPP (AOS)\"]": {
@@ -229923,6 +229933,81 @@
             "identifier": "F 21 Pro",
             "type": "hardware"
           },
+          "[\"hardware\", \"F29 5G\"]": {
+            "bounty": true,
+            "identifier": "F29 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"F29 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "F29 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find N2 Flip\"]": {
+            "bounty": true,
+            "identifier": "Find N2 Flip",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find N3 Flip\"]": {
+            "bounty": true,
+            "identifier": "Find N3 Flip",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find N3\"]": {
+            "bounty": true,
+            "identifier": "Find N3",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find N5\"]": {
+            "bounty": true,
+            "identifier": "Find N5",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find N6\"]": {
+            "bounty": true,
+            "identifier": "Find N6",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find X10 Pro Max\"]": {
+            "bounty": true,
+            "identifier": "Find X10 Pro Max",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find X10\"]": {
+            "bounty": true,
+            "identifier": "Find X10",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find X8 Pro\"]": {
+            "bounty": true,
+            "identifier": "Find X8 Pro",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find X8\"]": {
+            "bounty": true,
+            "identifier": "Find X8",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find X9 Pro\"]": {
+            "bounty": true,
+            "identifier": "Find X9 Pro",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find X9 Ultra\"]": {
+            "bounty": true,
+            "identifier": "Find X9 Ultra",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find X9\"]": {
+            "bounty": true,
+            "identifier": "Find X9",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Find X9s\"]": {
+            "bounty": true,
+            "identifier": "Find X9s",
+            "type": "hardware"
+          },
           "[\"hardware\", \"FindN2\"]": {
             "bounty": true,
             "identifier": "FindN2",
@@ -230043,6 +230128,16 @@
             "identifier": "Reno11Pro5G",
             "type": "hardware"
           },
+          "[\"hardware\", \"Reno12 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno12 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno12 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno12 Pro 5G",
+            "type": "hardware"
+          },
           "[\"hardware\", \"Reno12\"]": {
             "bounty": true,
             "identifier": "Reno12",
@@ -230051,6 +230146,81 @@
           "[\"hardware\", \"Reno12Pro\"]": {
             "bounty": true,
             "identifier": "Reno12Pro",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno13 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno13 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno13 A\"]": {
+            "bounty": true,
+            "identifier": "Reno13 A",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno13 F 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno13 F 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno13 F\"]": {
+            "bounty": true,
+            "identifier": "Reno13 F",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno13 FS 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno13 FS 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno13 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno13 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno14 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno14 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno14 F 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno14 F 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno14 FS 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno14 FS 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno14 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno14 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno15 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno15 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno15 A\"]": {
+            "bounty": true,
+            "identifier": "Reno15 A",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno15 F 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno15 F 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno15 FS 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno15 FS 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno15 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno15 Pro 5G",
             "type": "hardware"
           },
           "[\"hardware\", \"Reno8Pro5G\"]": {
