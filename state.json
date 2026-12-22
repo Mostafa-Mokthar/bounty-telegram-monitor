@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-21",
+  "last_checked_date": "2026-12-22",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -50267,6 +50267,11 @@
           "[\"url\", \"hive.industriousoffice.com\"]": {
             "bounty": false,
             "identifier": "hive.industriousoffice.com",
+            "type": "url"
+          },
+          "[\"url\", \"hivetest.turntown.com\"]": {
+            "bounty": false,
+            "identifier": "hivetest.turntown.com",
             "type": "url"
           },
           "[\"url\", \"hk-qa.nonprod.cbre.com\"]": {
@@ -127867,6 +127872,11 @@
             "identifier": "ap-fimu-x-ause1.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ap-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ap-fimu-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ap.fimu.me\"]": {
             "bounty": false,
             "identifier": "ap.fimu.me",
@@ -127912,6 +127922,41 @@
             "identifier": "api-cat-payeezy-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"api-cat-payeezy-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-cat-payeezy-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-cert-commercehub-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-cert-commercehub-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-cert-payeezy-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-cert-payeezy-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-cert.commercehub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "api-cert.commercehub.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-commercehub-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-commercehub-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-dev-commercehub-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-dev-commercehub-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-dev.commercehub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "api-dev.commercehub.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"api-gwcel-cat.softwareexpress.com.br\"]": {
             "bounty": false,
             "identifier": "api-gwcel-cat.softwareexpress.com.br",
@@ -127920,6 +127965,11 @@
           "[\"url\", \"api-int-payeezy-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "api-int-payeezy-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-int-payeezy-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-int-payeezy-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"api-integration.bypassmobile.com\"]": {
@@ -127972,14 +128022,54 @@
             "identifier": "api-payeezy-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"api-payeezy-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-payeezy-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"api-payeezy.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "api-payeezy.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"api-qa-commercehub-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-qa-commercehub-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"api-qa-payeezy-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "api-qa-payeezy-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-qa-payeezy-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-qa-payeezy-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-qa.commercehub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "api-qa.commercehub.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-test-commercehub-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-test-commercehub-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-test-payeezy-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-test-payeezy-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-test.commercehub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "api-test.commercehub.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-uat-commercehub-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "api-uat-commercehub-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"api-uat.cardconnect.com\"]": {
@@ -127990,6 +128080,11 @@
           "[\"url\", \"api-uat.cardpointe.com\"]": {
             "bounty": false,
             "identifier": "api-uat.cardpointe.com",
+            "type": "url"
+          },
+          "[\"url\", \"api-uat.commercehub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "api-uat.commercehub.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"api-yacare-sae1.ns1.fiservapis.com\"]": {
@@ -128020,6 +128115,11 @@
           "[\"url\", \"api.clover.com\"]": {
             "bounty": false,
             "identifier": "api.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"api.commercehub.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "api.commercehub.fiserv.com",
             "type": "url"
           },
           "[\"url\", \"api.gift.solutions\"]": {
@@ -128095,6 +128195,11 @@
           "[\"url\", \"apidev7.dev.clover.com\"]": {
             "bounty": false,
             "identifier": "apidev7.dev.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"apigee.www.checkout-lane.com\"]": {
+            "bounty": false,
+            "identifier": "apigee.www.checkout-lane.com",
             "type": "url"
           },
           "[\"url\", \"apistg1.dev.clover.com\"]": {
@@ -128652,6 +128757,11 @@
             "identifier": "auth-apps-qa.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"auth-employee.mvb-cert.tellerux.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth-employee.mvb-cert.tellerux.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"auth-faks-test.fiserv.io\"]": {
             "bounty": false,
             "identifier": "auth-faks-test.fiserv.io",
@@ -128677,6 +128787,11 @@
             "identifier": "auth-uat.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"auth.alpha.portico.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.alpha.portico.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"auth.architect-dime-2249-1.pdxlab.net\"]": {
             "bounty": false,
             "identifier": "auth.architect-dime-2249-1.pdxlab.net",
@@ -128687,9 +128802,24 @@
             "identifier": "auth.architect-dime-2249-2.pdxlab.net",
             "type": "url"
           },
+          "[\"url\", \"auth.bankofcolorado.architect-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.bankofcolorado.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.bankofcolorado.onlinebank.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.bankofcolorado.onlinebank.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"auth.bpm-int.io\"]": {
             "bounty": false,
             "identifier": "auth.bpm-int.io",
+            "type": "url"
+          },
+          "[\"url\", \"auth.btat2.portico.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.btat2.portico.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"auth.bypassmobile.com\"]": {
@@ -128700,6 +128830,16 @@
           "[\"url\", \"auth.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "auth.cardconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.dime.onlinebank-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.dime.onlinebank-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.dime.onlinebank.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.dime.onlinebank.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"auth.firstfinancial-dn.cert.fec-dc.fiservapps.com\"]": {
@@ -128722,6 +128862,56 @@
             "identifier": "auth.in.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"auth.pinbc-2378-1.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "auth.pinbc-2378-1.pdxlab.net",
+            "type": "url"
+          },
+          "[\"url\", \"auth.pinnbank.architect-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.pinnbank.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.pinnbank.onlinebank.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.pinnbank.onlinebank.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.pinnbanktx.architect-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.pinnbanktx.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.pinnbanktx.onlinebank.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.pinnbanktx.onlinebank.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.pinne-2380-1.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "auth.pinne-2380-1.pdxlab.net",
+            "type": "url"
+          },
+          "[\"url\", \"auth.pintx-2379-1.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "auth.pintx-2379-1.pdxlab.net",
+            "type": "url"
+          },
+          "[\"url\", \"auth.pinwy-2381-1.pdxlab.net\"]": {
+            "bounty": false,
+            "identifier": "auth.pinwy-2381-1.pdxlab.net",
+            "type": "url"
+          },
+          "[\"url\", \"auth.portico.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.portico.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.qa.portico.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.qa.portico.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"auth.upgrade-dime-2249-1.pdxlab.net\"]": {
             "bounty": false,
             "identifier": "auth.upgrade-dime-2249-1.pdxlab.net",
@@ -128732,9 +128922,24 @@
             "identifier": "auth.upgrade-dime-2249-2.pdxlab.net",
             "type": "url"
           },
+          "[\"url\", \"auth.wypinnbank.architect-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.wypinnbank.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"auth.wypinnbank.onlinebank.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "auth.wypinnbank.onlinebank.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"auth.xd.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "auth.xd.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"automation-admin-test.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "automation-admin-test.fiserv.io",
             "type": "url"
           },
           "[\"url\", \"automation-test.fiserv.io\"]": {
@@ -129217,14 +129422,29 @@
             "identifier": "bankinghub-aws.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"bankinghub-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"bankinghub-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "bankinghub-cert.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"bankinghub-dev-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-dev-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"bankinghub-dev.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "bankinghub-dev.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankinghub-uat-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-uat-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"bankinghub-uat.fiservapis.com\"]": {
@@ -129240,6 +129460,11 @@
           "[\"url\", \"bankinghub-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "bankinghub-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"bankinghub-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "bankinghub-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"bankinghub.fiservapis.com\"]": {
@@ -129897,6 +130122,11 @@
             "identifier": "barberitos.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"barcode-checkfreepay-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "barcode-checkfreepay-cert.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"barcode-checkfreepay-dev.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "barcode-checkfreepay-dev.fiservapis.com",
@@ -129905,6 +130135,11 @@
           "[\"url\", \"barcode-checkfreepay-uat.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "barcode-checkfreepay-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"barcode-checkfreepay.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "barcode-checkfreepay.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"baskinrobbins.gift.solutions\"]": {
@@ -131137,6 +131372,11 @@
             "identifier": "brightviewcu-dc.cert.fec-dc.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"brinker.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "brinker.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"brinker.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "brinker.wgiftcard.com",
@@ -131282,6 +131522,11 @@
             "identifier": "bucadibeppostore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"buckle.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "buckle.gift.solutions",
+            "type": "url"
+          },
           "[\"url\", \"buckle.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "buckle.wgiftcard.com",
@@ -131330,6 +131575,11 @@
           "[\"url\", \"burgerking.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "burgerking.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"burgerkingca.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "burgerkingca.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"business-direct.gyft.com\"]": {
@@ -131590,6 +131840,11 @@
           "[\"url\", \"capitalcu.architect-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "capitalcu.architect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"capitalgrille.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "capitalgrille.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"capitalgrille.wgiftcard.com\"]": {
@@ -131987,9 +132242,24 @@
             "identifier": "cat-apac-api-fiservapps-ause1.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"cat-apac-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-apac-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-api-businesstrack-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-api-businesstrack-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-api-firstdata-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "cat-api-firstdata-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-api-firstdata-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-api-firstdata-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"cat-api-fiservapps-use4.ns1.fiservapis.com\"]": {
@@ -131997,14 +132267,29 @@
             "identifier": "cat-api-fiservapps-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"cat-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-api-ipg-online-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "cat-api-ipg-online-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"cat-api-ipg-online-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-api-ipg-online-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-apigee-fiservapps-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "cat-apigee-fiservapps-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-apigee-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-apigee-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"cat-cc-aus.fiservclients.com\"]": {
@@ -132062,6 +132347,11 @@
             "identifier": "cat-east-proxy.businesstrack.com",
             "type": "url"
           },
+          "[\"url\", \"cat-emea-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-emea-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-enterprisesecuritysystem.fiservclients.com\"]": {
             "bounty": false,
             "identifier": "cat-enterprisesecuritysystem.fiservclients.com",
@@ -132072,6 +132362,11 @@
             "identifier": "cat-gp-api-fiservapps-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"cat-gp-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-gp-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-insights.fiservclients.com\"]": {
             "bounty": false,
             "identifier": "cat-insights.fiservclients.com",
@@ -132080,6 +132375,11 @@
           "[\"url\", \"cat-latam-api-fiservapps-sae1.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "cat-latam-api-fiservapps-sae1.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-latam-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cat-latam-api-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"cat-maxcloud-cit.fiservapp.com\"]": {
@@ -132100,6 +132400,11 @@
           "[\"url\", \"cat-miam.businesstrack.com\"]": {
             "bounty": false,
             "identifier": "cat-miam.businesstrack.com",
+            "type": "url"
+          },
+          "[\"url\", \"cat-natwestpayments-boarding.technologi.co.uk\"]": {
+            "bounty": false,
+            "identifier": "cat-natwestpayments-boarding.technologi.co.uk",
             "type": "url"
           },
           "[\"url\", \"cat-omni-cit.fiservapps.com\"]": {
@@ -132132,6 +132437,11 @@
             "identifier": "cat-rownetv5.firstdataclients.com",
             "type": "url"
           },
+          "[\"url\", \"cat-sso.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "cat-sso.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"cat-statuspageauth.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "cat-statuspageauth.fiservapps.com",
@@ -132162,6 +132472,11 @@
             "identifier": "cat-west-proxy.businesstrack.com",
             "type": "url"
           },
+          "[\"url\", \"cat.api.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "cat.api.ipg-online.com",
+            "type": "url"
+          },
           "[\"url\", \"cat.apigee.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "cat.apigee.fiservapps.com",
@@ -132170,6 +132485,11 @@
           "[\"url\", \"cat.capital.fiserv.com.br\"]": {
             "bounty": false,
             "identifier": "cat.capital.fiserv.com.br",
+            "type": "url"
+          },
+          "[\"url\", \"cat.gp.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "cat.gp.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"cat.misconsultas.com.ar\"]": {
@@ -132712,6 +133032,31 @@
             "identifier": "cert-alws.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"cert-apac-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cert-apac-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-api-firstdata-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cert-api-firstdata-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cert-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-api-ipg-online-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cert-api-ipg-online-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-apigee-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cert-apigee-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"cert-caedd.moneynetwork.com\"]": {
             "bounty": false,
             "identifier": "cert-caedd.moneynetwork.com",
@@ -132792,6 +133137,11 @@
             "identifier": "cert-eddpaymentportal.moneynetwork.com",
             "type": "url"
           },
+          "[\"url\", \"cert-emea-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cert-emea-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"cert-fdpos-x-usc1.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "cert-fdpos-x-usc1.ns1.fiservapis.com",
@@ -132810,6 +133160,11 @@
           "[\"url\", \"cert-fimu-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "cert-fimu-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cert-fimu-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"cert-fiws-x-usc1.ns1.fiservapis.com\"]": {
@@ -132835,6 +133190,11 @@
           "[\"url\", \"cert-implementationhub.carat.fiserv.com\"]": {
             "bounty": false,
             "identifier": "cert-implementationhub.carat.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"cert-latam-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "cert-latam-api-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"cert-lift.fiserv.com\"]": {
@@ -133012,6 +133372,11 @@
             "identifier": "cert.alecu.org",
             "type": "url"
           },
+          "[\"url\", \"cert.api.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "cert.api.ipg-online.com",
+            "type": "url"
+          },
           "[\"url\", \"cert.apigee.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "cert.apigee.fiservapps.com",
@@ -133110,6 +133475,11 @@
           "[\"url\", \"certification.test2.3ds.firstdata.com\"]": {
             "bounty": false,
             "identifier": "certification.test2.3ds.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"cfa.gift.solutions\"]": {
+            "bounty": false,
+            "identifier": "cfa.gift.solutions",
             "type": "url"
           },
           "[\"url\", \"cfa.wgiftcard.com\"]": {
@@ -134262,6 +134632,11 @@
             "identifier": "comcaststore.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"commerce-bank-admin-test.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "commerce-bank-admin-test.fiserv.io",
+            "type": "url"
+          },
           "[\"url\", \"commercecontrol.com\"]": {
             "bounty": false,
             "identifier": "commercecontrol.com",
@@ -134317,6 +134692,11 @@
             "identifier": "commercehub-ebay-cert-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"commercehub-ebay-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "commercehub-ebay-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"commercehub-ebay-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "commercehub-ebay-cert.fiservapis.com",
@@ -134330,6 +134710,11 @@
           "[\"url\", \"commercehub-ebay-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "commercehub-ebay-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"commercehub-ebay-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "commercehub-ebay-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"commercehub-ebay.fiservapis.com\"]": {
@@ -134512,6 +134897,11 @@
             "identifier": "compassbank.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"compeer-poc-admin.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "compeer-poc-admin.fiserv.io",
+            "type": "url"
+          },
           "[\"url\", \"compeer-poc.fiserv.io\"]": {
             "bounty": false,
             "identifier": "compeer-poc.fiserv.io",
@@ -134565,6 +134955,36 @@
           "[\"url\", \"confluence.corp.clover.com\"]": {
             "bounty": false,
             "identifier": "confluence.corp.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert-xc.apac.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert-xc.apac.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert.apac.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert.apac.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert.emea.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert.latam.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"connect-dev.apac.fiservapis.com\"]": {
@@ -136012,9 +136432,19 @@
             "identifier": "dep-val-web-dr.fiserv.com",
             "type": "url"
           },
+          "[\"url\", \"dep-val-web-qa.fiserv.com\"]": {
+            "bounty": false,
+            "identifier": "dep-val-web-qa.fiserv.com",
+            "type": "url"
+          },
           "[\"url\", \"dep-val-web.fiserv.com\"]": {
             "bounty": false,
             "identifier": "dep-val-web.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"depositline-admin-test.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "depositline-admin-test.fiserv.io",
             "type": "url"
           },
           "[\"url\", \"desjardins.icm-uat.fiservapps.com\"]": {
@@ -136100,6 +136530,11 @@
           "[\"url\", \"dev-miam.businesstrack.com\"]": {
             "bounty": false,
             "identifier": "dev-miam.businesstrack.com",
+            "type": "url"
+          },
+          "[\"url\", \"dev-premier-ui.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "dev-premier-ui.fiserv.io",
             "type": "url"
           },
           "[\"url\", \"dev-proxy.businesstrack.com\"]": {
@@ -136332,6 +136767,11 @@
             "identifier": "digitalbillpay.firstcitizens.com",
             "type": "url"
           },
+          "[\"url\", \"dime-pdx.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "dime-pdx.fiserv.io",
+            "type": "url"
+          },
           "[\"url\", \"dime-temp.olbanking.com\"]": {
             "bounty": false,
             "identifier": "dime-temp.olbanking.com",
@@ -136525,6 +136965,11 @@
           "[\"url\", \"dit-mt-configuration.technologi.co.uk\"]": {
             "bounty": false,
             "identifier": "dit-mt-configuration.technologi.co.uk",
+            "type": "url"
+          },
+          "[\"url\", \"dit-natwestpayments-boarding.technologi.co.uk\"]": {
+            "bounty": false,
+            "identifier": "dit-natwestpayments-boarding.technologi.co.uk",
             "type": "url"
           },
           "[\"url\", \"dit-prospect.technologi.co.uk\"]": {
@@ -137517,6 +137962,11 @@
             "identifier": "emea-secureauth.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"emea-ssoca-cat.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "emea-ssoca-cat.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"emea-ssoca-cat.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "emea-ssoca-cat.fiservapps.com",
@@ -137525,6 +137975,11 @@
           "[\"url\", \"emea-ssoca-dev.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "emea-ssoca-dev.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"emea-ssoca.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "emea-ssoca.firstdata.com",
             "type": "url"
           },
           "[\"url\", \"emea-ssoca.fiservapps.com\"]": {
@@ -137827,6 +138282,11 @@
             "identifier": "eps.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"equ-cat-sso2.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "equ-cat-sso2.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"equ-clover.merchantportal.app\"]": {
             "bounty": false,
             "identifier": "equ-clover.merchantportal.app",
@@ -137937,6 +138397,11 @@
             "identifier": "eservis.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"esh-cat-sso2.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "esh-cat-sso2.firstdata.com",
+            "type": "url"
+          },
           "[\"url\", \"esh-clover.merchantportal.app\"]": {
             "bounty": false,
             "identifier": "esh-clover.merchantportal.app",
@@ -137950,6 +138415,16 @@
           "[\"url\", \"esh-pcfapi.fdcbusinessservices.com\"]": {
             "bounty": false,
             "identifier": "esh-pcfapi.fdcbusinessservices.com",
+            "type": "url"
+          },
+          "[\"url\", \"esh-pos-tmc-uat.firstdataapps.com\"]": {
+            "bounty": false,
+            "identifier": "esh-pos-tmc-uat.firstdataapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"esh-pos-tmc.firstdataapps.com\"]": {
+            "bounty": false,
+            "identifier": "esh-pos-tmc.firstdataapps.com",
             "type": "url"
           },
           "[\"url\", \"esh-www.fiserv.oneportal24.firstdata.com\"]": {
@@ -139022,6 +139497,11 @@
             "identifier": "files-web.fiservatlanta.net",
             "type": "url"
           },
+          "[\"url\", \"files.cfc-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "files.cfc-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"files.cfc-test.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "files.cfc-test.fiservapps.com",
@@ -139770,6 +140250,11 @@
           "[\"url\", \"fiservdevservicepoint.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "fiservdevservicepoint.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"fiservlatamacquiringsandbox.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "fiservlatamacquiringsandbox.fiserv.io",
             "type": "url"
           },
           "[\"url\", \"fiservqaservicepoint.fiservapps.com\"]": {
@@ -142222,6 +142707,11 @@
             "identifier": "helpdeskcloud.olbanking.com",
             "type": "url"
           },
+          "[\"url\", \"hendersonfederal-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "hendersonfederal-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"hendrickscountybank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "hendrickscountybank-p2.onlinebank.com",
@@ -142352,6 +142842,11 @@
             "identifier": "highlands-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"highlands.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "highlands.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"highlands.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "highlands.originate.fiservapps.com",
@@ -142452,6 +142947,11 @@
             "identifier": "homefcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"homefederalne-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "homefederalne-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"homefederalne-cleartouch-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "homefederalne-cleartouch-admin.originate.fiservapps.com",
@@ -142465,6 +142965,16 @@
           "[\"url\", \"homefederalne-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "homefederalne-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"homefederalne.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "homefederalne.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"homefederalne.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "homefederalne.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"homefederalnebank-p2.onlinebank.com\"]": {
@@ -142770,6 +143280,11 @@
           "[\"url\", \"hsbcselectcreditcat.fdecs.com\"]": {
             "bounty": false,
             "identifier": "hsbcselectcreditcat.fdecs.com",
+            "type": "url"
+          },
+          "[\"url\", \"hsbofmn-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "hsbofmn-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"hsbofmn.onlinebank.com\"]": {
@@ -143687,6 +144202,16 @@
             "identifier": "http://api-au.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"http://api-cat.payeezy.com\"]": {
+            "bounty": false,
+            "identifier": "http://api-cat.payeezy.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://api-cert.payeezy.com\"]": {
+            "bounty": false,
+            "identifier": "http://api-cert.payeezy.com",
+            "type": "url"
+          },
           "[\"url\", \"http://api-checkfreenext-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "http://api-checkfreenext-cert.fiservapps.com",
@@ -143697,14 +144222,29 @@
             "identifier": "http://api-checkfreenext.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"http://api-int.payeezy.com\"]": {
+            "bounty": false,
+            "identifier": "http://api-int.payeezy.com",
+            "type": "url"
+          },
           "[\"url\", \"http://api-ngbp-btat2.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "http://api-ngbp-btat2.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"http://api-qa.payeezy.com\"]": {
+            "bounty": false,
+            "identifier": "http://api-qa.payeezy.com",
+            "type": "url"
+          },
           "[\"url\", \"http://api-rest.catalyst.clover.com\"]": {
             "bounty": false,
             "identifier": "http://api-rest.catalyst.clover.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://api-test.payeezy.com\"]": {
+            "bounty": false,
+            "identifier": "http://api-test.payeezy.com",
             "type": "url"
           },
           "[\"url\", \"http://api.bnpparibas.elavon.pl\"]": {
@@ -146477,6 +147017,21 @@
             "identifier": "http://cat.360control.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"http://cat.apac.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://cat.apac.api.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://cat.api.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "http://cat.api.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://cat.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://cat.api.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"http://cat.digitalpayouts.com\"]": {
             "bounty": false,
             "identifier": "http://cat.digitalpayouts.com",
@@ -146495,6 +147050,11 @@
           "[\"url\", \"http://cat.fdgcos.com\"]": {
             "bounty": false,
             "identifier": "http://cat.fdgcos.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://cat.latam.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://cat.latam.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://cat.prepaidaccess.com\"]": {
@@ -146872,6 +147432,11 @@
             "identifier": "http://centrustbank.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"http://cert-api-payments-exchange-rtp.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://cert-api-payments-exchange-rtp.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"http://cert-api.marketplace.fiserv.com\"]": {
             "bounty": false,
             "identifier": "http://cert-api.marketplace.fiserv.com",
@@ -146987,9 +147552,24 @@
             "identifier": "http://cert.allegentfcu.org",
             "type": "url"
           },
+          "[\"url\", \"http://cert.apac.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://cert.apac.api.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"http://cert.api.checkfreepay.com\"]": {
             "bounty": false,
             "identifier": "http://cert.api.checkfreepay.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://cert.api.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "http://cert.api.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://cert.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://cert.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://cert.asecu.com\"]": {
@@ -147120,6 +147700,11 @@
           "[\"url\", \"http://cert.egefcu.com\"]": {
             "bounty": false,
             "identifier": "http://cert.egefcu.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://cert.emea.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://cert.emea.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://cert.energyone.org\"]": {
@@ -147305,6 +147890,11 @@
           "[\"url\", \"http://cert.ktfcu1.org\"]": {
             "bounty": false,
             "identifier": "http://cert.ktfcu1.org",
+            "type": "url"
+          },
+          "[\"url\", \"http://cert.latam.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://cert.latam.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://cert.link.checkfreepay.com\"]": {
@@ -169232,6 +169822,11 @@
             "identifier": "idfcats.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"idi-cert.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "idi-cert.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"idi-uat.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "idi-uat.cardconnect.com",
@@ -169487,6 +170082,11 @@
             "identifier": "insights-cert.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"insights.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "insights.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"insights.fiservclients.com\"]": {
             "bounty": false,
             "identifier": "insights.fiservclients.com",
@@ -169615,6 +170215,11 @@
           "[\"url\", \"invoicing.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "invoicing.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"iowastate-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "iowastate-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"iowastatebank-admin.originate.fiservapps.com\"]": {
@@ -170360,6 +170965,11 @@
           "[\"url\", \"kirkwoodbank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "kirkwoodbank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"kirkwoodbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "kirkwoodbank.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"klefcu-admin.originate.fiservapps.com\"]": {
@@ -171342,6 +171952,11 @@
             "identifier": "lytlestatebank-admin.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"lytlestatebank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "lytlestatebank-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"lytlestatebank.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "lytlestatebank.originate.fiservapps.com",
@@ -171405,6 +172020,11 @@
           "[\"url\", \"madonotcall-dr.govconnect.com\"]": {
             "bounty": false,
             "identifier": "madonotcall-dr.govconnect.com",
+            "type": "url"
+          },
+          "[\"url\", \"magbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "magbank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"maggianos.gift.solutions\"]": {
@@ -171477,6 +172097,11 @@
             "identifier": "malvernbank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"malvernbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "malvernbank.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"man.auth.govone.com\"]": {
             "bounty": false,
             "identifier": "man.auth.govone.com",
@@ -171512,6 +172137,11 @@
             "identifier": "manager-integration.bypassmobile.com",
             "type": "url"
           },
+          "[\"url\", \"manager-next-integration.bypassmobile.com\"]": {
+            "bounty": false,
+            "identifier": "manager-next-integration.bypassmobile.com",
+            "type": "url"
+          },
           "[\"url\", \"manager.bpm-int.io\"]": {
             "bounty": false,
             "identifier": "manager.bpm-int.io",
@@ -171537,6 +172167,16 @@
             "identifier": "manasquan-c2.configure-digital.cert.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"manasquan-c2.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "manasquan-c2.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"manasquan-d2.create-digital-dev.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "manasquan-d2.create-digital-dev.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"manasquan-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "manasquan-p2.onlinebank.com",
@@ -171555,6 +172195,16 @@
           "[\"url\", \"manasquan.configure-digital.cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "manasquan.configure-digital.cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"manasquan.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "manasquan.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"manasquan.create-digital-dev.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "manasquan.create-digital-dev.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"manasquan2.onlinebank.com\"]": {
@@ -172430,6 +173080,11 @@
           "[\"url\", \"milbnk.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "milbnk.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"milfordbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "milfordbank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"millbnk-p2.onlinebank.com\"]": {
@@ -173587,6 +174242,11 @@
             "identifier": "myprovident-c2.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"myprovident-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "myprovident-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"myprovident.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "myprovident.configure-digital-cert.fiservapps.com",
@@ -173770,6 +174430,11 @@
           "[\"url\", \"natwest.icm.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "natwest.icm.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"natwestpayments.technologi.co.uk\"]": {
+            "bounty": false,
+            "identifier": "natwestpayments.technologi.co.uk",
             "type": "url"
           },
           "[\"url\", \"navigantcu.caaweb.com\"]": {
@@ -175382,9 +176047,19 @@
             "identifier": "pacentralfcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"pacific-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "pacific-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"pacificalliancebank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "pacificalliancebank.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"pacificvalleybank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "pacificvalleybank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"pacificvalleybank.onlinebank.com\"]": {
@@ -175875,6 +176550,11 @@
           "[\"url\", \"pdx8fcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "pdx8fcu-dc.cert.fec-dc.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"pebank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "pebank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"pecu24-dc.cert.fec-dc.fiservapps.com\"]": {
@@ -176842,6 +177522,21 @@
             "identifier": "portofsubs.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"pos-tmc-dr.firstdataapps.com\"]": {
+            "bounty": false,
+            "identifier": "pos-tmc-dr.firstdataapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"pos-tmc-uat.firstdataapps.com\"]": {
+            "bounty": false,
+            "identifier": "pos-tmc-uat.firstdataapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"pos-tmc.firstdataapps.com\"]": {
+            "bounty": false,
+            "identifier": "pos-tmc.firstdataapps.com",
+            "type": "url"
+          },
           "[\"url\", \"pospayweb.secureaps.com\"]": {
             "bounty": false,
             "identifier": "pospayweb.secureaps.com",
@@ -176900,6 +177595,11 @@
           "[\"url\", \"prairiecommunitybank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "prairiecommunitybank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"pre-prod-natwestpayments-boarding.technologi.co.uk\"]": {
+            "bounty": false,
+            "identifier": "pre-prod-natwestpayments-boarding.technologi.co.uk",
             "type": "url"
           },
           "[\"url\", \"pre-prod-tyl-boarding.technologi.co.uk\"]": {
@@ -177487,6 +178187,11 @@
             "identifier": "primesecurity-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"primesecurity.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "primesecurity.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"primesecurity.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "primesecurity.originate.fiservapps.com",
@@ -177857,6 +178562,11 @@
             "identifier": "qa-apigee-fiservapps.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"qa-catalyst.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "qa-catalyst.businesstrack.com",
+            "type": "url"
+          },
           "[\"url\", \"qa-ccc.businesstrack.com\"]": {
             "bounty": false,
             "identifier": "qa-ccc.businesstrack.com",
@@ -177865,6 +178575,11 @@
           "[\"url\", \"qa-dma.fiserv.com\"]": {
             "bounty": false,
             "identifier": "qa-dma.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa-fhs-onlinestore.businesstrack.com\"]": {
+            "bounty": false,
+            "identifier": "qa-fhs-onlinestore.businesstrack.com",
             "type": "url"
           },
           "[\"url\", \"qa-gp-api-fiservapps-ause1.ns1.fiservapis.com\"]": {
@@ -178395,6 +179110,11 @@
           "[\"url\", \"rel252dsig-qa.fiserv.io\"]": {
             "bounty": false,
             "identifier": "rel252dsig-qa.fiserv.io",
+            "type": "url"
+          },
+          "[\"url\", \"rel9waveulprm-qa.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "rel9waveulprm-qa.fiserv.io",
             "type": "url"
           },
           "[\"url\", \"reliabank-c2.configure-digital-cert.fiservapps.com\"]": {
@@ -179062,6 +179782,16 @@
             "identifier": "rticlt-qa.fiserv.io",
             "type": "url"
           },
+          "[\"url\", \"rtidna-qa-admin.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "rtidna-qa-admin.fiserv.io",
+            "type": "url"
+          },
+          "[\"url\", \"rtidna-qa-fiservadmin.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "rtidna-qa-fiservadmin.fiserv.io",
+            "type": "url"
+          },
           "[\"url\", \"rtidna-qa.fiserv.io\"]": {
             "bounty": false,
             "identifier": "rtidna-qa.fiserv.io",
@@ -179080,6 +179810,16 @@
           "[\"url\", \"rtiprm-qa.fiserv.io\"]": {
             "bounty": false,
             "identifier": "rtiprm-qa.fiserv.io",
+            "type": "url"
+          },
+          "[\"url\", \"rtiprn-qa-admin.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "rtiprn-qa-admin.fiserv.io",
+            "type": "url"
+          },
+          "[\"url\", \"rtiprn-qa-fiservadmin.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "rtiprn-qa-fiservadmin.fiserv.io",
             "type": "url"
           },
           "[\"url\", \"rtiprn-qa.fiserv.io\"]": {
@@ -179445,6 +180185,16 @@
           "[\"url\", \"santander-achhosted-dr.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "santander-achhosted-dr.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"santanderbank-c2.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "santanderbank-c2.create-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"santanderbank.create-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "santanderbank.create-digital-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"santanderdx-temp.olbanking.com\"]": {
@@ -180122,6 +180872,11 @@
             "identifier": "sharonbank-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"sharonbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "sharonbank.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"shccu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "shccu-dc.cert.fec-dc.fiservapps.com",
@@ -180572,6 +181327,11 @@
             "identifier": "slbank.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"sloveniansavings-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "sloveniansavings-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"slvfed.architect-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "slvfed.architect-cert.fiservapps.com",
@@ -180917,6 +181677,11 @@
             "identifier": "solutions-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"solutions.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "solutions.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"solutionsfirstcu-dc.cert.fec-dc.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "solutionsfirstcu-dc.cert.fec-dc.fiservapps.com",
@@ -180940,6 +181705,11 @@
           "[\"url\", \"somersetfcu.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "somersetfcu.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"somersetregalbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "somersetregalbank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"somervillebank-p2.onlinebank.com\"]": {
@@ -181182,6 +181952,11 @@
             "identifier": "sportspilot.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"sprattsavingsbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "sprattsavingsbank-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"springbankwi.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "springbankwi.onlinebank.com",
@@ -181190,6 +181965,11 @@
           "[\"url\", \"springfieldstate-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "springfieldstate-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"springfieldstate.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "springfieldstate.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"springhillbank-admin.originate.fiservapps.com\"]": {
@@ -181587,6 +182367,21 @@
             "identifier": "staginggiftcard-lakeland.staging.cloveronline.com",
             "type": "url"
           },
+          "[\"url\", \"staleycu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "staleycu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"staleycu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "staleycu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"staleycu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "staleycu.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"stance-uat.cardconnect.com\"]": {
             "bounty": false,
             "identifier": "stance-uat.cardconnect.com",
@@ -181615,6 +182410,11 @@
           "[\"url\", \"stannes-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "stannes-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"stannes.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "stannes.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"stansgarbank-p2.onlinebank.com\"]": {
@@ -181705,6 +182505,11 @@
           "[\"url\", \"statebankofchilton-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "statebankofchilton-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"statebankofchilton.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "statebankofchilton.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"statebankoftaunton-p2.onlinebank.com\"]": {
@@ -182400,6 +183205,21 @@
           "[\"url\", \"synergyfcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "synergyfcu-admin.originate.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"synergyfcu-c2.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "synergyfcu-c2.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"synergyfcu-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "synergyfcu-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"synergyfcu.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "synergyfcu.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"synergyfcu.originate.fiservapps.com\"]": {
@@ -183387,6 +184207,11 @@
             "identifier": "tewksburyfcu.originate.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"texasadvantagecommunitybank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "texasadvantagecommunitybank-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"texasadvantagecommunitybank.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "texasadvantagecommunitybank.onlinebank.com",
@@ -183582,6 +184407,11 @@
             "identifier": "theseus-c2.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"theseus.configure-digital-cert.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "theseus.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"thfcu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "thfcu-admin.originate.fiservapps.com",
@@ -183740,6 +184570,21 @@
           "[\"url\", \"timsgiftcard.prepaidaccess.com\"]": {
             "bounty": false,
             "identifier": "timsgiftcard.prepaidaccess.com",
+            "type": "url"
+          },
+          "[\"url\", \"tls-cat.fiservapp.com\"]": {
+            "bounty": false,
+            "identifier": "tls-cat.fiservapp.com",
+            "type": "url"
+          },
+          "[\"url\", \"tls-prd-br.fiservapp.com\"]": {
+            "bounty": false,
+            "identifier": "tls-prd-br.fiservapp.com",
+            "type": "url"
+          },
+          "[\"url\", \"tls-prd-latam.fiservapp.com\"]": {
+            "bounty": false,
+            "identifier": "tls-prd-latam.fiservapp.com",
             "type": "url"
           },
           "[\"url\", \"tls-prod-hor.fiservapp.com\"]": {
@@ -184437,6 +185282,11 @@
             "identifier": "uatfcrm.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"ubaauth-cat.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "ubaauth-cat.fiserv.io",
+            "type": "url"
+          },
           "[\"url\", \"ubaauth-cat.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "ubaauth-cat.fiservapps.com",
@@ -184480,6 +185330,11 @@
           "[\"url\", \"ubtmn-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "ubtmn-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"ubtmn.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "ubtmn.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"ubtna-p2.onlinebank.com\"]": {
@@ -185267,6 +186122,11 @@
             "identifier": "ulreldna-qa-admin.fiserv.io",
             "type": "url"
           },
+          "[\"url\", \"ulreldna-qa-fiservadmin.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "ulreldna-qa-fiservadmin.fiserv.io",
+            "type": "url"
+          },
           "[\"url\", \"ulreldna-qa.fiserv.io\"]": {
             "bounty": false,
             "identifier": "ulreldna-qa.fiserv.io",
@@ -185280,6 +186140,11 @@
           "[\"url\", \"ulrelprm-qa-admin.fiserv.io\"]": {
             "bounty": false,
             "identifier": "ulrelprm-qa-admin.fiserv.io",
+            "type": "url"
+          },
+          "[\"url\", \"ulrelprm-qa-fiservadmin.fiserv.io\"]": {
+            "bounty": false,
+            "identifier": "ulrelprm-qa-fiservadmin.fiserv.io",
             "type": "url"
           },
           "[\"url\", \"ulrelprm-qa.fiserv.io\"]": {
@@ -185505,6 +186370,16 @@
           "[\"url\", \"unitybank-p2.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "unitybank-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"unitybanking-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "unitybanking-p2.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"unitybanktexas-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "unitybanktexas-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"unitycatholiccu-admin.originate.fiservapps.com\"]": {
@@ -186302,6 +187177,11 @@
             "identifier": "vulsys.cardconnect.com",
             "type": "url"
           },
+          "[\"url\", \"vvb91-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "vvb91-p2.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"waf.cardpointe.com\"]": {
             "bounty": false,
             "identifier": "waf.cardpointe.com",
@@ -186485,6 +187365,11 @@
           "[\"url\", \"waterfordbankna.onlinebank.com\"]": {
             "bounty": false,
             "identifier": "waterfordbankna.onlinebank.com",
+            "type": "url"
+          },
+          "[\"url\", \"watermanbank-p2.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "watermanbank-p2.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"waters-uat.cardconnect.com\"]": {
@@ -186902,6 +187787,11 @@
             "identifier": "westfieldbank.configure-digital-cert.fiservapps.com",
             "type": "url"
           },
+          "[\"url\", \"westfieldbank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "westfieldbank.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"westmetroschoolscu-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "westmetroschoolscu-admin.originate.fiservapps.com",
@@ -187162,6 +188052,11 @@
             "identifier": "woodland-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"woodland.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "woodland.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"woodland.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "woodland.originate.fiservapps.com",
@@ -187257,9 +188152,24 @@
             "identifier": "ws-beapi-cert.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-card-api.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-card-api.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-card-cert-api.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-card-cert-api.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-card-dev-api.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-card-dev-api.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-card-sandbox-api.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-card-sandbox-api.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-card-test1-api.fiservapis.com\"]": {
@@ -187317,9 +188227,69 @@
             "identifier": "ws-cfc.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-connect-cert-xc.apac.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-cert-xc.apac.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-cert-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-cert-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-cert-xc.in.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-cert-xc.in.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-cert-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-cert-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-dev-xc.apac.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-dev-xc.apac.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-dev-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-dev-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-dev-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-dev-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-dev-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-dev-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-dev.apac.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-dev.apac.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-dev.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-dev.emea.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-connect-dev.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-dev.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-dev.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-dev.latam.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-connect-dev.ns1.fiservapis.com\"]": {
@@ -187337,6 +188307,11 @@
             "identifier": "ws-connect-ma-cert-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-connect-ma-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-ma-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-connect-ma-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-ma-cert.fiservapis.com",
@@ -187350,6 +188325,11 @@
           "[\"url\", \"ws-connect-ma-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-ma-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-ma-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-ma-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-connect-ma.fiservapis.com\"]": {
@@ -187367,6 +188347,11 @@
             "identifier": "ws-connect-msft-cert-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-connect-msft-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-msft-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-connect-msft-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-msft-cert.fiservapis.com",
@@ -187382,9 +188367,34 @@
             "identifier": "ws-connect-msft-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-connect-msft-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-msft-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-connect-msft.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-msft.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-qa-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-qa-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-qa-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-qa-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-qa-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-qa-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-qa.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-qa.emea.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-connect-qa.fiservapis.com\"]": {
@@ -187392,9 +188402,79 @@
             "identifier": "ws-connect-qa.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-connect-qa.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-qa.latam.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-connect-qa.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-qa.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-test-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-test-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-test-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-test-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-test-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-test-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-test.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-test.emea.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-test.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-test.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-test.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-test.latam.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-uat-xc.apac.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-uat-xc.apac.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-uat-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-uat-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-uat-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-uat-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-uat-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-uat-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-uat.apac.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-uat.apac.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-uat.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-uat.emea.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-uat.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-uat.latam.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-connect-v-cert-usc1.ns1.fiservapis.com\"]": {
@@ -187410,6 +188490,11 @@
           "[\"url\", \"ws-connect-v-cert-xc.emea.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-v-cert-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-v-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-v-cert-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-connect-v-cert.emea.fiservapis.com\"]": {
@@ -187432,9 +188517,49 @@
             "identifier": "ws-connect-v-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-connect-v-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-v-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-v-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-v-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-v.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-v.emea.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-connect-v.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-v.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-xc.apac.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-xc.apac.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-xc.in.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-xc.in.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-csdmavoice-dev.fiservapis.com\"]": {
@@ -187730,6 +188855,11 @@
           "[\"url\", \"wsfcu.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "wsfcu.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"wsfcu.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "wsfcu.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"wsvepts-test.polcard.com.pl\"]": {
@@ -188247,6 +189377,11 @@
             "identifier": "ynbok-p2.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"ynbok.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "ynbok.onlinebank.com",
+            "type": "url"
+          },
           "[\"url\", \"ynce-admin.originate.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "ynce-admin.originate.fiservapps.com",
@@ -188350,6 +189485,11 @@
           "[\"url\", \"yourstatebank.configure-digital-cert.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "yourstatebank.configure-digital-cert.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"yourstatebank.onlinebank.com\"]": {
+            "bounty": false,
+            "identifier": "yourstatebank.onlinebank.com",
             "type": "url"
           },
           "[\"url\", \"zapatanationalbank-p2.onlinebank.com\"]": {
