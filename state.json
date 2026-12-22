@@ -5142,6 +5142,11 @@
       },
       "https://bugcrowd.com/engagements/freedomofpress": {
         "assets": {
+          "[\"other\", \"https://github.com/freedomofpress/dangerzone\"]": {
+            "bounty": null,
+            "identifier": "https://github.com/freedomofpress/dangerzone",
+            "type": "other"
+          },
           "[\"other\", \"https://github.com/freedomofpress/securedrop\"]": {
             "bounty": null,
             "identifier": "https://github.com/freedomofpress/securedrop",
@@ -36639,6 +36644,11 @@
             "identifier": "api.cbre.fr",
             "type": "url"
           },
+          "[\"url\", \"api.cbrehost.com\"]": {
+            "bounty": false,
+            "identifier": "api.cbrehost.com",
+            "type": "url"
+          },
           "[\"url\", \"api.cbreproperties.cz\"]": {
             "bounty": false,
             "identifier": "api.cbreproperties.cz",
@@ -37207,6 +37217,11 @@
           "[\"url\", \"app.cbre.co.th\"]": {
             "bounty": false,
             "identifier": "app.cbre.co.th",
+            "type": "url"
+          },
+          "[\"url\", \"app.cbrehost.com\"]": {
+            "bounty": false,
+            "identifier": "app.cbrehost.com",
             "type": "url"
           },
           "[\"url\", \"app.fmpilot.com\"]": {
@@ -40742,6 +40757,11 @@
           "[\"url\", \"cbrehomes.com\"]": {
             "bounty": false,
             "identifier": "cbrehomes.com",
+            "type": "url"
+          },
+          "[\"url\", \"cbrehost.com\"]": {
+            "bounty": false,
+            "identifier": "cbrehost.com",
             "type": "url"
           },
           "[\"url\", \"cbrehotels.com\"]": {
@@ -50457,6 +50477,11 @@
           "[\"url\", \"hostportal.cbre.com\"]": {
             "bounty": false,
             "identifier": "hostportal.cbre.com",
+            "type": "url"
+          },
+          "[\"url\", \"hostportal.cbrehost.com\"]": {
+            "bounty": false,
+            "identifier": "hostportal.cbrehost.com",
             "type": "url"
           },
           "[\"url\", \"hostportal.ey.cbrehost.com\"]": {
@@ -112590,6 +112615,11 @@
             "identifier": "https://registry.csde.caci.com",
             "type": "url"
           },
+          "[\"url\", \"https://remote.colsa.com\"]": {
+            "bounty": false,
+            "identifier": "https://remote.colsa.com",
+            "type": "url"
+          },
           "[\"url\", \"https://reseller.marlocoil.com\"]": {
             "bounty": false,
             "identifier": "https://reseller.marlocoil.com",
@@ -112748,6 +112778,11 @@
           "[\"url\", \"https://vendorcert.telos.com\"]": {
             "bounty": false,
             "identifier": "https://vendorcert.telos.com",
+            "type": "url"
+          },
+          "[\"url\", \"https://view.colsa.com\"]": {
+            "bounty": false,
+            "identifier": "https://view.colsa.com",
             "type": "url"
           },
           "[\"url\", \"https://vpc.caci.com\"]": {
@@ -134972,6 +135007,26 @@
             "identifier": "connect-cert-xc.apac.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"connect-cert-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert-xc.in.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert-xc.in.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"connect-cert.apac.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "connect-cert.apac.fiservapis.com",
@@ -134997,9 +135052,39 @@
             "identifier": "connect-cert.latam.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"connect-dev-xc.apac.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-dev-xc.apac.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-dev-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-dev-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-dev-xc.in.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-dev-xc.in.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-dev-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-dev-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-dev-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-dev-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"connect-dev.apac.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "connect-dev.apac.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-dev.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-dev.emea.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"connect-dev.fiservapis.com\"]": {
@@ -135010,6 +135095,81 @@
           "[\"url\", \"connect-dev.in.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "connect-dev.in.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-dev.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-dev.latam.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-int-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-int.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-int.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-qa-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-qa-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-qa-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-qa-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-qa-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-qa-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-qa.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-qa.emea.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-qa.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-qa.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-qa.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-qa.latam.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-test-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-test-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-test-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-test-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-test-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-test-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-test.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-test.emea.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-test.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-test.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-test.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-test.latam.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"connect-uat-emea-fiservapis-euw1.ns1.fiservapis.com\"]": {
@@ -135037,6 +135197,31 @@
             "identifier": "connect-uat-omega.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"connect-uat-xc.apac.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-uat-xc.apac.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-uat-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-uat-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-uat-xc.in.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-uat-xc.in.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-uat-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-uat-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-uat-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-uat-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"connect-uat.apac.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "connect-uat.apac.fiservapis.com",
@@ -135060,6 +135245,31 @@
           "[\"url\", \"connect-uat.latam.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "connect-uat.latam.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-xc.apac.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-xc.apac.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-xc.emea.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-xc.emea.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-xc.in.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-xc.in.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-xc.latam.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-xc.latam.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"connect-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "connect-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"connect.apac.fiservapis.com\"]": {
@@ -136482,9 +136692,19 @@
             "identifier": "dev-admin.fiserv.com",
             "type": "url"
           },
+          "[\"url\", \"dev-api-businesstrack-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "dev-api-businesstrack-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"dev-api-ipg-online-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "dev-api-ipg-online-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"dev-api-ipg-online-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "dev-api-ipg-online-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"dev-api.businesstrack.com\"]": {
@@ -136515,6 +136735,11 @@
           "[\"url\", \"dev-fhs-onlinestore.businesstrack.com\"]": {
             "bounty": false,
             "identifier": "dev-fhs-onlinestore.businesstrack.com",
+            "type": "url"
+          },
+          "[\"url\", \"dev-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "dev-fimu-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"dev-gsg-api.gift.solutions\"]": {
@@ -136580,6 +136805,11 @@
           "[\"url\", \"dev-www.wgiftcard.com\"]": {
             "bounty": false,
             "identifier": "dev-www.wgiftcard.com",
+            "type": "url"
+          },
+          "[\"url\", \"dev.api.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "dev.api.ipg-online.com",
             "type": "url"
           },
           "[\"url\", \"dev.appstore.fiserv.com\"]": {
@@ -138047,6 +138277,11 @@
             "identifier": "emfi-bankinghub-cert.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"emfi-bankinghub-uat-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "emfi-bankinghub-uat-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"emfi-bankinghub-uat.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "emfi-bankinghub-uat.fiservapis.com",
@@ -138057,9 +138292,19 @@
             "identifier": "emfi-bankinghub-usc1.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"emfi-bankinghub-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "emfi-bankinghub-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"emfi-bankinghub.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "emfi-bankinghub.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"emfi-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "emfi-cert-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"emfi-cert.fiservapis.com\"]": {
@@ -138075,6 +138320,11 @@
           "[\"url\", \"emfi-uat.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "emfi-uat.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"emfi-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "emfi-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"emfi.fiservapis.com\"]": {
@@ -138490,6 +138740,11 @@
           "[\"url\", \"eu-fimu-x-euw3.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "eu-fimu-x-euw3.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"eu-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "eu-fimu-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"eu-ssoca.fiservapp.com\"]": {
@@ -154837,14 +155092,39 @@
             "identifier": "http://insight.aibms.com",
             "type": "url"
           },
+          "[\"url\", \"http://int.apac.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://int.apac.api.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://int.api.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "http://int.api.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://int.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://int.api.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"http://int.catalyst.clover.com\"]": {
             "bounty": false,
             "identifier": "http://int.catalyst.clover.com",
             "type": "url"
           },
+          "[\"url\", \"http://int.emea.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://int.emea.api.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"http://int.emea.eventgateway.fiservapp.com\"]": {
             "bounty": false,
             "identifier": "http://int.emea.eventgateway.fiservapp.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://int.latam.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://int.latam.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://int.portal.fiserv.dev\"]": {
@@ -161542,6 +161822,16 @@
             "identifier": "http://prod.api.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"http://prod.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://prod.api.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://prod.api.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "http://prod.api.ipg-online.com",
+            "type": "url"
+          },
           "[\"url\", \"http://prod.aycash.fiservapp.com\"]": {
             "bounty": false,
             "identifier": "http://prod.aycash.fiservapp.com",
@@ -161832,6 +162122,21 @@
             "identifier": "http://qa-west-www.businesstrack.com",
             "type": "url"
           },
+          "[\"url\", \"http://qa.apac.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://qa.apac.api.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://qa.api.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "http://qa.api.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://qa.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://qa.api.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"http://qa.billpay.synovus.com\"]": {
             "bounty": false,
             "identifier": "http://qa.billpay.synovus.com",
@@ -161862,6 +162167,11 @@
             "identifier": "http://qa.ea.financial-net.com",
             "type": "url"
           },
+          "[\"url\", \"http://qa.emea.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://qa.emea.api.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"http://qa.financial-net.com\"]": {
             "bounty": false,
             "identifier": "http://qa.financial-net.com",
@@ -161880,6 +162190,11 @@
           "[\"url\", \"http://qa.ipcws.fiserv.com\"]": {
             "bounty": false,
             "identifier": "http://qa.ipcws.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://qa.latam.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://qa.latam.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://qa.pclender.com\"]": {
@@ -165337,9 +165652,24 @@
             "identifier": "http://test.3ds.firstdata.com",
             "type": "url"
           },
+          "[\"url\", \"http://test.apac.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://test.apac.api.fiservapps.com",
+            "type": "url"
+          },
           "[\"url\", \"http://test.api.checkfreepay.com\"]": {
             "bounty": false,
             "identifier": "http://test.api.checkfreepay.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://test.api.firstdata.com\"]": {
+            "bounty": false,
+            "identifier": "http://test.api.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://test.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://test.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://test.billpay.ml.com\"]": {
@@ -165370,6 +165700,11 @@
           "[\"url\", \"http://test.ea.financial-net.com\"]": {
             "bounty": false,
             "identifier": "http://test.ea.financial-net.com",
+            "type": "url"
+          },
+          "[\"url\", \"http://test.emea.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://test.emea.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://test.extraawards.com\"]": {
@@ -165420,6 +165755,11 @@
           "[\"url\", \"http://test.kembafcu.org\"]": {
             "bounty": false,
             "identifier": "http://test.kembafcu.org",
+            "type": "url"
+          },
+          "[\"url\", \"http://test.latam.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "http://test.latam.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"http://test.link.checkfreepay.com\"]": {
@@ -170132,9 +170472,19 @@
             "identifier": "inspirebrands.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"int-apac-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "int-apac-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"int-api-firstdata-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "int-api-firstdata-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"int-api-firstdata-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "int-api-firstdata-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"int-api-fiservapps-use4.ns1.fiservapis.com\"]": {
@@ -170142,9 +170492,19 @@
             "identifier": "int-api-fiservapps-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"int-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "int-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"int-apigee-fiservapps-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "int-apigee-fiservapps-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"int-apigee-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "int-apigee-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"int-cert-caedd.moneynetwork.com\"]": {
@@ -170152,9 +170512,24 @@
             "identifier": "int-cert-caedd.moneynetwork.com",
             "type": "url"
           },
+          "[\"url\", \"int-emea-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "int-emea-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"int-gp-api-fiservapps-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "int-gp-api-fiservapps-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"int-gp-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "int-gp-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"int-latam-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "int-latam-api-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"int.apigee.fiservapps.com\"]": {
@@ -171125,6 +171500,11 @@
           "[\"url\", \"la-fimu-x-saw1.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "la-fimu-x-saw1.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"la-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "la-fimu-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"la.fimu.me\"]": {
@@ -173312,6 +173692,11 @@
             "identifier": "mngateway-cert-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"mngateway-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "mngateway-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"mngateway-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "mngateway-cert.fiservapis.com",
@@ -173320,6 +173705,11 @@
           "[\"url\", \"mngateway-cert.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "mngateway-cert.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"mngateway-qa-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "mngateway-qa-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"mngateway-qa.fiservapis.com\"]": {
@@ -173340,6 +173730,11 @@
           "[\"url\", \"mngateway-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "mngateway-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"mngateway-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "mngateway-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"mngateway.fiservapis.com\"]": {
@@ -174322,6 +174717,11 @@
             "identifier": "na-fimu-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"na-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "na-fimu-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"na-secureauth-cat.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "na-secureauth-cat.fiservapps.com",
@@ -175012,9 +175412,19 @@
             "identifier": "northwindsfcu.onlinebank.com",
             "type": "url"
           },
+          "[\"url\", \"northxml-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "northxml-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"northxml-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "northxml-cert.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"northxml-dev-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "northxml-dev-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"northxml-dev.fiservapis.com\"]": {
@@ -175022,9 +175432,19 @@
             "identifier": "northxml-dev.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"northxml-qa-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "northxml-qa-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"northxml-qa.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "northxml-qa.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"northxml-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "northxml-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"northxml.fiservapis.com\"]": {
@@ -175752,6 +176172,11 @@
             "identifier": "openfx-cert-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"openfx-cert-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "openfx-cert-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"openfx-cert.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "openfx-cert.fiservapis.com",
@@ -175772,6 +176197,11 @@
             "identifier": "openfx-uat-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"openfx-uat-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "openfx-uat-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"openfx-uat.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "openfx-uat.fiservapis.com",
@@ -175790,6 +176220,11 @@
           "[\"url\", \"openfx-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "openfx-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"openfx-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "openfx-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"openfx.fiservapis.com\"]": {
@@ -178262,6 +178697,11 @@
             "identifier": "prod-apac-api-fiservapps-x-ause1.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"prod-apac-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "prod-apac-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"prod-api-firstdata-x-sae1.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "prod-api-firstdata-x-sae1.ns1.fiservapis.com",
@@ -178282,14 +178722,34 @@
             "identifier": "prod-api-firstdata-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"prod-api-firstdata-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "prod-api-firstdata-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"prod-api-firstdata.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "prod-api-firstdata.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"prod-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "prod-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"prod-api-ipg-online-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "prod-api-ipg-online-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"prod-api-ipg-online.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "prod-api-ipg-online.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"prod-apigee-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "prod-apigee-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"prod-dr-websocket.catalyst.clover.com\"]": {
@@ -178307,6 +178767,16 @@
             "identifier": "prod-emea-api-fiservapps-x-euw3.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"prod-emea-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "prod-emea-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"prod-gp-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "prod-gp-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"prod-latam-api-fiservapps-x-sae1.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "prod-latam-api-fiservapps-x-sae1.ns1.fiservapis.com",
@@ -178315,6 +178785,11 @@
           "[\"url\", \"prod-latam-api-fiservapps-x-saw1.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "prod-latam-api-fiservapps-x-saw1.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"prod-latam-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "prod-latam-api-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"prod-start.businesstrack.com\"]": {
@@ -178340,6 +178815,11 @@
           "[\"url\", \"prod.dbp.cdn.fiservapps.com\"]": {
             "bounty": false,
             "identifier": "prod.dbp.cdn.fiservapps.com",
+            "type": "url"
+          },
+          "[\"url\", \"prod.gp.api.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "prod.gp.api.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"prod.smsservicesnow.com\"]": {
@@ -178542,9 +179022,24 @@
             "identifier": "qa-admin.fiserv.com",
             "type": "url"
           },
+          "[\"url\", \"qa-apac-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-apac-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa-api-businesstrack-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-api-businesstrack-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"qa-api-firstdata-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "qa-api-firstdata-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa-api-firstdata-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-api-firstdata-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"qa-api-fiservapps-use4.ns1.fiservapis.com\"]": {
@@ -178552,9 +179047,19 @@
             "identifier": "qa-api-fiservapps-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"qa-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"qa-api-ipg-online-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "qa-api-ipg-online-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa-api-ipg-online-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-api-ipg-online-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"qa-api.businesstrack.com\"]": {
@@ -178565,6 +179070,11 @@
           "[\"url\", \"qa-apigee-fiservapps-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "qa-apigee-fiservapps-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa-apigee-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-apigee-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"qa-apigee-fiservapps.ns1.fiservapis.com\"]": {
@@ -178587,9 +179097,19 @@
             "identifier": "qa-dma.fiserv.com",
             "type": "url"
           },
+          "[\"url\", \"qa-emea-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-emea-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"qa-fhs-onlinestore.businesstrack.com\"]": {
             "bounty": false,
             "identifier": "qa-fhs-onlinestore.businesstrack.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-fimu-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"qa-gp-api-fiservapps-ause1.ns1.fiservapis.com\"]": {
@@ -178617,6 +179137,11 @@
             "identifier": "qa-gp-api-fiservapps-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"qa-gp-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-gp-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"qa-gp-api-fiservapps.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "qa-gp-api-fiservapps.ns1.fiservapis.com",
@@ -178625,6 +179150,11 @@
           "[\"url\", \"qa-implementationhub.carat.fiserv.com\"]": {
             "bounty": false,
             "identifier": "qa-implementationhub.carat.fiserv.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa-latam-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "qa-latam-api-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"qa-miam.businesstrack.com\"]": {
@@ -178670,6 +179200,16 @@
           "[\"url\", \"qa-west-onlinebanking.firstdata.com\"]": {
             "bounty": false,
             "identifier": "qa-west-onlinebanking.firstdata.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa.api.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "qa.api.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"qa.apigee.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "qa.apigee.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"qa.commercecontrol.com\"]": {
@@ -182292,6 +182832,11 @@
             "identifier": "staging-accounts.businesstrack.com",
             "type": "url"
           },
+          "[\"url\", \"staging-api-businesstrack-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "staging-api-businesstrack-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"staging-api.businesstrack.com\"]": {
             "bounty": false,
             "identifier": "staging-api.businesstrack.com",
@@ -183597,6 +184142,31 @@
             "identifier": "test-amc.wgiftcard.com",
             "type": "url"
           },
+          "[\"url\", \"test-apac-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "test-apac-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-api-firstdata-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "test-api-firstdata-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "test-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-api-ipg-online-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "test-api-ipg-online-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"test-apigee-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "test-apigee-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"test-apigee-fiservapps.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "test-apigee-fiservapps.ns1.fiservapis.com",
@@ -183777,9 +184347,19 @@
             "identifier": "test-eatnpark.gift.solutions",
             "type": "url"
           },
+          "[\"url\", \"test-emea-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "test-emea-api-fiservapps-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"test-fandango.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-fandango.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "test-fimu-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"test-finishline.gift.solutions\"]": {
@@ -183850,6 +184430,11 @@
           "[\"url\", \"test-jerseymikes.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-jerseymikes.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test-latam-api-fiservapps-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "test-latam-api-fiservapps-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"test-legacybank.com\"]": {
@@ -184070,6 +184655,16 @@
           "[\"url\", \"test-yardhouse.gift.solutions\"]": {
             "bounty": false,
             "identifier": "test-yardhouse.gift.solutions",
+            "type": "url"
+          },
+          "[\"url\", \"test.api.ipg-online.com\"]": {
+            "bounty": false,
+            "identifier": "test.api.ipg-online.com",
+            "type": "url"
+          },
+          "[\"url\", \"test.apigee.fiservapps.com\"]": {
+            "bounty": false,
+            "identifier": "test.apigee.fiservapps.com",
             "type": "url"
           },
           "[\"url\", \"test.bills.bnymellon.com\"]": {
@@ -185242,6 +185837,11 @@
             "identifier": "uat-fimu-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"uat-fimu-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "uat-fimu-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"uat.appstore.fiserv.com\"]": {
             "bounty": false,
             "identifier": "uat.appstore.fiserv.com",
@@ -185437,6 +186037,11 @@
             "identifier": "ucom-aci-int-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-aci-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-aci-int-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-aci-int.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-aci-int.fiservapis.com",
@@ -185455,6 +186060,11 @@
           "[\"url\", \"ucom-aci-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-aci-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-aci-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-aci-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-aci.fiservapis.com\"]": {
@@ -185477,6 +186087,11 @@
             "identifier": "ucom-bk-int-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-bk-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-bk-int-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-bk-int.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-bk-int.fiservapis.com",
@@ -185495,6 +186110,11 @@
           "[\"url\", \"ucom-bk-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-bk-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-bk-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-bk-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-bk.fiservapis.com\"]": {
@@ -185537,6 +186157,11 @@
             "identifier": "ucom-bskn-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-bskn-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-bskn-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-bskn.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-bskn.fiservapis.com",
@@ -185572,6 +186197,11 @@
             "identifier": "ucom-cfa-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-cfa-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-cfa-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-cfa.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-cfa.fiservapis.com",
@@ -185587,6 +186217,11 @@
             "identifier": "ucom-cmg-int-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-cmg-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-cmg-int-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-cmg-int.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-cmg-int.fiservapis.com",
@@ -185595,6 +186230,11 @@
           "[\"url\", \"ucom-cmg-int.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-cmg-int.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-cmg-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-cmg-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-cmg.fiservapis.com\"]": {
@@ -185632,9 +186272,24 @@
             "identifier": "ucom-cwc-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-cwc-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-cwc-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-cwc.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-cwc.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-dev-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-dev-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-dev.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-dev.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-dev.ns1.fiservapis.com\"]": {
@@ -185672,6 +186327,11 @@
             "identifier": "ucom-dnkn-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-dnkn-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-dnkn-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-dnkn.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-dnkn.fiservapis.com",
@@ -185685,6 +186345,11 @@
           "[\"url\", \"ucom-dri-int-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-dri-int-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-dri-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-dri-int-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-dri-int.fiservapis.com\"]": {
@@ -185705,6 +186370,11 @@
           "[\"url\", \"ucom-dri-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-dri-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-dri-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-dri-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-dri.fiservapis.com\"]": {
@@ -185737,6 +186407,11 @@
             "identifier": "ucom-int.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-jmsc-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-jmsc-int-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-jmsc-int.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-jmsc-int.fiservapis.com",
@@ -185745,6 +186420,11 @@
           "[\"url\", \"ucom-jmsc-int.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-jmsc-int.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-jmsc-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-jmsc-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-jmsc.fiservapis.com\"]": {
@@ -185767,6 +186447,11 @@
             "identifier": "ucom-pzht-int-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-pzht-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-pzht-int-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-pzht-int.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-pzht-int.fiservapis.com",
@@ -185787,6 +186472,11 @@
             "identifier": "ucom-pzht-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-pzht-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-pzht-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-pzht.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-pzht.fiservapis.com",
@@ -185795,6 +186485,16 @@
           "[\"url\", \"ucom-pzht.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-pzht.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-qa-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-qa-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-qa.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-qa.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-qa.ns1.fiservapis.com\"]": {
@@ -185832,6 +186532,11 @@
             "identifier": "ucom-sonc-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-sonc-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-sonc-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-sonc.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-sonc.fiservapis.com",
@@ -185845,6 +186550,11 @@
           "[\"url\", \"ucom-tb-int-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-tb-int-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-tb-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-tb-int-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-tb-int.fiservapis.com\"]": {
@@ -185865,6 +186575,11 @@
           "[\"url\", \"ucom-tb-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-tb-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-tb-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-tb-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-tb.fiservapis.com\"]": {
@@ -185897,6 +186612,11 @@
             "identifier": "ucom-th-int-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-th-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-th-int-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-th-int.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-th-int.fiservapis.com",
@@ -185917,6 +186637,11 @@
             "identifier": "ucom-th-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-th-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-th-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-th.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-th.fiservapis.com",
@@ -185925,6 +186650,16 @@
           "[\"url\", \"ucom-th.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-th.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-uat-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-uat-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-uat.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-uat.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-uat.ns1.fiservapis.com\"]": {
@@ -185940,6 +186675,11 @@
           "[\"url\", \"ucom-wing-int-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-wing-int-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-wing-int-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-wing-int-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-wing-int.fiservapis.com\"]": {
@@ -185960,6 +186700,11 @@
           "[\"url\", \"ucom-wing-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-wing-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-wing-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-wing-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom-wing.fiservapis.com\"]": {
@@ -186002,6 +186747,11 @@
             "identifier": "ucom-wmt-x-use4.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ucom-wmt-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-wmt-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ucom-wmt.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-wmt.fiservapis.com",
@@ -186015,6 +186765,11 @@
           "[\"url\", \"ucom-x-use4.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ucom-x-use4.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ucom-xc.ns1.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ucom-xc.ns1.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ucom.fiservapis.com\"]": {
@@ -188262,6 +189017,21 @@
             "identifier": "ws-connect-cert-xc.ns1.fiservapis.com",
             "type": "url"
           },
+          "[\"url\", \"ws-connect-cert.apac.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-cert.apac.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-cert.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-cert.emea.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect-cert.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect-cert.latam.fiservapis.com",
+            "type": "url"
+          },
           "[\"url\", \"ws-connect-dev-xc.apac.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-dev-xc.apac.ns1.fiservapis.com",
@@ -188570,6 +189340,21 @@
           "[\"url\", \"ws-connect-xc.ns1.fiservapis.com\"]": {
             "bounty": false,
             "identifier": "ws-connect-xc.ns1.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect.apac.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect.apac.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect.emea.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect.emea.fiservapis.com",
+            "type": "url"
+          },
+          "[\"url\", \"ws-connect.latam.fiservapis.com\"]": {
+            "bounty": false,
+            "identifier": "ws-connect.latam.fiservapis.com",
             "type": "url"
           },
           "[\"url\", \"ws-csdmavoice-dev.fiservapis.com\"]": {
@@ -229943,6 +230728,41 @@
             "identifier": "F29 Pro 5G",
             "type": "hardware"
           },
+          "[\"hardware\", \"F31 5G\"]": {
+            "bounty": true,
+            "identifier": "F31 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"F31 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "F31 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"F31 Pro+ 5G\"]": {
+            "bounty": true,
+            "identifier": "F31 Pro+ 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"F33 5G\"]": {
+            "bounty": true,
+            "identifier": "F33 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"F33 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "F33 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"F35 5G\"]": {
+            "bounty": true,
+            "identifier": "F35 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"F35 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "F35 Pro 5G",
+            "type": "hardware"
+          },
           "[\"hardware\", \"Find N2 Flip\"]": {
             "bounty": true,
             "identifier": "Find N2 Flip",
@@ -230093,6 +230913,96 @@
             "identifier": "Narzo 80 lite 5G",
             "type": "hardware"
           },
+          "[\"hardware\", \"OnePlus 11\"]": {
+            "bounty": true,
+            "identifier": "OnePlus 11",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus 12\"]": {
+            "bounty": true,
+            "identifier": "OnePlus 12",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus 12R\"]": {
+            "bounty": true,
+            "identifier": "OnePlus 12R",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus 13\"]": {
+            "bounty": true,
+            "identifier": "OnePlus 13",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus 13R\"]": {
+            "bounty": true,
+            "identifier": "OnePlus 13R",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus 13s\"]": {
+            "bounty": true,
+            "identifier": "OnePlus 13s",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus 15\"]": {
+            "bounty": true,
+            "identifier": "OnePlus 15",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus 15R\"]": {
+            "bounty": true,
+            "identifier": "OnePlus 15R",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus N6 Lite\"]": {
+            "bounty": true,
+            "identifier": "OnePlus N6 Lite",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus N6\"]": {
+            "bounty": true,
+            "identifier": "OnePlus N6",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus N6x\"]": {
+            "bounty": true,
+            "identifier": "OnePlus N6x",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus Nord 4\"]": {
+            "bounty": true,
+            "identifier": "OnePlus Nord 4",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus Nord 5\"]": {
+            "bounty": true,
+            "identifier": "OnePlus Nord 5",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus Nord 6\"]": {
+            "bounty": true,
+            "identifier": "OnePlus Nord 6",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus Nord CE5\"]": {
+            "bounty": true,
+            "identifier": "OnePlus Nord CE5",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus Nord CE6 Lite\"]": {
+            "bounty": true,
+            "identifier": "OnePlus Nord CE6 Lite",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus Nord CE6\"]": {
+            "bounty": true,
+            "identifier": "OnePlus Nord CE6",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"OnePlus Open\"]": {
+            "bounty": true,
+            "identifier": "OnePlus Open",
+            "type": "hardware"
+          },
           "[\"hardware\", \"Porsche-B\"]": {
             "bounty": true,
             "identifier": "Porsche-B",
@@ -230223,6 +231133,46 @@
             "identifier": "Reno15 Pro 5G",
             "type": "hardware"
           },
+          "[\"hardware\", \"Reno15 Pro Max 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno15 Pro Max 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno15 Pro Mini 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno15 Pro Mini 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno15c 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno15c 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno16 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno16 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno16 F 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno16 F 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno16 FS 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno16 FS 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno16 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno16 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"Reno16c 5G\"]": {
+            "bounty": true,
+            "identifier": "Reno16c 5G",
+            "type": "hardware"
+          },
           "[\"hardware\", \"Reno8Pro5G\"]": {
             "bounty": true,
             "identifier": "Reno8Pro5G",
@@ -230238,6 +231188,31 @@
             "identifier": "Reno9Pro5G",
             "type": "hardware"
           },
+          "[\"hardware\", \"realme 14 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 14 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 14 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 14 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 14 Pro+ 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 14 Pro+ 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 14T 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 14T 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 14x 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 14x 5G",
+            "type": "hardware"
+          },
           "[\"hardware\", \"realme 15 5G\"]": {
             "bounty": true,
             "identifier": "realme 15 5G",
@@ -230248,9 +231223,49 @@
             "identifier": "realme 15 Pro 5G",
             "type": "hardware"
           },
+          "[\"hardware\", \"realme 15T 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 15T 5G",
+            "type": "hardware"
+          },
           "[\"hardware\", \"realme 15T\"]": {
             "bounty": true,
             "identifier": "realme 15T",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 15x 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 15x 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 16 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 16 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 16 Lite 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 16 Lite 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 16 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 16 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 16 Pro+ 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 16 Pro+ 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 16T 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 16T 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme 16x 5G\"]": {
+            "bounty": true,
+            "identifier": "realme 16x 5G",
             "type": "hardware"
           },
           "[\"hardware\", \"realme C71\"]": {
@@ -230261,6 +231276,36 @@
           "[\"hardware\", \"realme C75 5G\"]": {
             "bounty": true,
             "identifier": "realme C75 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme GT 6\"]": {
+            "bounty": true,
+            "identifier": "realme GT 6",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme GT 6T\"]": {
+            "bounty": true,
+            "identifier": "realme GT 6T",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme GT 7 Pro\"]": {
+            "bounty": true,
+            "identifier": "realme GT 7 Pro",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme GT 7\"]": {
+            "bounty": true,
+            "identifier": "realme GT 7",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme GT 7T\"]": {
+            "bounty": true,
+            "identifier": "realme GT 7T",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme GT 8 Pro\"]": {
+            "bounty": true,
+            "identifier": "realme GT 8 Pro",
             "type": "hardware"
           },
           "[\"hardware\", \"realme GT6\"]": {
@@ -230288,9 +231333,69 @@
             "identifier": "realme GT7T",
             "type": "hardware"
           },
+          "[\"hardware\", \"realme NARZO 100x 5G\"]": {
+            "bounty": true,
+            "identifier": "realme NARZO 100x 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme NARZO 80 Lite 5G\"]": {
+            "bounty": true,
+            "identifier": "realme NARZO 80 Lite 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme NARZO 80 Lite\"]": {
+            "bounty": true,
+            "identifier": "realme NARZO 80 Lite",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme NARZO 80 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "realme NARZO 80 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme NARZO 80x 5G\"]": {
+            "bounty": true,
+            "identifier": "realme NARZO 80x 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme NARZO 90 5G\"]": {
+            "bounty": true,
+            "identifier": "realme NARZO 90 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme NARZO 90x 5G\"]": {
+            "bounty": true,
+            "identifier": "realme NARZO 90x 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme NARZO Power 5G\"]": {
+            "bounty": true,
+            "identifier": "realme NARZO Power 5G",
+            "type": "hardware"
+          },
           "[\"hardware\", \"realme Note 70\"]": {
             "bounty": true,
             "identifier": "realme Note 70",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme Note 70T\"]": {
+            "bounty": true,
+            "identifier": "realme Note 70T",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme Note 70s\"]": {
+            "bounty": true,
+            "identifier": "realme Note 70s",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme Note 80\"]": {
+            "bounty": true,
+            "identifier": "realme Note 80",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme Note 80s\"]": {
+            "bounty": true,
+            "identifier": "realme Note 80s",
             "type": "hardware"
           },
           "[\"hardware\", \"realme P1 speed\"]": {
@@ -230298,9 +231403,34 @@
             "identifier": "realme P1 speed",
             "type": "hardware"
           },
+          "[\"hardware\", \"realme P3 5G\"]": {
+            "bounty": true,
+            "identifier": "realme P3 5G",
+            "type": "hardware"
+          },
           "[\"hardware\", \"realme P3 Lite 5G\"]": {
             "bounty": true,
             "identifier": "realme P3 Lite 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme P3 Lite\"]": {
+            "bounty": true,
+            "identifier": "realme P3 Lite",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme P3 Pro 5G\"]": {
+            "bounty": true,
+            "identifier": "realme P3 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme P3 Ultra 5G\"]": {
+            "bounty": true,
+            "identifier": "realme P3 Ultra 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme P3x 5G\"]": {
+            "bounty": true,
+            "identifier": "realme P3x 5G",
             "type": "hardware"
           },
           "[\"hardware\", \"realme P4 5G\"]": {
@@ -230308,9 +231438,34 @@
             "identifier": "realme P4 5G",
             "type": "hardware"
           },
+          "[\"hardware\", \"realme P4 Lite\"]": {
+            "bounty": true,
+            "identifier": "realme P4 Lite",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme P4 Power 5G\"]": {
+            "bounty": true,
+            "identifier": "realme P4 Power 5G",
+            "type": "hardware"
+          },
           "[\"hardware\", \"realme P4 Pro 5G\"]": {
             "bounty": true,
             "identifier": "realme P4 Pro 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme P4R 5G\"]": {
+            "bounty": true,
+            "identifier": "realme P4R 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme P4s 5G\"]": {
+            "bounty": true,
+            "identifier": "realme P4s 5G",
+            "type": "hardware"
+          },
+          "[\"hardware\", \"realme P4x 5G\"]": {
+            "bounty": true,
+            "identifier": "realme P4x 5G",
             "type": "hardware"
           },
           "[\"other\", \"ColorOS\"]": {
