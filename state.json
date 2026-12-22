@@ -13323,6 +13323,37 @@
         "name": "SimpliSafe Managed Bug Bounty Engagement",
         "url": "https://bugcrowd.com/engagements/simplisafe"
       },
+      "https://bugcrowd.com/engagements/skinclub-public": {
+        "assets": {
+          "[\"other\", \"SKIN.CLUB Steam Integration\"]": {
+            "bounty": null,
+            "identifier": "SKIN.CLUB Steam Integration",
+            "type": "other"
+          },
+          "[\"website\", \"*.cs2.club\"]": {
+            "bounty": null,
+            "identifier": "*.cs2.club",
+            "type": "website"
+          },
+          "[\"website\", \"*.sc-auth.net\"]": {
+            "bounty": null,
+            "identifier": "*.sc-auth.net",
+            "type": "website"
+          },
+          "[\"website\", \"*.skin.club\"]": {
+            "bounty": null,
+            "identifier": "*.skin.club",
+            "type": "website"
+          },
+          "[\"website\", \"*.usc-auth.net\"]": {
+            "bounty": null,
+            "identifier": "*.usc-auth.net",
+            "type": "website"
+          }
+        },
+        "name": "Skin.Club Managed Public Bug Bounty Engagement",
+        "url": "https://bugcrowd.com/engagements/skinclub-public"
+      },
       "https://bugcrowd.com/engagements/skroutz": {
         "assets": {
           "[\"website\", \"https://www.skroutz.gr\"]": {
@@ -106747,6 +106778,16 @@
           "[\"url\", \"hybrid-analysis.com\"]": {
             "bounty": true,
             "identifier": "hybrid-analysis.com",
+            "type": "url"
+          },
+          "[\"url\", \"onum-labs.com\"]": {
+            "bounty": true,
+            "identifier": "onum-labs.com",
+            "type": "url"
+          },
+          "[\"url\", \"onum.com\"]": {
+            "bounty": true,
+            "identifier": "onum.com",
             "type": "url"
           },
           "[\"url\", \"sgnl.ai\"]": {
