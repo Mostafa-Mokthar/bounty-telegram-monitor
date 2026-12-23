@@ -209797,6 +209797,11 @@
             "identifier": "i3ihc4rj4l.execute-api.us-east-1.amazonaws.com",
             "type": "url"
           },
+          "[\"url\", \"icrig.deere.com\"]": {
+            "bounty": false,
+            "identifier": "icrig.deere.com",
+            "type": "url"
+          },
           "[\"url\", \"idt.agrisync.com\"]": {
             "bounty": false,
             "identifier": "idt.agrisync.com",
@@ -233772,6 +233777,11 @@
       },
       "https://hackerone.com/pingidentity": {
         "assets": {
+          "[\"other\", \"Ping Identity Docker Images\"]": {
+            "bounty": true,
+            "identifier": "Ping Identity Docker Images",
+            "type": "other"
+          },
           "[\"url\", \"api.ort-one-pingone.com\"]": {
             "bounty": true,
             "identifier": "api.ort-one-pingone.com",
