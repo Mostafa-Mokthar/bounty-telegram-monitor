@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-22",
+  "last_checked_date": "2026-12-23",
   "pending": [],
   "platforms": {
     "bugcrowd": {
@@ -106311,6 +106311,11 @@
             "identifier": "rnhelpcenter.rocketnow.co.jp",
             "type": "url"
           },
+          "[\"url\", \"rocket.coupangpay.com\"]": {
+            "bounty": true,
+            "identifier": "rocket.coupangpay.com",
+            "type": "url"
+          },
           "[\"url\", \"rocketpay.coupang.com\"]": {
             "bounty": true,
             "identifier": "rocketpay.coupang.com",
@@ -106334,6 +106339,11 @@
           "[\"url\", \"shop.tw.coupang.com\"]": {
             "bounty": true,
             "identifier": "shop.tw.coupang.com",
+            "type": "url"
+          },
+          "[\"url\", \"spnv-app-gateway.coupangpay.com\"]": {
+            "bounty": true,
+            "identifier": "spnv-app-gateway.coupangpay.com",
             "type": "url"
           },
           "[\"url\", \"store-display.tw.coupang.com\"]": {
